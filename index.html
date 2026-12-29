@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>globe</title>
+<meta name="claude:search" content="globe: an interactive 3D world map in a warm latte palette. Select any country to zoom in and see its three biggest cities, three best-known natural wonders and its two largest rivers on the map, plus key facts, a tree of its government's chain of command, its government type, corruption level and governing style, and five defining events of the last 100 years with Wikipedia links. A Districts filter writes each country's states and regions onto the map, highlights the most populous one and the seat of government, and drills into sub-districts and city neighbourhoods, each with photos, Wikipedia links and a chain of power from the national leaders down to local officeholders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#caaf93;--surface:#f5efe5;--surface-2:#ede4d6;--surface-3:#e4d7c4;--line:#dccdb8;--line-2:#c8b39a;
+--text:#2e2a26;--text-2:#443e38;--muted:#62594f;--faint:#7f7367;
+--accent:#4f4943;--accent-2:#3a3530;--on-accent:#f4ecdf;--hl:#e8dac5;--hl-2:#d6c2a5;
+--info:#4d5f74;--ok:#4f6b3f;--warn:#845512;--danger:#97372f;--blue:#3f6b8f;
+--shadow:0 18px 44px rgba(70,48,26,.28);--radius:16px;--radius-sm:11px;
+--serif:Fraunces,Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#app{position:fixed;inset:0}
+#globe{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#globe.drag{cursor:grabbing}#globe.over{cursor:pointer}
+header{position:absolute;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;pointer-events:none;z-index:5}
+header>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:9px;margin-right:auto;font:600 26px/1 var(--serif);letter-spacing:-.01em;color:var(--text)}
+.brand svg{color:var(--accent)}
+.search{position:relative;width:min(300px,100%)}
+.search input{width:100%;height:42px;border-radius:var(--radius-sm);border:1px solid var(--line-2);background:var(--surface);padding:0 12px 0 38px;font-size:16px;outline:none;box-shadow:0 2px 8px rgba(70,48,26,.08)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--faint)}
+.search svg{position:absolute;left:13px;top:13px;color:var(--muted);z-index:1;pointer-events:none}
+.search ul{position:absolute;top:48px;left:0;right:0;margin:0;padding:5px;list-style:none;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--radius-sm);max-height:340px;overflow:auto;box-shadow:var(--shadow)}
+.search li{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:14px}
+.search li[aria-selected=true],.search li:hover{background:var(--hl)}
+.search li small{margin-left:auto;color:var(--muted);font-size:13px}
+.btn{height:42px;padding:0 16px;border-radius:var(--radius-sm);border:0;background:var(--accent);color:var(--on-accent);display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:14px;font-weight:500;box-shadow:0 2px 8px rgba(70,48,26,.15)}
+.btn:hover{background:var(--accent-2)}
+.foot{position:absolute;left:20px;bottom:18px;z-index:4;font-size:13px;color:var(--text-2);display:flex;align-items:center;gap:14px}
+.foot b{color:var(--text);font-weight:600}
+.meter{width:120px;height:3px;background:rgba(46,42,38,.15);border-radius:2px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);width:0;transition:width .4s}
+.link{background:none;border:0;padding:0;color:var(--text-2);font-size:13px;text-decoration:underline;text-underline-offset:2px}
+.hint{position:absolute;right:20px;bottom:18px;color:var(--text-2);font-size:13px;z-index:3;pointer-events:none;transition:opacity .4s}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--surface);border:1px solid var(--line-2);border-radius:9px;padding:6px 10px;display:none;align-items:center;gap:8px;font-weight:500;font-size:13px;box-shadow:0 8px 20px rgba(70,48,26,.18)}
+#tip small{color:var(--muted);font-weight:400}
+#loading{position:absolute;inset:0;display:grid;place-items:center;z-index:20;background:var(--bg);color:var(--text-2);font-size:14px;transition:opacity .4s}
+.fl{display:inline-block;flex:none;background:url(flags.png) no-repeat;border-radius:2px;box-shadow:0 0 0 1px rgba(46,42,38,.15)}
+aside{position:absolute;z-index:6;background:var(--surface);top:12px;right:12px;bottom:12px;width:420px;max-width:calc(100% - 24px);border-radius:var(--radius);box-shadow:var(--shadow);transform:translateX(calc(100% + 24px));transition:transform .5s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow:hidden}
+aside.open{transform:none}
+.ph{padding:22px 22px 0;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}
+.ph .fl{margin-bottom:12px;border-radius:3px}
+.ph h2{font:600 30px/1.08 var(--serif);margin:0;letter-spacing:-.01em}
+.ph p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface);display:grid;place-items:center;color:var(--text-2)}
+.x:hover{background:var(--hl)}
+.tabs{display:flex;gap:4px;margin:16px 22px 0;padding:4px;background:var(--surface-2);border-radius:var(--radius-sm)}
+.tabs button{flex:1;height:34px;border:0;border-radius:8px;background:none;font-size:14px;font-weight:500;color:var(--muted)}
+.tabs button[aria-selected=true]{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(70,48,26,.15)}
+.pb{overflow-y:auto;padding:4px 22px 28px;flex:1}
+section{border-top:1px solid var(--line);padding:18px 0}
+section:first-child{border-top:0}
+.pb h3{font:600 17px/1.2 var(--serif);margin:0 0 12px;color:var(--text)}
+.pb h4{font-size:12px;font-weight:600;color:var(--muted);margin:16px 0 8px;text-transform:uppercase;letter-spacing:.06em}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kpis div{background:var(--surface-2);border-radius:var(--radius-sm);padding:10px 12px;font:600 19px/1.2 var(--serif);overflow-wrap:anywhere}
+.kpis small{display:block;font:400 12px var(--sans);color:var(--muted);margin-top:3px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr)}
+dt,dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+dt{color:var(--muted)}
+dd{text-align:right;font-weight:500;overflow-wrap:anywhere}
+dl>:nth-last-child(-n+2){border-bottom:0}
+.mk{list-style:none;margin:0;padding:0}
+.mk li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.mk li:last-child{border-bottom:0}
+.mk small{margin-left:auto;color:var(--muted);font-size:13px;white-space:nowrap}
+.mk li.wli{display:block;padding:0}
+.wbtn{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;padding:7px 0;font-size:14px;cursor:pointer;color:var(--text)}
+.wbtn:hover .wn{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.wbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wbtn small{margin-left:auto;color:var(--muted);font-size:13px}
+.wbtn small+.chev{margin-left:0}
+.wbtn .chev{margin-left:auto;width:8px;height:8px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.wbtn[aria-expanded="true"] .chev{transform:rotate(225deg) translate(-2px,-2px)}
+.wdrop{padding:2px 0 12px}
+.wimg{aspect-ratio:5/3;border-radius:10px;background:no-repeat var(--surface-3);background-size:300% 100%;box-shadow:inset 0 0 0 1px rgba(46,42,38,.08)}
+.wdesc{margin:9px 0 6px;color:var(--muted);font-size:13.5px;line-height:1.45}
+.wlinks{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-top:8px}
+.wlinks a{font-size:13px;font-weight:500;text-decoration:none}
+.wlinks a:hover{text-decoration:underline}
+.wlinks .wcred{font-weight:400;color:var(--muted);font-size:12px}
+@media(prefers-reduced-motion:reduce){.wbtn .chev{transition:none}}
+.sym{flex:none;width:14px;height:14px;display:grid;place-items:center}
+.sym i{display:block}
+.s-city i{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.s-wonder i{width:9px;height:9px;background:var(--ok);transform:rotate(45deg);border-radius:1px}
+.s-river i{width:14px;height:3px;border-radius:2px;background:var(--blue)}
+.none{color:var(--muted);font-size:14px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 11px;border-radius:9px;background:var(--surface-2);border:1px solid transparent;font-size:13px;font-weight:500}
+.chip:hover{border-color:var(--line-2);background:var(--hl)}
+.gtype{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 6px}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:var(--hl);font-size:12.5px;font-weight:600;color:var(--text-2)}
+.gnote{font-size:13.5px;color:var(--text-2);margin:6px 0 0}
+.tree,.tree ul{list-style:none;margin:0;padding:0}
+.tree{margin-top:4px}
+.tree ul{padding-left:14px}
+.tree li{position:relative;padding:8px 0 0 18px}
+.tree>li{padding-left:0}
+.tree ul>li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line-2)}
+.tree ul>li:last-child::before{bottom:auto;height:27px}
+.tree ul>li::after{content:"";position:absolute;left:0;top:27px;width:14px;border-top:1.5px solid var(--line-2)}
+.edge{display:block;font-size:11.5px;color:var(--faint);font-style:italic;line-height:1;margin:0 0 3px 2px;height:12px}
+.node{display:inline-block;max-width:100%;background:var(--surface-2);border-radius:10px;padding:7px 11px 7px 12px;border-left:3px solid var(--line-2);font-size:13.5px;line-height:1.35}
+.node b{display:block;font-weight:600;color:var(--text)}
+.node>span{display:block;color:var(--muted);font-size:12.5px}
+.ppl{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.pp{display:inline-flex;align-items:center;gap:7px;padding:3px 10px 3px 3px;border-radius:99px;background:var(--surface);border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:12.5px;font-weight:500;max-width:100%}
+.pp:hover{border-color:var(--line-2);background:var(--hl)}
+.pp>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.face{flex:none;width:34px;height:34px;border-radius:50%;background:url(people.jpg) no-repeat var(--surface-3);background-size:680px auto;box-shadow:0 0 0 1px rgba(46,42,38,.12)}
+.face.ini{background:var(--surface-3);display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--muted)}
+.k-ppl{border-left-color:var(--info)}.k-exe{border-left-color:var(--accent)}.k-leg{border-left-color:var(--ok)}.k-jud{border-left-color:var(--warn)}.k-mon,.k-party,.k-mil,.k-rel{border-left-color:var(--danger)}.k-ext{border-left-color:var(--faint)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin:12px 0 0;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.big{display:flex;align-items:baseline;gap:10px;margin:0 0 10px}
+.big b{font:600 24px/1 var(--serif)}
+.big span{color:var(--muted);font-size:13px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:2px 10px;font-size:13px;align-items:center}
+.bar label{color:var(--text-2)}
+.bar output{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;grid-row:span 2}
+.bar .tr{height:7px;border-radius:4px;background:var(--surface-3);overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:4px}
+.src{font-size:12px;color:var(--faint);margin:12px 0 0}
+.hist{list-style:none;margin:0;padding:0}
+.hist li{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.hist li:last-child{border-bottom:0}
+.hist .yr{font:600 15px/1.3 var(--serif);color:var(--accent)}
+.hist p{margin:0 0 4px;font-size:14.5px;line-height:1.45}
+.hist p:first-child{font-weight:600}
+.hist .blurb{font-weight:400;color:var(--muted);font-size:13.5px;line-height:1.5;margin:0 0 6px}
+.hist a{font-size:13px;text-decoration:none;font-weight:500}
+.hist a:hover{text-decoration:underline}
+/* districts: the map filter and the district panel */
+.filt{position:absolute;z-index:5;left:50%;bottom:22px;transform:translate(-50%,12px);display:flex;gap:2px;padding:3px;border-radius:12px;background:var(--surface);box-shadow:0 6px 18px rgba(70,48,26,.18);opacity:0;pointer-events:none;transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1)}
+.filt.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.filt button{height:34px;padding:0 14px;border:0;border-radius:9px;background:none;font-size:13.5px;font-weight:500;color:var(--muted)}
+.filt button:hover{color:var(--text)}
+.filt button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+@media(min-width:761px){body.panel .filt{left:calc((100% - 444px)/2)}}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font-size:13px;color:var(--faint);margin:0 0 2px}
+.crumbs button{all:unset;cursor:pointer;color:var(--blue);font-weight:500}
+.crumbs button:hover{text-decoration:underline}
+.crumbs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.crumbs span{color:var(--text-2);font-weight:500}
+aside.dmode .tabs{display:none}
+.dimg{aspect-ratio:5/3;border-radius:10px;background:no-repeat var(--surface-3);box-shadow:inset 0 0 0 1px rgba(46,42,38,.08);margin:0 0 4px}
+.dsw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;box-shadow:inset 0 0 0 1px rgba(46,42,38,.25)}
+.chain{list-style:none;margin:0;padding:0}
+.chain>li{position:relative;padding:0 0 12px 22px}
+.chain>li::before{content:"";position:absolute;left:5px;top:14px;bottom:-2px;border-left:1.5px solid var(--line-2)}
+.chain>li:last-child{padding-bottom:0}.chain>li:last-child::before{display:none}
+.chain>li::after{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.chain>li.cur::after{background:var(--accent);box-shadow:none}
+.chain .lv{display:block;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);line-height:1.2}
+.chain .of{display:block;font-size:14px;font-weight:600;color:var(--text);margin:2px 0 0}
+.chain .of small{font-weight:400;color:var(--muted);font-size:12.5px}
+.chain .nr{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.chain .ppl{margin-top:6px;display:grid;gap:6px}
+.prof{display:flex;align-items:center;gap:10px;padding:6px 10px 6px 6px;border-radius:12px;background:var(--surface-2);text-decoration:none;color:var(--text);max-width:100%}
+.prof:hover{background:var(--hl)}
+.prof b{display:block;font-size:13.5px;font-weight:600;line-height:1.25}
+.prof small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.prof>span:last-child{min-width:0}
+.pf{flex:none;width:42px;height:42px;border-radius:50%;background:no-repeat var(--surface-3);box-shadow:0 0 0 1px rgba(46,42,38,.12)}
+.pf.ini{display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--muted)}
+.subs{list-style:none;margin:0;padding:0}
+.subs li{border-bottom:1px solid var(--line)}.subs li:last-child{border-bottom:0}
+.subs button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;padding:7px 0;font-size:14px;cursor:pointer;color:var(--text)}
+.subs button:hover .sn{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.subs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.subs small{margin-left:auto;color:var(--muted);font-size:13px;white-space:nowrap}
+.subs .tg{font-size:11px;font-weight:600;color:var(--text-2);background:var(--hl);border-radius:99px;padding:1px 7px;white-space:nowrap}
+.kpis .kt{font-size:15px;line-height:1.25}
+.mk.lg li{align-items:flex-start}
+.mk.lg small{white-space:normal;text-align:right;max-width:42%;flex:none}
+.mk.lg .lt{flex:1}
+.mk.lg .dsw{flex:none;margin-top:3px}
+.more{all:unset;cursor:pointer;color:var(--blue);font-size:13px;font-weight:500;margin-top:8px;display:inline-block}
+.s-seat i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.s-top i{width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--accent)}
+.s-cap i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--surface),0 0 0 3.4px var(--accent)}
+@media(max-width:760px){.filt{bottom:calc(64vh + 12px)}body:not(.panel) .filt{bottom:16px}}
+@media(prefers-reduced-motion:reduce){.filt{transition:none}}
+@media(max-width:760px){
+ header{padding:12px}
+ .brand{font-size:22px}
+ .search{order:3;width:100%}
+ .btn .lb{display:none}
+ header .btn{width:42px;padding:0;justify-content:center}
+ aside{top:auto;left:0;right:0;bottom:0;width:auto;max-width:none;height:64vh;border-radius:var(--radius) var(--radius) 0 0;transform:translateY(100%)}
+ .ph{padding:16px 16px 0}.ph h2{font-size:24px}.ph .fl{margin-bottom:8px}
+ .tabs{margin:12px 16px 0}
+ .pb{padding:4px 16px 24px}
+ .foot{left:12px;bottom:12px}.hint{display:none}
+ body.panel .foot{display:none}
+}
+@media(min-width:761px){body.panel header{right:444px}body.panel .hint{right:464px}}
+@media(prefers-reduced-motion:reduce){aside,.meter i{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="globe" tabindex="0" aria-label="Interactive globe. Drag to rotate, scroll or pinch to zoom, select a country to see details. Use the search box to find a country by name."></canvas>
+  <header>
+    <div class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg>globe</div>
+    <div class="search" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-owns="results">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search countries or capitals" autocomplete="off" aria-label="Search for a country" aria-autocomplete="list" aria-controls="results">
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+    <button class="btn" id="rand" title="Go to a random country"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg><span class="lb">Random</span></button>
+    <claude-header></claude-header>
+  </header>
+  <div class="foot" aria-live="polite"><span><b id="cnt">0</b> of <span id="tot">0</span> explored</span><div class="meter"><i id="barfill"></i></div><button class="link" id="reset" hidden>Reset</button></div>
+  <div class="hint" id="hint">Drag to rotate · scroll to zoom</div>
+  <div class="filt" id="filt" role="group" aria-label="Map filter"><button id="f-land" aria-pressed="true">Landmarks</button><button id="f-dist" aria-pressed="false">Districts</button></div>
+  <aside id="panel" aria-label="Country details" aria-hidden="true">
+    <div class="ph"><div><span class="fl" id="pflag" role="img"></span><h2 id="pname"></h2><p id="poff"></p></div><button class="x" id="close" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="tabs" role="tablist"><button role="tab" id="t-info" aria-selected="true" aria-controls="pbody">Info</button><button role="tab" id="t-hist" aria-selected="false" aria-controls="pbody">History</button></div>
+    <div class="pb" id="pbody" role="tabpanel"></div>
+  </aside>
+  <div id="tip"><span class="fl" id="tipf"></span><span id="tipn"></span></div>
+  <div id="loading">Loading…</div>
+</div>
+<script src="x.js"></script>
+<script>
+window.startApp=function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'—':n.toLocaleString('en-US');
+const compact=n=>n==null?'—':n>=1e9?(n/1e9).toFixed(2)+'B':n>=1e6?(n/1e6).toFixed(n>=1e8?0:1)+'M':n>=1e3?Math.round(n/1e3)+'K':String(n);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const P={ocean:'#e4d7c4',rim:'#9f866d',grat:'rgba(98,89,79,.10)',land:'#f5efe5',edge:'#c8b39a',hov:'#e8dac5',vis:'#ede4d6',sel:'#d6c2a5',selEdge:'#4f4943',dot:'#7f7367',
+  river:'#3f6b8f',city:'#4f4943',wonder:'#4f6b3f',halo:'rgba(245,239,229,.92)',label:'#2e2a26'};
+const X=window.X||{};
+
+const cv=$('#globe'),ctx=cv.getContext('2d');
+let W=0,H=0,DPR=1,k=1,rot=[-10,-20,0],dragging=false;
+let features=[],byId={},dots=[],hover=null,sel=null,topoMesh=null,GEO={},GOV={},RIV={},OFF={},WON={},CIT={},marks=[];
+let visited=new Set(store.get('ge-visited',[]));
+const proj=d3.geoOrthographic().clipAngle(90).precision(.3);
+const path=d3.geoPath(proj,ctx);
+/* rivers are projected into point lists, joined where pieces meet, then drawn as smooth Catmull-Rom curves */
+const rivSink={L:[],cur:null,moveTo(x,y){this.cur=[[x,y]];this.L.push(this.cur)},lineTo(x,y){this.cur.push([x,y])},closePath(){},beginPath(){},arc(){}};
+const rivPath=d3.geoPath(proj,rivSink);
+const smooth=d3.line().curve(d3.curveCatmullRom.alpha(.5)).context(ctx);
+let focusW='';
+/* Rivers are drawn as stylised ribbons, not survey lines: each course is projected, joined into long chains,
+   simplified hard, rounded with corner-cutting, then filled as one shape that swells from a fine thread at the
+   source to its full width at the mouth. */
+function rdp(pts,eps){
+  if(pts.length<3)return pts;
+  const keep=new Uint8Array(pts.length);keep[0]=keep[pts.length-1]=1;const st=[[0,pts.length-1]];
+  while(st.length){const [i,j]=st.pop();const [ax,ay]=pts[i],[bx,by]=pts[j],dx=bx-ax,dy=by-ay,L=Math.hypot(dx,dy)||1;
+    let m=-1,md=eps;for(let k=i+1;k<j;k++){const d=Math.abs(dy*(pts[k][0]-ax)-dx*(pts[k][1]-ay))/L;if(d>md){md=d;m=k}}
+    if(m>0){keep[m]=1;st.push([i,m],[m,j])}}
+  return pts.filter((_,i)=>keep[i]);
+}
+function chaikin(p,n){
+  for(let r=0;r<n;r++){if(p.length<3)break;const q=[p[0]];
+    for(let i=0;i<p.length-1;i++){const a=p[i],b=p[i+1];q.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75])}
+    q.push(p[p.length-1]);p=q}
+  return p;
+}
+function riverShapes(rv,sc){
+  const shapes=[];
+  for(const lines of rv){
+    rivSink.L=[];rivPath({type:'MultiLineString',coordinates:lines});
+    const last=lines[lines.length-1],mouth=proj(last[last.length-1]);
+    /* join pieces end-to-start in whichever order they come */
+    let ch=rivSink.L.filter(l=>l.length>1).map(l=>l.slice()),near=(a,b)=>Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1])<2,merged=true;
+    while(merged){merged=false;
+      outer:for(let i=0;i<ch.length;i++)for(let j=0;j<ch.length;j++)if(i!==j&&near(ch[i][ch[i].length-1],ch[j][0])){ch[i].push(...ch[j].slice(1));ch.splice(j,1);merged=true;break outer}}
+    /* then bridge gaps in the source data (up to ~45px), closest pair first, so a river reads as one stroke */
+    for(merged=true;merged;){merged=false;let best=null;
+      for(let i=0;i<ch.length;i++)for(let j=0;j<ch.length;j++){if(i===j)continue;const a=ch[i][ch[i].length-1],b=ch[j][0],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<45&&(!best||d<best[2]))best=[i,j,d]}
+      if(best){const [i,j]=best;ch[i].push(...ch[j]);ch.splice(j,1);merged=true}}
+    ch=ch.filter(l=>{let s=0;for(let i=1;i<l.length;i++)s+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);return s>12});
+    const lns=ch.map(l=>chaikin(rdp(l,Math.max(1.6,4.5/Math.sqrt(sc))),3));
+    let far=1;const dm=p=>Math.hypot(p[0]-mouth[0],p[1]-mouth[1]);
+    for(const l of lns)for(const p of l)far=Math.max(far,dm(p));
+    let seed=0;for(const ch0 of lines[0].slice(0,3))seed+=ch0[0]*7.3+ch0[1]*3.1;
+    for(const l of lns){
+      if(l.length<2)continue;
+      /* arc length, for the source taper and a slow swell in width */
+      const s=[0];for(let i=1;i<l.length;i++)s.push(s[i-1]+Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]));
+      const tot=s[s.length-1]||1;
+      const w=l.map((p,i)=>{
+        const t=Math.pow(Math.max(0,1-dm(p)/far),.9);
+        const head=Math.min(1,s[i]/Math.min(60,tot*.35));            /* fine point at the source */
+        /* width wanders along the course: narrows and pools at several scales, tied to map distance so it holds steady while zooming;
+           only a mild fullness downstream */
+        const u=s[i]/proj.scale()*260+seed;
+        const swell=1+.34*Math.sin(u*.8)+.2*Math.sin(u*1.9+1.7)+.08*Math.sin(u*3.7+.4);
+        return (1.05+.9*t)*sc*Math.max(.45,swell)*(.15+.85*Math.sqrt(head));
+      });
+      shapes.push({c:l,w});continue;
+      const L=[],Rr=[];
+      for(let i=0;i<l.length;i++){
+        const a=l[Math.max(0,i-1)],b=l[Math.min(l.length-1,i+1)];let nx=a[1]-b[1],ny=b[0]-a[0];const n=Math.hypot(nx,ny)||1;nx/=n;ny/=n;
+        const h=w[i]/2;L.push([l[i][0]+nx*h,l[i][1]+ny*h]);Rr.push([l[i][0]-nx*h,l[i][1]-ny*h]);
+      }
+      shapes.push({L,R:Rr,end:l[l.length-1],we:w[w.length-1]/2});
+    }
+  }
+  return shapes;
+}
+const grat=d3.geoGraticule10(),sphere={type:'Sphere'};
+const panel=$('#panel');
+const PW=444;
+
+/* layout: globe centre and radius, animated separately from the view so a drag can never strand it */
+function target(){
+  const open=panel.classList.contains('open'),mob=innerWidth<=760;
+  let cx=W/2,cy=H/2+16;
+  if(open&&!mob)cx=(W-PW)/2;
+  const top=mob?120:0;
+  if(open&&mob)cy=(top+H*0.36)/2;
+  const w=open&&!mob?W-PW:W, h=open&&mob?H*0.36-top:H-150;
+  return {cx,cy,R:Math.max(80,Math.min(w,h)*0.43)};
+}
+let lay={cx:0,cy:0,R:300},layAnim=null,viewAnim=null,dirty=true,animEnd=0;
+const KMAX=()=>DM?6000:24;
+const busy=ms=>{animEnd=Math.max(animEnd,performance.now()+ms);dirty=true};
+const req=()=>{dirty=true};
+function relayout(ms){
+  const to=target();
+  if(reduce||!ms){lay=to;layAnim=null;req();return}
+  layAnim={from:{...lay},to,t0:performance.now(),ms};
+}
+function animate(tr,tk,ms=1100){
+  if(reduce){rot=tr;k=tk;viewAnim=null;req();return}
+  const lk=d3.interpolateNumber(Math.log(k),Math.log(tk));viewAnim={ir:d3.interpolate(rot.slice(),tr),ik:t=>Math.exp(lk(t)),t0:performance.now(),ms};
+}
+function loop(now){
+  if(layAnim){
+    const t=Math.min(1,(now-layAnim.t0)/layAnim.ms),e=d3.easeCubicInOut(t),a=layAnim.from,b=layAnim.to;
+    lay={cx:a.cx+(b.cx-a.cx)*e,cy:a.cy+(b.cy-a.cy)*e,R:a.R+(b.R-a.R)*e};
+    if(t>=1)layAnim=null;dirty=true;
+  }
+  if(viewAnim){
+    const t=Math.min(1,(now-viewAnim.t0)/viewAnim.ms),e=d3.easeCubicInOut(t);
+    rot=viewAnim.ir(e);k=viewAnim.ik(e);
+    if(t>=1)viewAnim=null;dirty=true;
+  }
+  if(now<animEnd)dirty=true;
+  if(dirty){dirty=false;draw()}
+  requestAnimationFrame(loop);
+}
+function resize(){
+  DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+  cv.width=W*DPR;cv.height=H*DPR;layAnim=null;lay=target();draw();
+}
+
+function visible(lonlat){return d3.geoDistance(lonlat,[-rot[0],-rot[1]])<1.53}
+function draw(){
+  if(!W)return;
+  const r=lay.R*k;
+  proj.translate([lay.cx,lay.cy]).scale(r).rotate(rot);
+  proj.clipExtent(k>6?[[-40,-40],[W+40,H+40]]:null);
+  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
+  ctx.beginPath();path(sphere);ctx.fillStyle=P.ocean;ctx.fill();
+  ctx.beginPath();path(grat);ctx.strokeStyle=P.grat;ctx.lineWidth=1;ctx.stroke();
+  /* deep in a district view the world outline is far too coarse, so only the district geometry is drawn */
+  const fine=k>40;
+  if(fine){ctx.fillStyle='#ebe1d3';ctx.fillRect(0,0,W,H)}
+  else for(const f of features){
+    const id=f.id;
+    ctx.beginPath();path(f);
+    ctx.fillStyle=sel&&id===sel.id?P.sel:hover&&id===hover.id?P.hov:visited.has(id)?P.vis:P.land;
+    ctx.fill();
+  }
+  if(topoMesh&&!fine){ctx.beginPath();path(topoMesh);ctx.strokeStyle=P.edge;ctx.lineWidth=.6;ctx.stroke()}
+  marks=[];
+  if(sel&&byId[sel.id]&&!fine){
+    ctx.beginPath();path(byId[sel.id]);ctx.strokeStyle=P.selEdge;ctx.lineWidth=1.4;ctx.stroke();
+  }
+  if(sel){if(!DM&&!(DWAIT&&DWAIT.kept)||landFx&&landFx.mode==='out')drawOverlay(sel);if(DM||VOLD.length)drawDistricts()}
+  const rc=[-rot[0],-rot[1]];
+  for(const c of dots){
+    if(d3.geoDistance([c.ll[1],c.ll[0]],rc)>1.5){c.px=null;continue}
+    const p=proj([c.ll[1],c.ll[0]]);c.px=p;
+    const isSel=sel&&sel.id===c.id,isHov=hover&&hover.id===c.id,v=visited.has(c.id);
+    ctx.beginPath();ctx.arc(p[0],p[1],isSel||isHov?4:2.5,0,7);
+    ctx.fillStyle=isSel||isHov?P.selEdge:v?'#a8957f':P.dot;ctx.fill();
+    if(isSel){ctx.beginPath();ctx.arc(p[0],p[1],10,0,7);ctx.lineWidth=1.2;ctx.strokeStyle=P.selEdge;ctx.stroke()}
+  }
+  if(k<=6){ctx.beginPath();path(sphere);ctx.strokeStyle=P.rim;ctx.lineWidth=1.2;ctx.stroke()}
+}
+function drawOverlay(c){
+  const g=GEO[c.id]||{},x=X[c.id]||{},f=byId[c.id];
+  /* rivers: one colour, filled ribbons that widen toward the sea */
+  const rv=(g.rv||[]).map(([raw])=>RIV[raw]).filter(Boolean);
+  /* leaving for districts: everything fades; coming back: rivers draw down their course, landmarks pop back in */
+  const now=performance.now(),fx=landFx&&(landFx.mode==='out'||now<landFx.t0+2200)?landFx:null;
+  let fade=1,grow=1;
+  if(fx&&fx.mode==='out')fade=Math.max(0,1-(now-fx.t0)/320);
+  if(fx&&fx.mode==='in')grow=eDraw(Math.max(0,Math.min(1,(now-fx.t0)/1300)));
+  if(fade<=0)return;
+  ctx.save();ctx.globalAlpha=fade;
+  if(rv.length&&f&&grow>0){
+    const sc=Math.max(.85,Math.min(1.9,.7+Math.sqrt(k)*.32));
+    ctx.save();ctx.beginPath();path(f);ctx.clip();
+    let shapes=riverShapes(rv,sc);
+    if(grow<1)shapes=shapes.map(({c,w})=>{const n=Math.max(2,Math.ceil(c.length*grow));return {c:c.slice(0,n),w:w.slice(0,n)}});
+    /* fill a ribbon around each centreline at a fraction of its width; dx/dy nudge it for the sheen */
+    const ribbon=(fr,col,add=0,dx=0,dy=0)=>{ctx.fillStyle=col;
+      for(const {c,w} of shapes){const L=[],Rr=[];
+        for(let i=0;i<c.length;i++){const a=c[Math.max(0,i-1)],b=c[Math.min(c.length-1,i+1)];let nx=a[1]-b[1],ny=b[0]-a[0];const n=Math.hypot(nx,ny)||1;
+          const h=Math.max(0,w[i]*fr+add)/2;nx/=n;ny/=n;L.push([c[i][0]+nx*h+dx,c[i][1]+ny*h+dy]);Rr.push([c[i][0]-nx*h+dx,c[i][1]-ny*h+dy])}
+        ctx.beginPath();ctx.moveTo(L[0][0],L[0][1]);for(const p of L)ctx.lineTo(p[0],p[1]);for(let i=Rr.length-1;i>=0;i--)ctx.lineTo(Rr[i][0],Rr[i][1]);ctx.closePath();ctx.fill();
+        const e=c[c.length-1],r=Math.max(0,w[w.length-1]*fr+add)/2;ctx.beginPath();ctx.arc(e[0]+dx,e[1]+dy,r,0,7);ctx.fill()}};
+    ribbon(1,'rgba(86,120,98,.16)',3.2*sc);    /* damp, greener banks */
+    ribbon(1,'#7fa6c0');                     /* shallows at the edges */
+    ribbon(.62,'#4f7e9f');                   /* main water */
+    ribbon(.3,'#36607f');                    /* deep channel */
+    ribbon(.12,'rgba(226,238,245,.55)',0,-.25*sc,-.25*sc);  /* faint sky sheen */
+    ctx.restore();
+  }
+  const pts=[],drawn=[];
+  (x.w||[]).forEach((w,i)=>pts.push({kind:'wonder',name:w[0],ll:[w[2],w[1]],key:'w'+i}));
+  (g.ci||[]).forEach((ci,i)=>pts.push({kind:'city',name:ci[0],ll:[ci[2],ci[1]],pop:ci[3],key:'c'+i}));
+  /* national capitals: g.k points at one of the listed cities, or adds a place of its own; drawn last so they sit on top */
+  (g.k||[]).forEach((q,j)=>{const p=q.i!=null?pts.find(p=>p.key==='c'+q.i):null;
+    if(p){p.cap=true;pts.splice(pts.indexOf(p),1);pts.push(p)}
+    else if(q.n)pts.push({kind:'city',name:q.n,ll:[q.ll[1],q.ll[0]],pop:q.p,key:'k'+j,cap:true})});
+  const boxes=[];
+  ctx.font='600 11.5px '+getComputedStyle(document.body).fontFamily;
+  pts.forEach((p,j)=>{p.s=fx&&fx.mode==='in'?eDraw(Math.max(0,Math.min(1,(now-fx.t0-700-j*90)/420))):1});
+  for(const p of pts){
+    if(!visible(p.ll)||p.s<=0)continue;
+    const [px,py]=proj(p.ll);
+    ctx.save();ctx.translate(px,py);ctx.scale(p.s,p.s);ctx.translate(-px,-py);
+    if(p.cap){
+      ctx.beginPath();ctx.arc(px,py,9.2,0,7);ctx.fillStyle=P.land;ctx.fill();
+      ctx.beginPath();ctx.arc(px,py,7.4,0,7);ctx.lineWidth=1.5;ctx.strokeStyle=P.city;ctx.stroke();
+      ctx.beginPath();ctx.arc(px,py,4.2,0,7);ctx.fillStyle=P.city;ctx.fill();
+    }else if(p.kind==='city'){
+      ctx.beginPath();ctx.arc(px,py,4.2,0,7);ctx.fillStyle=P.city;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=P.land;ctx.stroke();
+    }else{
+      ctx.save();ctx.translate(px,py);ctx.rotate(Math.PI/4);ctx.fillStyle=P.wonder;ctx.strokeStyle=P.land;ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.rect(-4.2,-4.2,8.4,8.4);ctx.fill();ctx.stroke();ctx.restore();
+    }
+    ctx.restore();
+    if(!DM)marks.push({x:px,y:py,p});else drawn.push({x:px,y:py,p});
+  }
+  const lab=(DM?drawn:marks).slice().sort((a,b)=>(b.p.cap?1:0)-(a.p.cap?1:0));
+  /* labels, skipping any that would collide */
+  for(const m of lab){
+    if(m.p.s<1)continue;
+    const t=m.p.name,w=ctx.measureText(t).width;
+    const o=m.p.cap?4:0;let cand=[[m.x+9+o,m.y+4],[m.x-9-o-w,m.y+4],[m.x-w/2,m.y-10-o],[m.x-w/2,m.y+17+o]];
+    for(const [lx,ly] of cand){
+      const b=[lx-2,ly-11,lx+w+2,ly+3];
+      if(b[0]<4||b[2]>W-4)continue;
+      if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+      if(lab.some(o=>o!==m&&o.x>b[0]-4&&o.x<b[2]+4&&o.y>b[1]-4&&o.y<b[3]+4))continue;
+      boxes.push(b);
+      ctx.lineWidth=3.2;ctx.strokeStyle=P.halo;ctx.lineJoin='round';ctx.strokeText(t,lx,ly);
+      ctx.fillStyle=m.p.kind==='wonder'?'#3d5530':P.label;ctx.fillText(t,lx,ly);
+      break;
+    }
+  }
+  ctx.restore();
+}
+
+const CAPN=17;/* photos in cities/caps.jpg */
+function hitMark(x,y){let b=null,bd=10;for(const m of marks){const d=Math.hypot(m.x-x,m.y-y);if(d<=bd){bd=d;b=m.p}}return b}
+
+/* ---------- districts ----------
+   Boundaries are written onto the map the way the stroop words are: every border is one stroke that draws from its
+   start to its end with the same ease, rippling outward from the seat of government, and then the highlighted areas
+   fill with ink. Leaving a level runs it backward: the ink drains, then each stroke unwinds from its end while it
+   drifts loose and fades. */
+const DC={};
+const dj0=u=>DC[u]||(DC[u]=J(u).catch(e=>{delete DC[u];throw e}));
+/* district data is packed into bundles: DPK.f maps a key such as 'FRA-2' to its bundle, DPK.im maps a photo sheet to [bundle, y, width, height] */
+let DPK={f:{},im:{}};
+const dj=k=>DPK.f[k]?dj0('d/'+DPK.f[k]+'.json').then(p=>{if(!p[k])throw Error('missing '+k);return p[k]}):Promise.reject(Error('no '+k));
+const bez=(x1,y1,x2,y2)=>t=>{if(t<=0)return 0;if(t>=1)return 1;let a=0,b=1,u=t;for(let i=0;i<18;i++){u=(a+b)/2;const x=3*(1-u)*(1-u)*u*x1+3*(1-u)*u*u*x2+u*u*u;if(x<t)a=u;else b=u}return 3*(1-u)*(1-u)*u*y1+3*(1-u)*u*u*y2+u*u*u};
+const eDraw=bez(.5,.1,.3,1),eUnw=bez(.45,0,.55,1),eLoose=bez(.5,0,.75,.6);
+const lsink={L:[],cur:null,moveTo(x,y){this.cur=[[x,y]];this.L.push(this.cur)},lineTo(x,y){this.cur.push([x,y])},closePath(){},beginPath(){},arc(){}};
+const lpath=d3.geoPath(proj,lsink);
+let DM=null,VW=null,VOLD=[],landFx=null,dDots=[];
+/* distOn: the Districts filter stays chosen from one country to the next; DWAIT: the country whose districts are loading */
+let distOn=false,DWAIT=null;
+const DCOL={pop:'rgba(79,73,67,.25)',cap:'rgba(79,73,67,.12)',hov:'rgba(245,239,229,.42)',sel:'rgba(63,107,143,.15)',dim:'rgba(236,226,211,.62)',line:'#7d6f61',edge:'#4f4943'};
+const FONT=()=>getComputedStyle(document.body).fontFamily;
+/* d3 wants clockwise outer rings; the boundary files use the opposite order, so flip any ring that covers the globe */
+function rewind(f){
+  const g=f.geometry;if(!g)return f;
+  const fix=p=>d3.geoArea({type:'Polygon',coordinates:p})>2*Math.PI?p.map(r=>r.slice().reverse()):p;
+  if(g.type==='Polygon')g.coordinates=fix(g.coordinates);else if(g.type==='MultiPolygon')g.coordinates=g.coordinates.map(fix);
+  f.bb=d3.geoBounds(f);return f;
+}
+function topoOf(t){const o=Object.values(t.objects)[0];return {t,o,fs:topojson.feature(t,o).features.map(rewind)}}
+function fitK(f,kmax){
+  const g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];
+  if(!polys.length)return null;
+  const ar=polys.map(p=>d3.geoArea({type:'Polygon',coordinates:p})),mx=Math.max(...ar);
+  const main=polys.filter((p,i)=>ar[i]>=mx*.2);
+  const mp={type:'MultiPolygon',coordinates:main},cen=d3.geoCentroid(mp);
+  let rad=0;for(const p of main)for(const q of p[0])rad=Math.max(rad,d3.geoDistance(cen,q));
+  return {ll:cen,k:Math.max(1,Math.min(kmax,.8/Math.sin(Math.max(rad,1e-5))))};
+}
+function flyLL(ll,tk,ms=1100){
+  let tl=-ll[0];while(tl-rot[0]>180)tl-=360;while(tl-rot[0]<-180)tl+=360;
+  animate([tl,Math.max(-90,Math.min(90,-ll[1])),0],tk,ms);
+}
+/* timing for a set of strokes: they start in order of distance from the seat, longer ones take a little longer */
+function writeOrder(lines,ll){
+  if(!lines.length)return 0;
+  const d=lines.map(l=>{const c=l.g.coordinates;return d3.geoDistance(c[c.length>>1],ll)}),mx=Math.max(...d,1e-9);
+  const gl=lines.map(l=>d3.geoLength(l.g)),gm=Math.max(...gl,1e-9);
+  const S=Math.min(1150,140+lines.length*18);
+  lines.forEach((l,i)=>{l.d=d[i]/mx*S;l.dur=430+560*Math.sqrt(gl[i]/gm);l.u=(1-d[i]/mx)*240;const a=Math.random()*6.283;l.dx=Math.cos(a)*7;l.dy=Math.sin(a)*7+4});
+  return Math.max(...lines.map(l=>l.d+l.dur));
+}
+const asLines=(ml,w,col)=>ml.coordinates.filter(c=>c.length>1).map(c=>({g:{type:'LineString',coordinates:c},w,col}));
+/* one view of the districts mode: the units to hit-test and fill, the strokes to write, the places to dot */
+function makeView(o){
+  const v={sel:-1,hov:-1,fills:[],dots:[],lines:[],meshes:[],...o};
+  for(const m of v.meshes)v.lines.push(...asLines(m.g,m.w,m.col));
+  v.end=writeOrder(v.lines,v.seatLL||d3.geoCentroid({type:'FeatureCollection',features:v.units}));
+  v.inkAt=Math.min(v.end,Math.max(260,v.end*.55));v.dotAt=v.inkAt+120;
+  /* highlights: the most populous unit darker, the seat of government lighter; one unit holding both stays dark */
+  const P_=v.hl||{};
+  if(P_.cap>=0&&P_.cap!==P_.pop)v.fills.push([P_.cap,DCOL.cap]);
+  if(P_.pop>=0)v.fills.push([P_.pop,DCOL.pop]);
+  return v;
+}
+function strokePart(pls,p){
+  let tot=0;for(const pl of pls)for(let i=1;i<pl.length;i++)tot+=Math.hypot(pl[i][0]-pl[i-1][0],pl[i][1]-pl[i-1][1]);
+  let left=tot*p;ctx.beginPath();
+  for(const pl of pls){if(left<=0)break;ctx.moveTo(pl[0][0],pl[0][1]);
+    for(let i=1;i<pl.length;i++){const a=pl[i-1],b=pl[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);
+      if(L>=left){const t=L?left/L:0;ctx.lineTo(a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t);left=0;break}ctx.lineTo(b[0],b[1]);left-=L}}
+  ctx.stroke();
+}
+function drawDistricts(){
+  const now=performance.now();
+  VOLD=VOLD.filter(o=>now-o.t0<1000);
+  for(const o of VOLD)drawView(o.v,now,o.t0);
+  if(VW)drawView(VW,now,0);
+}
+function drawView(v,now,out){
+  const t=now-v.t0;
+  ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+  const ink=out?Math.max(0,1-(now-out)/175):Math.max(0,Math.min(1,(t-v.inkAt)/375));
+  const ca=out?Math.max(0,1-(now-out)/500):Math.max(0,Math.min(1,(t+300)/500));
+  if(v.dim&&ca>0){ctx.globalAlpha=ca;ctx.fillStyle=k>40?'#f3ece2':DCOL.dim;ctx.beginPath();for(const f of v.dim)path(f);ctx.fill()}
+  if(v.base&&ca>0){ctx.globalAlpha=ca;ctx.fillStyle=P.sel;ctx.beginPath();for(const f of v.base)path(f);ctx.fill()}
+  if(v.ctxMesh&&ca>0){ctx.globalAlpha=ca*.55;ctx.strokeStyle=DCOL.line;ctx.lineWidth=.7;ctx.beginPath();path(v.ctxMesh);ctx.stroke()}
+  if(ink>0)for(const [i,col] of v.fills){ctx.globalAlpha=ink;ctx.fillStyle=col;ctx.beginPath();path(v.units[i]);ctx.fill()}
+  ctx.globalAlpha=1;
+  if(!out){
+    if(v.sel>=0){ctx.fillStyle=DCOL.sel;ctx.beginPath();path(v.units[v.sel]);ctx.fill()}
+    if(v.hov>=0&&v.hov!==v.sel){ctx.fillStyle=DCOL.hov;ctx.beginPath();path(v.units[v.hov]);ctx.fill()}
+  }
+  if(!out&&t>v.end){for(const m of v.meshes){ctx.strokeStyle=m.col;ctx.lineWidth=m.w;ctx.beginPath();path(m.g);ctx.stroke()}}
+  else for(const l of v.lines){
+    let p,ox=0,oy=0,a=1;
+    if(out){const q=Math.max(0,Math.min(1,(now-out-125-l.u)/450));if(q>=1)continue;p=1-eUnw(q);const lq=eLoose(q);ox=l.dx*lq;oy=l.dy*lq;a=q<.55?1:1-(q-.55)/.45}
+    else p=eDraw(Math.max(0,Math.min(1,(t-l.d)/l.dur)));
+    if(p<=0)continue;
+    lsink.L=[];lpath(l.g);if(!lsink.L.length)continue;
+    ctx.globalAlpha=a;ctx.strokeStyle=l.col;ctx.lineWidth=l.w;
+    if(ox||oy){ctx.save();ctx.translate(ox,oy);strokePart(lsink.L,p);ctx.restore()}else strokePart(lsink.L,p);
+  }
+  ctx.globalAlpha=1;
+  if(!out&&v.sel>=0&&t>v.end){ctx.strokeStyle=DCOL.edge;ctx.lineWidth=1.8;ctx.beginPath();path(v.units[v.sel]);ctx.stroke()}
+  drawDots(v,now,out);
+  ctx.restore();
+}
+/* places: national capital (dot in a ring), seats of government (filled dot), largest cities (open dot) */
+function drawDot(d){
+  const K=d.k;ctx.lineWidth=1.6;
+  if(K.ncap){ctx.beginPath();ctx.arc(0,0,7.2,0,7);ctx.strokeStyle=P.city;ctx.lineWidth=1.4;ctx.stroke();ctx.beginPath();ctx.arc(0,0,4,0,7);ctx.fillStyle=P.city;ctx.fill();return}
+  if(K.seat||K.ntop&&K.top&&K.seat){ctx.beginPath();ctx.arc(0,0,3.6,0,7);ctx.fillStyle=P.city;ctx.fill();ctx.strokeStyle=P.land;ctx.stroke();return}
+  const r=K.ntop?4.2:3.3;ctx.beginPath();ctx.arc(0,0,r,0,7);ctx.fillStyle=P.land;ctx.fill();ctx.strokeStyle=P.city;ctx.lineWidth=K.ntop?2.2:1.8;ctx.stroke();
+}
+function drawDots(v,now,out){
+  const a=out?Math.max(0,1-(now-out)/260):1;if(a<=0)return;
+  if(!out)dDots=[];
+  const shown=[],n=v.dots.length;
+  ctx.font='600 11.5px '+FONT();
+  v.dots.forEach((d,j)=>{
+    if(!visible(d.ll))return;
+    const s=out?1:eDraw(Math.max(0,Math.min(1,(now-v.t0-v.dotAt-j*Math.min(16,700/Math.max(1,n)))/380)));
+    if(s<=0)return;
+    const [x,y]=proj(d.ll);if(x<-20||y<-20||x>W+20||y>H+20)return;
+    ctx.globalAlpha=a;ctx.save();ctx.translate(x,y);ctx.scale(s,s);drawDot(d);ctx.restore();
+    shown.push({x,y,d,s});if(!out)dDots.push({x,y,d});
+  });
+  const boxes=[];
+  for(const m of shown){
+    if(!m.d.lab||m.s<1)continue;
+    const t=m.d.n,w=ctx.measureText(t).width;
+    for(const [lx,ly] of [[m.x+10,m.y+4],[m.x-10-w,m.y+4],[m.x-w/2,m.y-11],[m.x-w/2,m.y+18]]){
+      const b=[lx-2,ly-11,lx+w+2,ly+3];
+      if(b[0]<4||b[2]>W-4)continue;
+      if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+      if(shown.some(o=>o!==m&&o.x>b[0]-3&&o.x<b[2]+3&&o.y>b[1]-3&&o.y<b[3]+3))continue;
+      boxes.push(b);ctx.lineWidth=3.2;ctx.strokeStyle=P.halo;ctx.lineJoin='round';ctx.strokeText(t,lx,ly);ctx.fillStyle=P.label;ctx.fillText(t,lx,ly);break;
+    }
+  }
+  ctx.globalAlpha=1;
+}
+function dotAt(x,y){let best=null,bd=9;for(const m of dDots){const d=Math.hypot(m.x-x,m.y-y);if(d<bd){bd=d;best=m.d}}return best}
+function unitAt(x,y){
+  if(!VW)return -1;const ll=proj.invert([x,y]);if(!ll)return -1;
+  for(let i=0;i<VW.units.length;i++){const f=VW.units[i],b=f.bb;
+    if(b&&b[0][0]<=b[1][0]&&(ll[0]<b[0][0]||ll[0]>b[1][0]))continue;
+    if(b&&(ll[1]<b[0][1]||ll[1]>b[1][1]))continue;
+    if(d3.geoContains(f,ll))return i}
+  return -1;
+}
+/* places for a view: the national capital and largest city always, then each unit's seat and largest town */
+function addPlace(map,p,kind,lab){
+  if(!p)return;const key=p[4]||p[0];
+  const d=map.get(key)||{n:p[0],ll:[p[1],p[2]],pop:p[3],gid:p[4],k:{},lab:false};
+  d.k[kind]=1;if(lab)d.lab=true;map.set(key,d);
+}
+function natPlaces(map){
+  const m=DM.meta;addPlace(map,m.cap,'ncap',true);
+  let top=null;for(const u of m.u1)if(u.top&&(!top||u.top[3]>top[3]))top=u.top;
+  addPlace(map,top,'ntop',true);
+}
+const dsort=map=>[...map.values()].sort((a,b)=>(b.k.ncap||0)-(a.k.ncap||0)||(b.k.ntop||0)-(a.k.ntop||0)||(b.lab||0)-(a.lab||0)||(b.k.seat||0)-(a.k.seat||0)||(b.pop||0)-(a.pop||0)).slice(0,220);
+function hlOf(us,capLL){
+  let pop=-1,cap=-1,pm=-1;
+  us.forEach((u,i)=>{if((u.pop||0)>pm){pm=u.pop||0;pop=i}});
+  return {pop:pm>0?pop:-1,cap};
+}
+function capIndex(fs,ll){if(!ll)return -1;for(let i=0;i<fs.length;i++)if(d3.geoContains(fs[i],ll))return i;return -1}
+
+function viewL1(){
+  const m=DM.meta,T=DM.t1,c=DM.c;
+  const capLL=m.cap?[m.cap[1],m.cap[2]]:null;
+  const hl=hlOf(m.u1);hl.cap=capIndex(T.fs,capLL);
+  const map=new Map();natPlaces(map);
+  for(const u of m.u1){addPlace(map,u.seat,'seat');addPlace(map,u.top,'top')}
+  return makeView({lvl:1,units:T.fs,info:m.u1,hl,seatLL:capLL||c.ll&&[c.ll[1],c.ll[0]],dots:dsort(map),
+    meshes:[{g:topojson.mesh(T.t,T.o,(a,b)=>a!==b),w:1.05,col:DCOL.line}]});
+}
+function viewL2(i){
+  const m=DM.meta,T=DM.t2,u=m.u1[i];
+  const idx=[];DM.u2.forEach((x,j)=>{if(x.par===i)idx.push(j)});
+  const S=new Set(idx),fs=idx.map(j=>T.fs[j]),us=idx.map(j=>DM.u2[j]);
+  const seatLL=u.seat?[u.seat[1],u.seat[2]]:null;
+  const hl=hlOf(us);hl.cap=capIndex(fs,seatLL);
+  const map=new Map();natPlaces(map);addPlace(map,u.seat,'seat',true);addPlace(map,u.top,'top',true);
+  for(const x of us){addPlace(map,x.seat,'seat');addPlace(map,x.top,'top')}
+  const inS=g=>S.has(g.properties.i);
+  return makeView({lvl:2,i1:i,units:fs,info:us,idx,hl,seatLL,dots:dsort(map),
+    dim:DM.t1.fs.filter((f,j)=>j!==i),base:[DM.t1.fs[i]],ctxMesh:topojson.mesh(DM.t1.t,DM.t1.o,(a,b)=>a!==b),
+    meshes:[{g:topojson.mesh(T.t,T.o,(a,b)=>a!==b&&inS(a)&&inS(b)),w:.85,col:DCOL.line},
+            {g:topojson.mesh(T.t,T.o,(a,b)=>a===b?inS(a):inS(a)!==inS(b)),w:1.6,col:DCOL.edge}]});
+}
+function viewL3(cy){
+  const T=cy.T,kf=T.fs.filter(f=>f.properties.i>=0),out=T.fs.find(f=>f.properties.i<0);
+  const kidOf=g=>g.properties.i>=0;
+  const hl={pop:cy.top==null?-1:kf.findIndex(f=>f.properties.i===cy.top),cap:cy.seat==null?-1:kf.findIndex(f=>f.properties.i===cy.seat)};
+  const map=new Map();natPlaces(map);
+  const meshes=[{g:topojson.mesh(T.t,T.o,(a,b)=>a!==b&&kidOf(a)&&kidOf(b)),w:.9,col:DCOL.line}];
+  meshes.push({g:topojson.mesh(T.t,T.o,(a,b)=>a===b||kidOf(a)!==kidOf(b)),w:1.6,col:DCOL.edge});
+  return makeView({lvl:3,units:kf,info:kf.map(f=>cy.kids[f.properties.i]),hl,seatLL:cy.ll,dots:dsort(map),meshes,
+    dim:null,base:out?[out]:kf,ctxMesh:null});
+}
+function swapView(nv,delay){
+  const now=performance.now();
+  if(VW&&!reduce)VOLD.push({v:VW,t0:now});
+  nv.t0=reduce?now-1e5:now+delay;VW=nv;dDots=[];busy(reduce?50:delay+nv.end+900);
+}
+async function enterDistricts(kept){
+  const c=sel;if(!c||DM)return;
+  const w=DWAIT={c,kept},t0=performance.now();
+  setFilt('dist',true);
+  let meta,t1;
+  try{[meta,t1]=await Promise.all([dj(c.id+'-m'),dj(c.id+'-1')])}catch(e){if(DWAIT===w){DWAIT=null;setFilt('land');req()}return}
+  if(DWAIT!==w)return;
+  DWAIT=null;
+  DM={c,meta,t1:topoOf(t1),lvl:1,focus:{k:'c'}};
+  landFx=reduce||kept?null:{mode:'out',t0:performance.now()};
+  /* coming from another country the camera is already on its way, so the borders start writing as it arrives */
+  if(!kept)flyTo(c);swapView(viewL1(),kept?Math.max(200,850-(performance.now()-t0)):380);renderPanel(c);
+  if(meta.has2)dj(c.id+'-2').catch(()=>{});
+}
+async function loadL2(){
+  if(DM.t2)return true;if(!DM.meta.has2)return false;
+  const c=DM.c;let d;try{d=await dj(c.id+'-2')}catch(e){return false}
+  if(!DM||DM.c!==c)return false;
+  DM.t2=topoOf(d.topo);DM.u2=d.u2;return true;
+}
+async function goL1(){
+  if(!DM)return;DM.lvl=1;DM.focus={k:'c'};DM.i1=null;DM.city=null;
+  flyTo(DM.c);swapView(viewL1(),450);renderPanel(DM.c);
+}
+async function goL2(i,focus){
+  if(!DM)return;const c=DM.c;
+  if(!(await loadL2())||!DM.u2.some(x=>x.par===i)){
+    /* no finer boundaries: stay on this level and show the unit */
+    if(VW&&VW.lvl===1){VW.sel=i;req()}DM.focus={k:'u1',i};renderPanel(c);return;
+  }
+  if(!DM||DM.c!==c)return;
+  DM.lvl=2;DM.i1=i;DM.city=null;DM.focus=focus||{k:'u1',i};
+  const fit=fitK(DM.t1.fs[i],600);if(fit)flyLL(fit.ll,fit.k);
+  swapView(viewL2(i),520);renderPanel(c);
+  if(!DM.cities&&Object.keys(DM.meta.cities||{}).length){const m=DM;dj(c.id+'-c').then(a=>{m.cities=a}).catch(()=>{})}
+}
+async function goCity(d){
+  if(!DM)return;const c=DM.c,m=DM.meta;
+  let cy=null;
+  if(d.gid&&(m.cities||{})[d.gid]){
+    try{const all=await dj(c.id+'-c');cy=all[d.gid]}catch(e){}
+  }
+  if(!DM||DM.c!==c)return;
+  /* which region holds the city, for the breadcrumb and for stepping back out */
+  const ri=capIndex(DM.t1.fs,d.ll);
+  if(!cy||!cy.topo){DM.focus={k:'place',d,ri};if(VW)VW.sel=-1;if(d.ll)flyLL(d.ll,Math.max(k,DM.lvl===1?k*2.5:600),900);renderPanel(c);req();return}
+  if(!cy.T)cy.T=topoOf(cy.topo);
+  DM.lvl=3;DM.city=cy;DM.cityPlace=d;DM.i1=ri>=0?ri:DM.i1;DM.focus={k:'city'};
+  const fit=cityFit(cy);
+  if(fit)flyLL(fit.ll,fit.k,1300);
+  swapView(viewL3(cy),700);renderPanel(c);
+}
+/* frame a city on the parts near its centre, not on far-off islands it also governs */
+function cityFit(cy){
+  const out=cy.T.fs.find(f=>f.properties.i<0),g=out&&out.geometry;
+  if(!g)return {ll:cy.ll,k:400};
+  const polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;
+  const near=polys.filter(p=>p[0].some(q=>d3.geoDistance(q,cy.ll)<.012));
+  return fitK({type:'Feature',geometry:{type:'MultiPolygon',coordinates:near.length?near:polys}},6000);
+}
+/* zoom in on one sub-district or neighbourhood and show its info */
+function zoomUnit(u){
+  if(!DM||!VW||!VW.units[u])return;
+  VW.sel=u;
+  if(VW.lvl===2)DM.focus={k:'u2',j:VW.idx[u]};
+  else DM.focus={k:'kid',j:VW.info[u]&&DM.city.kids.indexOf(VW.info[u])};
+  const fit=fitK(VW.units[u],DM.lvl===3?6000:2500);if(fit)flyLL(fit.ll,fit.k,900);
+  renderPanel(DM.c);req();
+}
+/* a city with a neighbourhood map under the clicked point: it opens if the sub-district is mostly that city, or is already zoomed to */
+function cityAt(x,y,u){
+  const ll=proj.invert([x,y]),unit=VW.units[u];if(!ll||!DM.cities)return null;
+  for(const gid in DM.cities){
+    const cy=DM.cities[gid];if(!cy.topo)continue;
+    if(!cy.T)cy.T=topoOf(cy.topo);
+    const out=cy.T.fs.find(f=>f.properties.i<0)||{type:'FeatureCollection',features:cy.T.fs};
+    if(d3.geoContains(out,ll)&&(VW.sel===u||d3.geoArea(out)>=.4*d3.geoArea(unit))){
+      const m=DM.meta.cap;
+      return {gid:+gid,n:cy.n,ll:cy.ll,pop:cy.pop,k:m&&m[4]===+gid?{ncap:1}:{seat:1}};
+    }
+  }
+  return null;
+}
+function goUp(){
+  if(!DM)return;
+  if(DM.lvl===2&&DM.focus.k==='u2')return goL2(DM.i1);
+  if(DM.lvl===3&&DM.focus.k==='kid'){
+    DM.focus={k:'city'};if(VW)VW.sel=-1;
+    const fit=cityFit(DM.city);if(fit)flyLL(fit.ll,fit.k,900);
+    renderPanel(DM.c);req();return;
+  }
+  if(DM.lvl===3&&DM.i1!=null&&DM.meta.has2)return goL2(DM.i1);
+  if(DM.lvl>=2)return goL1();
+  exitDistricts();
+}
+function exitDistricts(){
+  if(!DM)return;
+  distOn=false;
+  const c=DM.c,now=performance.now();
+  if(VW&&!reduce)VOLD.push({v:VW,t0:now});VW=null;DM=null;dDots=[];
+  landFx=reduce?null:{mode:'in',t0:now+650};busy(reduce?50:3200);
+  setFilt('land');
+  if(sel===c){flyTo(c);renderPanel(c)}
+}
+function setFilt(m,busyState){
+  $('#f-land').setAttribute('aria-pressed',String(m==='land'));$('#f-dist').setAttribute('aria-pressed',String(m==='dist'));
+  $('#f-dist').disabled=!!busyState&&false;
+}
+let DSET={};
+function updFilt(){$('#filt').classList.toggle('on',!!sel&&!!DSET[sel.id])}
+$('#f-dist').onclick=()=>{distOn=true;if(!DM&&!DWAIT)enterDistricts()};
+$('#f-land').onclick=()=>{distOn=false;if(DM)exitDistricts();else if(DWAIT){DWAIT=null;setFilt('land');req()}};
+/* the dot of another, very small country (it can sit inside this one's borders) */
+function foreignDot(x,y){const c=dots.find(c=>c.id!==DM.c.id&&c.px&&Math.hypot(c.px[0]-x,c.px[1]-y)<7);return c?byCode[c.id]:null}
+function dHover(x,y){
+  const d=dotAt(x,y);
+  if(d){if(VW&&VW.hov!==-1){VW.hov=-1;req()}cv.classList.add('over');
+    const kinds=d.k.ncap?'national capital':d.k.seat?'seat of government':d.k.ntop?'largest city':'largest town';
+    tip.style.display='flex';$('#tipf').style.display='none';$('#tipn').innerHTML=esc(d.n)+' <small>'+kinds+(d.pop?' · '+compact(d.pop):'')+'</small>';placeTip(x,y);return true}
+  const u=foreignDot(x,y)?-1:unitAt(x,y);
+  if(VW&&u!==VW.hov){VW.hov=u;req()}
+  if(u>=0){cv.classList.add('over');const inf=VW.info[u]||{};
+    tip.style.display='flex';$('#tipf').style.display='none';$('#tipn').innerHTML=esc(inf.n||'')+(inf.pop?' <small>'+compact(inf.pop)+' people</small>':'');placeTip(x,y);return true}
+  return false;
+}
+function placeTip(x,y){const tw=tip.offsetWidth;tip.style.left=Math.min(x+14,innerWidth-tw-8)+'px';tip.style.top=(y+16)+'px'}
+/* a click while districts are showing: places first, then units, then anything outside steps back a level */
+function dClick(x,y){
+  const d=dotAt(x,y),u=unitAt(x,y);
+  if(d){
+    /* a town dot that sits inside a city with a neighbourhood map opens that city */
+    const own=(DM.meta.cities||{})[d.gid],around=!own&&VW&&VW.lvl===2&&u>=0&&cityAt(x,y,u);
+    goCity(around||d);return true;
+  }
+  const fd=foreignDot(x,y);if(fd){select(fd);return true}
+  if(u>=0&&VW){
+    if(VW.lvl===1){goL2(u);return true}
+    const cy=VW.lvl===2&&cityAt(x,y,u);
+    if(cy)goCity(cy);else zoomUnit(u);
+    return true;
+  }
+  /* another country: go straight there, whatever the level */
+  const c=hit(x,y),ll=proj.invert([x,y]);
+  if(c&&c!=='ocean'&&c!==DM.c&&capIndex(DM.t1.fs,ll)<0){select(c);return true}
+  if(VW&&VW.lvl>1){goUp();return true}
+  return c===DM.c;
+}
+function hit(x,y){
+  const r=lay.R*k;
+  if(Math.hypot(x-lay.cx,y-lay.cy)>r)return null;
+  for(const c of dots){if(c.px&&Math.hypot(c.px[0]-x,c.px[1]-y)<9)return byCode[c.id]}
+  const ll=proj.invert([x,y]);if(!ll)return null;
+  for(const f of features){
+    const b=f.bb;
+    if(b[0][0]<=b[1][0]&&(ll[0]<b[0][0]||ll[0]>b[1][0]))continue;
+    if(ll[1]<b[0][1]||ll[1]>b[1][1])continue;
+    if(d3.geoContains(f,ll))return byCode[f.id]||null;
+  }
+  return 'ocean';
+}
+
+/* how far to zoom: fit the country's main landmass(es) */
+function fitOf(f){
+  const g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];
+  if(!polys.length)return null;
+  const ar=polys.map(p=>d3.geoArea({type:'Polygon',coordinates:p})),mx=Math.max(...ar);
+  const main=polys.filter((p,i)=>ar[i]>=mx*.25);
+  const mp={type:'MultiPolygon',coordinates:main},cen=d3.geoCentroid(mp);
+  let rad=0;for(const p of main)for(const q of p[0])rad=Math.max(rad,d3.geoDistance(cen,q));
+  return {ll:cen,k:Math.max(1,Math.min(14,.82/Math.sin(Math.min(rad,1.45))))};
+}
+function flyTo(c){
+  const f=byId[c.id],fit=f&&f.fit;
+  let lon=fit?fit.ll[0]:c.ll[1],lat=fit?fit.ll[1]:c.ll[0];
+  let tk=fit?fit.k:12;
+  if(c.id==='ATA'){lat=-90;tk=1.9}
+  let tl=-lon;while(tl-rot[0]>180)tl-=360;while(tl-rot[0]<-180)tl+=360;
+  animate([tl,Math.max(-90,Math.min(90,-lat)),0],tk);
+}
+
+const pts=new Map();let last=null,moved=0,pinch0=null;
+cv.addEventListener('pointerdown',e=>{
+  cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);
+  moved=0;last=[e.clientX,e.clientY];
+  if(pts.size===2){const [a,b]=[...pts.values()];pinch0={d:Math.hypot(a[0]-b[0],a[1]-b[1]),k}}
+  dragging=true;cv.classList.add('drag');viewAnim=null;hideHint();
+});
+cv.addEventListener('pointermove',e=>{
+  if(!dragging){
+    if(DM){
+      if(dHover(e.clientX,e.clientY)){if(hover){hover=null;req()}return}
+      cv.classList.remove('over');tip.style.display='none';
+    }
+    const m=hitMark(e.clientX,e.clientY);
+    if(m){if(hover){hover=null;req()}cv.classList.add('over');showTip(null,e.clientX,e.clientY,m);return}
+    const c=hit(e.clientX,e.clientY);const h=c&&c!=='ocean'?c:null;
+    if(h!==hover){hover=h;req()}
+    cv.classList.toggle('over',!!h);showTip(h,e.clientX,e.clientY);return;
+  }
+  pts.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pts.size===2&&pinch0){
+    const [a,b]=[...pts.values()];k=Math.max(.8,Math.min(KMAX(),pinch0.k*Math.hypot(a[0]-b[0],a[1]-b[1])/pinch0.d));moved+=10;req();return;
+  }
+  const dx=e.clientX-last[0],dy=e.clientY-last[1];last=[e.clientX,e.clientY];moved+=Math.abs(dx)+Math.abs(dy);
+  const f=.25/k;rot[0]+=dx*f;rot[1]=Math.max(-90,Math.min(90,rot[1]-dy*f));req();showTip(null);
+});
+/* clicking a city dot or wonder diamond opens its drop-down in the Info tab */
+function openMark(p){
+  if(!sel||!p.key)return;
+  if(tab!=='info'){tab='info';renderTab(sel)}
+  const b=$('#pbody').querySelector('.wbtn[data-i="'+p.key+'"]');if(!b)return;
+  if(b.getAttribute('aria-expanded')!=='true')b.click();
+  b.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'});b.focus({preventScroll:true});
+}
+function up(e){
+  pts.delete(e.pointerId);if(pts.size<2)pinch0=null;
+  if(pts.size)return;
+  dragging=false;cv.classList.remove('drag');
+  if(moved<6){
+    if(DM&&dClick(e.clientX,e.clientY))return;
+    const mk=!DM&&hitMark(e.clientX,e.clientY);if(mk){openMark(mk);return}
+    const c=hit(e.clientX,e.clientY);
+    if(DM&&(c===DM.c||c==='ocean'||!c)){exitDistricts();return}
+    if(c&&c!=='ocean')select(c);else closePanel();
+  }
+}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerleave',()=>{if(!dragging){hover=null;showTip(null);req()}});
+cv.addEventListener('wheel',e=>{e.preventDefault();viewAnim=null;k=Math.max(.8,Math.min(KMAX(),k*Math.exp(-e.deltaY*.0015)));req();hideHint()},{passive:false});
+cv.addEventListener('keydown',e=>{
+  const m={ArrowLeft:[5,0],ArrowRight:[-5,0],ArrowUp:[0,-5],ArrowDown:[0,5]}[e.key];
+  if(m){e.preventDefault();viewAnim=null;rot[0]+=m[0]/k;rot[1]=Math.max(-90,Math.min(90,rot[1]+m[1]/k));req()}
+  if(e.key==='+'||e.key==='='){k=Math.min(KMAX(),k*1.2);req()}
+  if(e.key==='Escape'&&DM){e.preventDefault();goUp()}
+  if(e.key==='-'){k=Math.max(.8,k/1.2);req()}
+});
+const tip=$('#tip');
+function showTip(c,x,y,m){
+  if(!c&&!m){tip.style.display='none';return}
+  if(m){$('#tipf').style.display='none';$('#tipn').innerHTML=esc(m.name)+' <small>'+(m.kind==='city'?'city · '+compact(m.pop):'natural wonder')+'</small>'}
+  else{const f=$('#tipf');f.style.display='';fl(f,c,20);$('#tipn').textContent=c.n}
+  tip.style.display='flex';
+  const tw=tip.offsetWidth;tip.style.left=Math.min(x+14,innerWidth-tw-8)+'px';tip.style.top=(y+16)+'px';
+}
+function hideHint(){$('#hint').style.opacity=0}
+
+let byCode={},LIST=[];
+const FC=17;
+function flagCss(c,w){const h=w*.75;return 'width:'+w+'px;height:'+h+'px;background-size:'+(FC*w)+'px auto;background-position:-'+((c.f%FC)*w)+'px -'+(Math.floor(c.f/FC)*h)+'px'}
+function fl(el,c,w){el.style.cssText=flagCss(c,w)}
+function flagTag(c,w){return '<span class="fl" style="'+flagCss(c,w)+'"></span>'}
+
+function select(c){
+  const was=panel.classList.contains('open');
+  if(DWAIT&&DWAIT.c!==c){DWAIT=null;setFilt('land')}
+  if(DM&&DM.c!==c){if(VW&&!reduce)VOLD.push({v:VW,t0:performance.now()});VW=null;DM=null;dDots=[];landFx=null;setFilt('land')}
+  sel=c;showTip(null);
+  if(!visited.has(c.id)){visited.add(c.id);store.set('ge-visited',[...visited]);updateStat()}
+  renderPanel(c);
+  if(!was){panel.classList.add('open');panel.setAttribute('aria-hidden','false');document.body.classList.add('panel');relayout(900)}
+  flyTo(c);hideHint();req();updFilt();
+  if(distOn&&!DM&&!DWAIT&&DSET[c.id])enterDistricts(true);
+  if(location.hash.slice(1)!==c.id.toLowerCase()){try{history.replaceState(null,'','#'+c.id.toLowerCase())}catch(e){location.hash=c.id.toLowerCase()}}
+}
+function closePanel(){
+  if(!panel.classList.contains('open'))return;
+  panel.classList.remove('open');panel.setAttribute('aria-hidden','true');document.body.classList.remove('panel');
+  DWAIT=null;if(DM){VOLD=[];VW=null;DM=null;landFx=null}
+  setFilt('land');sel=null;showTip(null);updFilt();
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  relayout(900);
+  animate([rot[0],-20,0],1,900);
+}
+$('#close').onclick=()=>closePanel();
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(e.defaultPrevented||!$('#results').hidden)return;if(DM){goUp();return}closePanel();cv.focus()}});
+
+/* ---------- government ---------- */
+const N=(t,s,kind,c,r)=>({t,s,k:kind,c:c||[],r});
+const E=(e,n)=>(n.e=e,n);
+function chambers(g){return g.ch&&g.ch.length===2?'Upper: '+g.ch[0]+' · Lower: '+g.ch[1]:'Single chamber'}
+function govTree(c,g){
+  const V=(s,kids)=>N('Voters',s||'Citizens with the vote','ppl',kids);
+  const L=(s,kids)=>N(g.leg||'Legislature',s||chambers(g),'leg',kids,'leg');
+  const J=s=>N(g.court||'Highest court',s||'Top of the judiciary','jud',[],'jud');
+  const CAB=s=>N('Cabinet',s||'Government ministers','exe');
+  const hos=g.hos||'Head of state',hog=g.hog;
+  const PMn=s=>N(hog,s,'exe',[E('leads',CAB())]);
+  switch(c.id){
+  case 'IRN':return[V('Citizens with the vote; candidates are vetted',[
+      E('elect',N('Assembly of Experts','88 senior clerics','rel',[E('chooses',N('Supreme Leader','Highest authority; serves for life','rel',[
+        E('appoints half of',N('Guardian Council','Vets candidates and laws','rel')),
+        E('commands',N('Armed forces and Revolutionary Guard','','mil')),
+        E('appoints',N('Head of the judiciary','Oversees the '+g.court,'jud'))]))])),
+      E('elect',N('President','Head of government','exe',[E('appoints',CAB('Ministers need parliament\'s approval'))])),
+      E('elect',L('Islamic Consultative Assembly; laws need Guardian Council approval'))])];
+  case 'AFG':return[N('Supreme Leader (Amir al-Mu\'minin)','Rules by decree from Kandahar; no constitution','rel',[
+      E('appoints',N('Prime Minister','Heads the Taliban cabinet','exe',[E('leads',CAB('Taliban appointees'))])),
+      E('appoints',N('Provincial governors','','exe')),
+      E('appoints',N('Supreme Court','Applies the Taliban\'s reading of sharia','jud'))]),N('No legislature','Parliament dissolved in 2021','ext')];
+  case 'VAT':return[N('College of Cardinals','Cardinals under 80','rel',[E('elects',N('Pope','Absolute monarch: full legislative, executive and judicial power','rel',[
+      E('appoints',N('Pontifical Commission for Vatican City State','Legislative body of cardinals','leg',[E('led by',N('President of the Governorate','Runs the city state day to day','exe'))])),
+      E('appoints',N('Secretary of State','Diplomacy and the Roman Curia','exe')),
+      E('appoints',N('Vatican tribunals','Courts of the city state','jud'))]))])];
+  case 'ARE':return[N('Rulers of the seven emirates','Hereditary monarchs','mon',[E('form',N('Federal Supreme Council','Highest federal authority','mon',[
+      E('elects',N('President','Ruler of Abu Dhabi by convention','exe',[E('appoints',N('Prime Minister','Ruler of Dubai by convention','exe',[E('leads',CAB('Council of Ministers'))])),E('appoints judges to',J())])),
+      ])),E('appoint half of',L('Advisory; half chosen by a limited electorate'))])];
+  case 'CHE':return[V('Citizens; can force national referendums on any law',[E('elect',L(chambers(g),[
+      E('elects',N('Federal Council','Seven equal ministers who govern collectively','exe',[E('rotates yearly',N('President of the Confederation','First among equals; one-year term','exe'))])),
+      E('elects',J())]))])];
+  case 'LBY':return[N('Government of National Unity','UN-recognised, based in Tripoli','exe',[E('led by',N('Prime Minister','Heads the Tripoli government','exe')),E('alongside',N('Presidential Council','Three-member collective head of state','exe'))]),
+      N('House of Representatives','Elected 2014; based in the east','leg',[E('backs',N('Government of National Stability','Rival eastern government','exe')),E('backs',N('Libyan National Army','Commanded by Khalifa Haftar','mil'))]),J('Nominally national')];
+  case 'YEM':return[N('Presidential Leadership Council','Internationally recognised; based in Aden','exe',[E('appoints',PMn('Runs the recognised government'))]),
+      N('Houthi movement (Ansar Allah)','Controls Sanaa and the populous north','mil',[E('runs',N('Supreme Political Council','Rival government in Sanaa','exe'))]),L('Rarely meets since the war')];
+  case 'PSE':return[N('PLO / Fatah leadership','Represents Palestinians internationally','party',[E('provides',N('President','Elected in 2005; no election since','exe',[E('appoints',PMn('Heads the Palestinian Authority in parts of the West Bank'))]))]),
+      N(g.leg,'Elected 2006; has not met since 2007','leg'),N('Gaza','Run by Hamas from 2007; devastated by war since 2023','mil')];
+  case 'ATA':return[N('Antarctic Treaty Consultative Parties','29 states with decision-making rights','ext',[E('meet in',N('Consultative Meeting','Decides by consensus each year','leg',[E('supported by',N('Secretariat','Buenos Aires','exe'))])),E('freeze',N('Territorial claims','Seven claims, all frozen by the treaty','ext'))])];
+  case 'ESH':return[N('Morocco','Controls about 80% as its southern provinces','exe',[E('administers',N('Moroccan regional councils','','leg'))]),
+      N('Polisario Front','Controls the eastern strip','mil',[E('runs',N('Sahrawi Arab Democratic Republic','Government in exile in Tindouf, Algeria','exe'))]),N('UN mission (MINURSO)','Monitors the ceasefire; referendum never held','ext')];
+  case 'BIH':return[N('High Representative','International overseer with power to impose laws and dismiss officials','ext'),V('',[
+      E('elect',N('Presidency','Three members: Bosniak, Croat, Serb; chair rotates','exe',[E('nominates',PMn('Chair of the Council of Ministers'))])),
+      E('elect',L())]),N('Entities','Federation of BiH and Republika Srpska have their own governments','ext'),J()];
+  case 'SMR':return[V('',[E('elect',L('Single chamber of 60',[E('elects',N('Captains Regent','Two joint heads of state; six-month term','exe')),E('elects',N('Congress of State','Government of secretaries of state','exe',[E('led by',N(hog,'Foreign and political affairs','exe'))]))]))]),J()];
+  case 'AND':return[N('Co-princes','President of France and Bishop of Urgell; ceremonial','mon'),V('',[E('elect',L('Single chamber',[E('elects',PMn('Head of Government'))]))]),J()];
+  case 'MYS':return[N('Conference of Rulers','Nine hereditary state sultans','mon',[E('elects',N('King (Yang di-Pertuan Agong)','Five-year term; largely ceremonial','mon'))]),V('',[E('elect',L(chambers(g),[E('backs',PMn('Needs a majority in the lower house'))]))]),J()];
+  case 'PRK':return[N('Workers\' Party of Korea','Sole ruling party; led by Kim Jong Un','party',[
+      E('controls',N('State Affairs Commission','Chaired by Kim Jong Un, the supreme leader','exe',[E('commands',N('Korean People\'s Army','','mil'))])),
+      E('controls',L('Rubber-stamp; single list of candidates',[E('elects',N('Premier','Runs the cabinet','exe',[E('leads',CAB())])),E('elects',J())]))])];
+  }
+  const sys=g.sys;
+  if(sys==='party')return[N(g.party,'Sole ruling party; its General Secretary is the paramount leader','party',[
+    E('controls',L('Formally the highest organ of state power',[
+      E('elects',N(hos,'Head of state; held by the party leader','exe')),
+      E('elects',N(hog,'Head of government','exe',[E('leads',CAB(c.id==='CHN'?'State Council':''))])),
+      E('elects',J())]))])];
+  if(sys==='absmon'){
+    const kids=[];
+    if(hog&&!/\(also/.test(hos))kids.push(E('appoints',PMn(/Crown Prince/.test(hog)?'Usually the crown prince':'Head of government')));
+    else kids.push(E('chairs',CAB('Council of Ministers')));
+    kids.push(E('appoints',L(c.id==='SWZ'?'Partly elected; political parties barred':'Advisory; limited law-making power')));
+    kids.push(E('appoints judges to',J()));
+    return[N(hos,'Hereditary; holds supreme executive, legislative and judicial authority','mon',kids)];
+  }
+  if(sys==='execmon'){
+    return[N(hos,'Hereditary; holds substantial executive power','mon',[E('appoints',PMn('Head of government')),E('appoints judges to',J())]),
+      V('',[E('elect',L(g.leg&&/suspended/.test(g.leg)?'Suspended by the Amir':chambers(g)))])];
+  }
+  if(sys==='military'){
+    const kids=[E('appoints',PMn('Civilian-led cabinet under military oversight'))];
+    if(g.leg)kids.push(E('oversees',L(/Transition|Advisory|Refoundation/.test(g.leg)?'Appointed transitional body':'Powers curtailed since the takeover')));
+    kids.push(E('appoints judges to',J()));
+    return[N('Armed forces','Took power by force','mil',[E('installs',N(hos,'Head of state and of the ruling junta','mil',kids))])];
+  }
+  if(sys==='territory'){
+    const sov={GRL:'Kingdom of Denmark',FLK:'United Kingdom',NCL:'France',ATF:'France',PRI:'United States'}[c.id]||'Sovereign state';
+    const rep={GRL:'High Commissioner',FLK:'Governor',NCL:'High Commissioner',ATF:'Prefect and Senior Administrator',PRI:'Federal government (Congress)'}[c.id];
+    const top=N(sov,'Holds sovereignty, defence and foreign affairs','ext',[E('head of state',N(hos,'','exe',rep?[E('represented by',N(rep,'','exe'))]:[]))]);
+    if(c.id==='ATF')return[top];
+    return[top,V('Local residents',[E('elect',L('Local legislature',[E(c.id==='PRI'?'works with':'elects',N(hog,'Runs local self-government','exe'))]))]),...(g.court?[J('Top of the local judiciary')]:[])];
+  }
+  if(sys==='semipres'){
+    const PM=PMn('Head of government; answerable to the legislature');
+    return[V('',[E('elect',N(hos,'Directly elected head of state with real powers','exe',[E('appoints',PM)])),E('elect',L())]),J()];
+  }
+  if(sys==='parlmon'){
+    const M=N(hos,'Hereditary, largely ceremonial head of state','mon',g.realm?[E('represented by',N('Governor-General','Acts on the advice of the prime minister','exe'))]:[]);
+    return[M,V('',[E('elect',L(chambers(g),[E('backs',PMn('Head of government; needs the legislature\'s confidence'))]))]),J()];
+  }
+  if(sys==='parlrep'){
+    if(!hog){
+      const P=N(hos,'Head of state and government','exe',[E('appoints',CAB()),E('appoints judges to',J())]);
+      return[V('',[E('elect',L(chambers(g),[E('elects',P)]))])];
+    }
+    const P=N(hos,'Ceremonial head of state; formally appoints the '+hog.toLowerCase().replace(/ \(.*\)/,''),'exe');
+    const leg=L(chambers(g),[E('backs',PMn('Head of government; needs the legislature\'s confidence'))]);
+    if(g.presBy==='leg'){leg.c.unshift(E('elects',P));return[V('',[E('elect',leg)]),J()]}
+    return[V('',[E('elect',P),E('elect',leg)]),J()];
+  }
+  /* presidential (default) */
+  const kids=[];
+  if(hog)kids.push(E('appoints',PMn('Runs day-to-day government')));
+  else kids.push(E('appoints',CAB()));
+  kids.push(E('nominates judges to',J()));
+  const P=N(hos,hog?'Head of state; holds executive power':'Head of state and government','exe',kids);
+  if(g.presBy==='leg')return[V('',[E('elect',L(chambers(g),[E('elects',P)]))])];
+  return[V('',[E('elect',P),E('elect',L())])];
+}
+const ROLEX={YEM:{'Presidential Leadership Council':'hos'},PRK:{'State Affairs Commission':'hos'},CHE:{'President of the Confederation':'hos'},LBY:{'House of Representatives':'leg'},VAT:{'Pontifical Commission for Vatican City State':'leg'}};
+function tagRoles(ns,c,g){
+  const base=x=>(x||'').split(' (')[0];
+  for(const n of ns){
+    if(!n.r){const x=(ROLEX[c.id]||{})[n.t];
+      if(x)n.r=x;else if(g.party&&n.t===g.party)n.r='party';else if(g.hos&&base(n.t)===base(g.hos))n.r='hos';else if(g.hog&&base(n.t)===base(g.hog))n.r='hog';}
+    tagRoles(n.c,c,g);
+  }
+  return ns;
+}
+const PC=20;
+function personHtml(p){
+  const [n,w,i]=p;
+  const href=w?'https://en.wikipedia.org/wiki/'+encodeURIComponent(w.replace(/ /g,'_')):'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(n);
+  const nm=n.split(', ')[0];
+  const ini=nm.split(/\s+/).filter(x=>/^[A-ZÀ-Ý]/.test(x)).map(x=>x[0]).slice(0,2).join('');
+  const face=i==null?'<span class="face ini">'+esc(ini)+'</span>':'<span class="face" style="background-position:-'+((i%PC)*34)+'px -'+(Math.floor(i/PC)*34)+'px"></span>';
+  return '<a class="pp" href="'+esc(href)+'" target="_blank" rel="noopener" title="'+esc(n)+' on Wikipedia">'+face+'<span>'+esc(nm)+'</span></a>';
+}
+let CUR=null;
+function treeHtml(ns){return ns.map(n=>{const ps=n.r&&CUR&&CUR[n.r]||[];return '<li>'+(n.e?'<span class="edge">'+esc(n.e)+'</span>':'')+'<div class="node k-'+n.k+'"><b>'+esc(n.t)+'</b>'+(n.s?'<span>'+esc(n.s)+'</span>':'')+(ps.length?'<div class="ppl">'+ps.map(personHtml).join('')+'</div>':'')+'</div>'+(n.c.length?'<ul>'+treeHtml(n.c)+'</ul>':'')+'</li>'}).join('')}
+const SYSNAME={pres:'Presidential system',semipres:'Semi-presidential system',parlrep:'Parliamentary republic',parlmon:'Constitutional monarchy',execmon:'Monarchy with executive powers',absmon:'Absolute monarchy',party:'One-party state',military:'Military-led government',territory:'Dependent territory',iran:'Theocratic republic',emirate:'Theocratic emirate',vatican:'Ecclesiastical absolute monarchy',uae:'Federation of monarchies',directorial:'Directorial federal republic',divided:'Divided state',treaty:'International treaty regime',disputed:'Disputed territory',palestine:'Partially recognised state'};
+const POWER={pres:'power is concentrated in an elected president',semipres:'power is shared between an elected president and a prime minister',parlrep:'the government answers to parliament',parlmon:'an elected parliament governs under a ceremonial monarch',execmon:'the monarch holds substantial power alongside an elected assembly',absmon:'the monarch rules with few formal limits',party:'a single party controls the state',military:'the armed forces hold power',iran:'clerical institutions override elected ones',emirate:'a clerical leader rules by decree',vatican:'the Pope holds all powers',uae:'hereditary rulers govern collectively',directorial:'power is spread across a seven-member council and direct democracy',divided:'rival governments contest control',territory:'local self-government operates under another state',palestine:'authority is split and elections are long overdue'};
+function band(v){return v>=75?'strong':v>=55?'fair':v>=35?'weak':'very weak'}
+function corrupt(v){return v>=80?'Very low':v>=65?'Low':v>=50?'Moderate':v>=35?'High':'Very high'}
+function colr(v){return v>=65?'var(--ok)':v>=40?'var(--warn)':'var(--danger)'}
+function regime(g){
+  const va=g.w.va;if(va==null)return null;
+  if(g.sys==='military')return 'Military rule';
+  if(['absmon','party','emirate'].includes(g.sys)&&va<50)return 'Authoritarian';
+  return va>=75?'Liberal democracy':va>=55?'Democracy with weaknesses':va>=35?'Hybrid regime':'Authoritarian';
+}
+function govHtml(c){
+  const g=GOV[c.id];if(!g)return '<p class="none">No government data.</p>';
+  const w=g.w||{},rg=regime(g);
+  let h='<div class="gtype"><span class="pill">'+esc(SYSNAME[g.sys]||'Government')+'</span>'+(rg?'<span class="pill">'+esc(rg)+'</span>':'')+'</div>';
+  if(g.type)h+='<p class="gnote">Official form: '+esc(g.type.charAt(0).toUpperCase()+g.type.slice(1))+'.</p>';
+  h+='<h4>Chain of command</h4><ul class="tree">'+(CUR=OFF[c.id]||{},treeHtml(tagRoles(govTree(c,g),c,g)))+'</ul>';
+  h+='<div class="legend"><span><i style="background:var(--info)"></i>people</span><span><i style="background:var(--accent)"></i>executive</span><span><i style="background:var(--ok)"></i>legislature</span><span><i style="background:var(--warn)"></i>judiciary</span><span><i style="background:var(--danger)"></i>monarch, party, military or clergy</span></div>';
+  h+='<h4>Corruption</h4>';
+  if(w.cc!=null){
+    h+='<div class="big"><b>'+corrupt(w.cc)+'</b><span>corruption level</span></div><div class="bars">'+bar('Control of corruption',w.cc)+'</div>';
+  }else h+='<p class="none">Not covered by the index.</p>';
+  h+='<h4>Governing style</h4>';
+  if(w.va!=null){
+    h+='<p class="gnote" style="margin:0 0 12px">'+esc(rg+': '+(POWER[g.sys]||'')+'. Government effectiveness is '+band(w.ge)+', rule of law is '+band(w.rl)+' and political stability is '+band(w.pv)+'.')+'</p>';
+    h+='<div class="bars">'+bar('Voice and accountability',w.va)+bar('Government effectiveness',w.ge)+bar('Rule of law',w.rl)+bar('Political stability',w.pv)+'</div>';
+  }else h+='<p class="gnote" style="margin:0">'+esc((POWER[g.sys]||'').replace(/^./,s=>s.toUpperCase())+'.')+'</p>';
+  h+='<p class="src">Structure: CIA World Factbook, early 2026. Scores: World Bank Worldwide Governance Indicators, 0–100, higher is better. Officeholders: Wikidata, checked against Wikipedia, December 2026. Select a portrait to open their Wikipedia page.</p>';
+  return h;
+}
+function bar(l,v){if(v==null)return '';return '<div class="bar"><label>'+esc(l)+'</label><output>'+v+'</output><div class="tr" role="img" aria-label="'+esc(l)+' '+v+' out of 100"><i style="width:'+v+'%;background:'+colr(v)+'"></i></div></div>'}
+
+/* ---------- panel ---------- */
+let tab='info';
+function density(c){return c.pop&&c.area?c.pop/c.area:null}
+function wiki(t){return 'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(t)+'&title=Special:Search&go=Go'}
+/* ---------- district panel ---------- */
+const PCOLS=8,FCOLS=10;
+const wlink=(t,n)=>t?'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_')):wiki(n);
+const single=s=>(s||'').replace(/ies$/,'y').replace(/([^s])s$/,'$1');
+const plural=s=>/s$/i.test(s)?s:/y$/.test(s)?s.slice(0,-1)+'ies':s+'s';
+const cap1=s=>s?s.charAt(0).toUpperCase()+s.slice(1):'';
+function dPhoto(im,name){
+  if(im==null||!DM)return '';
+  const [sh,i]=String(im).split(':'),c=DM.c,sp=DM.meta.sp||{};
+  if(sh==='cs')return '<div class="dimg" role="img" aria-label="Photo of '+esc(name)+'" style="background-image:url(cities/'+c.id+'.jpg);background-size:300% 100%;background-position:'+(+i*50)+'% 0"></div>';
+  const pk=DPK.im[c.id+'-'+sh];if(!pk)return '';
+  const [b,y0,W,H]=pk,n=+i,col=n%PCOLS,row=Math.floor(n/PCOLS);
+  return '<div class="dimg" role="img" aria-label="Photo of '+esc(name)+'" style="background-image:url(d/'+b+'.jpg);background-size:'+(W/400*100)+'% '+(H/240*100)+'%;background-position:'+(W>400?col*400/(W-400)*100:0)+'% '+((y0+row*240)/(H-240)*100)+'%"></div>';
+}
+/* a profile card for an officeholder: portrait, name, party, and a link to their Wikipedia page */
+function profCard(n,href,face,party){
+  return '<a class="prof" href="'+esc(href)+'" target="_blank" rel="noopener">'+face+'<span><b>'+esc(n)+'</b><small>'+(party?esc(party)+' · ':'')+'Wikipedia ↗</small></span></a>';
+}
+const iniOf=n=>n.split(/\s+/).filter(x=>/^[A-ZÀ-Ý]/.test(x)).map(x=>x[0]).slice(0,2).join('');
+function dPerson(h){
+  const [n,w,party,fi]=h,pk=DPK.im[DM.c.id+'-f'],s=42/68;
+  const face=fi==null||!pk?'<span class="pf ini">'+esc(iniOf(n))+'</span>':'<span class="pf" style="background-image:url(d/'+pk[0]+'.jpg);background-size:'+(pk[2]*s)+'px '+(pk[3]*s)+'px;background-position:-'+((fi%FCOLS)*68*s)+'px -'+((pk[1]+Math.floor(fi/FCOLS)*68)*s)+'px"></span>';
+  return profCard(n,wlink(w,n),face,party);
+}
+function natPerson(p){
+  const [n,w,i]=p,nm=n.split(', ')[0];
+  const face=i==null?'<span class="pf ini">'+esc(iniOf(nm))+'</span>':'<span class="pf" style="background-image:url(people.jpg);background-size:'+(PC*42)+'px auto;background-position:-'+((i%PC)*42)+'px -'+(Math.floor(i/PC)*42)+'px"></span>';
+  return profCard(nm,wlink(w,nm),face);
+}
+/* who governs each level, from the national leaders down to the place being viewed */
+function chainHtml(levels){
+  return '<ul class="chain">'+levels.map((L,i)=>{
+    const ppl=L.people&&L.people.length?'<div class="ppl">'+L.people.join('')+'</div>':'';
+    return '<li class="'+(i===levels.length-1?'cur':'')+'"><span class="lv">'+esc(L.lv)+'</span><span class="of">'+esc(L.of)+(L.sub?' <small>'+esc(L.sub)+'</small>':'')+'</span>'+ppl+(L.nr?'<span class="nr">'+esc(L.nr)+'</span>':'')+'</li>'}).join('')+'</ul>';
+}
+function natLevel(c){
+  const g=GOV[c.id]||{},o=OFF[c.id]||{},ppl=[];
+  for(const p of (o.hos||[]).concat(o.hog||[]))if(!ppl.some(q=>q[0]===p[0]))ppl.push(p);
+  const of=[g.hos,g.hog].filter((x,i,a)=>x&&a.indexOf(x)===i).join(' · ')||'National government';
+  return {lv:c.n,of,people:ppl.map(natPerson),nr:g.leg?'Legislature: '+g.leg:''};
+}
+function unitLevel(lv,u,fallback){
+  const ppl=(u.h||[]).map(dPerson);
+  const of=u.off?cap1(u.off):ppl.length?'Head of government':fallback;
+  const nr=[u.hst?'Head of state: '+u.hst:'',u.leg?'Legislature: '+u.leg:'',!ppl.length?'No current officeholder is recorded in Wikidata.':''].filter(Boolean).join(' · ');
+  return {lv,of,sub:u.n,people:ppl,nr};
+}
+function dUnitType(u,pl){return cap1(u&&u.d||'')||single(pl)}
+const lvWord=(w,fb)=>cap1(single(w).toLowerCase())||fb;
+function subsHtml(list,attr,hl,cap){
+  const L=list.map((u,i)=>[u,i]).sort((a,b)=>(b[0].pop||0)-(a[0].pop||0));
+  const show=L.slice(0,12),rest=L.slice(12);
+  const row=([u,i])=>'<li><button '+attr+'="'+i+'"><span class="sn">'+esc(u.n||'Unnamed')+'</span>'+(i===hl?'<span class="tg">Most populous</span>':'')+(i===cap?'<span class="tg">Seat</span>':'')+'<small>'+(u.pop?compact(u.pop):'')+'</small></button></li>';
+  return '<ul class="subs">'+show.map(row).join('')+rest.map(r=>row(r).replace('<li>','<li class="rst" hidden>')).join('')+'</ul>'+(rest.length?'<button class="more">Show all '+L.length+'</button>':'');
+}
+function dLegend(v,capName,popName,unitWord){
+  if(!v)return '';
+  const same=v.hl&&v.hl.pop>=0&&v.hl.pop===v.hl.cap;
+  return '<h4>On the map</h4><ul class="mk lg">'+
+    (v.hl&&v.hl.pop>=0?'<li><span class="dsw" style="background:'+DCOL.pop+'"></span><span class="lt">Most populous '+unitWord+(same?' and seat of government':'')+'</span><small>'+esc(popName||'')+'</small></li>':'')+
+    (v.hl&&v.hl.cap>=0&&!same?'<li><span class="dsw" style="background:'+DCOL.cap+'"></span><span class="lt">'+cap1(unitWord)+' holding the seat of government</span><small>'+esc(capName||'')+'</small></li>':'')+
+    '<li><span class="sym s-cap"><i></i></span>National capital</li><li><span class="sym s-seat"><i></i></span>Seat of government</li><li><span class="sym s-top"><i></i></span>Largest city or town</li></ul>';
+}
+function dInfoBlock(u,name){
+  const ph=dPhoto(u.im,name);
+  return (ph||u.d?'<section>'+ph+(u.d?'<p class="wdesc">'+esc(cap1(u.d).replace(/([^.!?])$/,'$1.'))+'</p>':'')+'<div class="wlinks"><a href="'+esc(wlink(u.wt,name))+'" target="_blank" rel="noopener">'+esc(u.wt||name)+' on Wikipedia ↗</a></div></section>':'');
+}
+function dPanel(c){
+  const m=DM.meta,f=DM.focus,v=VW,crumbs=[['c',c.n]];
+  const u1=DM.i1!=null?m.u1[DM.i1]:null;
+  let ent=null,title=c.n,sub='Districts',chain=[natLevel(c)],body='',t1w=(m.t1||'regions').toLowerCase();
+  if(u1&&(DM.lvl>=2||f.k==='u1'))crumbs.push(['u1',u1.n]);
+  if(f.k==='c'){
+    const hl=v&&v.hl||{},pu=hl.pop>=0?m.u1[hl.pop]:null,cu=hl.cap>=0?m.u1[hl.cap]:null;
+    body+='<section><div class="kpis"><div>'+m.u1.length+'<small>'+esc(plural(m.t1||'Region'))+'</small></div><div><span class="kt">'+esc(pu?pu.n:'—')+'</span><small>Most populous</small></div><div><span class="kt">'+esc(cu?cu.n:'—')+'</span><small>Seat of government</small></div></div>'+dLegend(v,cu&&cu.n,pu&&pu.n,single(m.t1||'region').toLowerCase())+'</section>';
+    body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'<p class="src">Select a region on the map or below to see who governs it.</p></section>';
+    body+='<section><h3>'+esc(plural(m.t1||'Region'))+'</h3>'+subsHtml(m.u1,'data-u1',hl.pop,hl.cap)+'</section>';
+  }else if(f.k==='u1'){
+    ent=m.u1[f.i];title=ent.n;sub=dUnitType(ent,m.t1)+(ent.d?'':' in '+c.n);
+    chain.push(unitLevel(lvWord(m.t1,'Region'),ent,'Regional government'));
+    const kids=DM.lvl===2&&v&&v.lvl===2?v.info:[];
+    const hl=v&&v.lvl===2?v.hl:{};
+    body+=dInfoBlock(ent,ent.n)+'<section><div class="kpis"><div>'+(ent.pop?compact(ent.pop):'—')+'<small>Population</small></div><div><span class="kt">'+esc(ent.seat?ent.seat[0]:'—')+'</span><small>Seat</small></div><div><span class="kt">'+esc(ent.top?ent.top[0]:'—')+'</span><small>Largest city</small></div></div>'+(kids.length?dLegend(v,hl.cap>=0&&kids[hl.cap].n,hl.pop>=0&&kids[hl.pop].n,single(m.t2||'district').toLowerCase()):'')+'</section>';
+    body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'</section>';
+    if(kids.length)body+='<section><h3>'+esc(plural(m.t2||'Subdivision'))+'</h3>'+subsHtml(kids,'data-u2',hl.pop,hl.cap)+'</section>';
+  }else if(f.k==='u2'){
+    ent=DM.u2[f.j];title=ent.n;sub=dUnitType(ent,m.t2);crumbs.push(['u2',ent.n]);
+    chain.push(unitLevel(lvWord(m.t1,'Region'),u1,'Regional government'),unitLevel(lvWord(m.t2,'District'),ent,'Local government'));
+    body+=dInfoBlock(ent,ent.n)+'<section><div class="kpis"><div>'+(ent.pop?compact(ent.pop):'—')+'<small>Population</small></div><div><span class="kt">'+esc(ent.seat?ent.seat[0]:'—')+'</span><small>Seat</small></div><div><span class="kt">'+esc(ent.top?ent.top[0]:'—')+'</span><small>Largest town</small></div></div></section>';
+    body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'</section>';
+  }else if(f.k==='city'||f.k==='kid'){
+    const cy=DM.city;crumbs.push(['city',cy.n]);
+    if(u1)chain.push(unitLevel(lvWord(m.t1,'Region'),u1,'Regional government'));
+    chain.push(unitLevel('City',cy,'City government'));
+    const hl=v&&v.lvl===3?v.hl:{},kids=v&&v.lvl===3?v.info:[];
+    if(f.k==='kid'){
+      ent=cy.kids[f.j];title=ent.n;sub=dUnitType(ent,'District')+' of '+cy.n;crumbs.push(['kid',ent.n]);
+      chain.push(unitLevel('District',ent,'District government'));
+      body+=dInfoBlock(ent,ent.n)+'<section><div class="kpis"><div>'+(ent.pop?compact(ent.pop):'—')+'<small>Population</small></div><div><span class="kt">'+esc(cy.n)+'</span><small>City</small></div><div><span class="kt">'+(f.j===cy.seat?'Yes':'No')+'</span><small>Seat of city government</small></div></div></section>';
+      body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'</section>';
+    }else{
+      ent=cy;title=cy.n;sub=DM.cityPlace&&DM.cityPlace.k.ncap?'Capital of '+c.n:'City in '+(u1&&u1.n!==cy.n?u1.n+', ':'')+c.n;
+      const pk=hl.pop>=0?kids[hl.pop]:null,ck=hl.cap>=0?kids[hl.cap]:null;
+      body+=dInfoBlock(cy,cy.n)+'<section><div class="kpis"><div>'+(cy.pop?compact(cy.pop):'—')+'<small>Population</small></div><div>'+kids.length+'<small>Districts</small></div><div><span class="kt">'+esc(pk?pk.n:'—')+'</span><small>Most populous</small></div></div>'+dLegend(v,ck&&ck.n,pk&&pk.n,'district')+'</section>';
+      body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'</section>';
+      body+='<section><h3>Districts and neighbourhoods</h3>'+subsHtml(kids,'data-kid',hl.pop,hl.cap)+'</section>';
+    }
+  }else if(f.k==='place'){
+    const d=f.d,ru=f.ri>=0?m.u1[f.ri]:null;title=d.n;
+    sub=d.k.ncap?'National capital':d.k.seat?'Seat of government':'Largest town';
+    if(ru&&!crumbs.some(x=>x[0]==='u1'))crumbs.push(['u1',ru.n]);
+    if(ru)chain.push(unitLevel(lvWord(m.t1,'Region'),ru,'Regional government'));
+    body+='<section><div class="kpis"><div>'+(d.pop?compact(d.pop):'—')+'<small>Population</small></div><div><span class="kt">'+esc(ru?ru.n:'—')+'</span><small>'+esc(dUnitType(ru,m.t1)||'Region')+'</small></div><div><span class="kt">'+esc(c.n)+'</span><small>Country</small></div></div><div class="wlinks"><a href="'+esc(wiki(d.n+', '+c.n))+'" target="_blank" rel="noopener">'+esc(d.n)+' on Wikipedia ↗</a></div><p class="src">A district map of this town is not available.</p></section>';
+    body+='<section><h3>Chain of power</h3>'+chainHtml(chain)+'</section>';
+  }
+  $('#pname').textContent=title;$('#poff').textContent=sub;
+  const cr='<nav class="crumbs" aria-label="Where you are">'+crumbs.map(([k,n],i)=>i===crumbs.length-1?'<span>'+esc(n)+'</span>':'<button data-go="'+k+'">'+esc(n)+'</button>').join(' › ')+'</nav>';
+  $('#pbody').innerHTML='<section style="padding-bottom:6px">'+cr+'</section>'+body+'<section><p class="src">Boundaries: geoBoundaries (CC BY 4.0) and OpenStreetMap contributors (ODbL). Places and populations: GeoNames and Wikidata. Officeholders and photos: Wikidata and Wikimedia Commons, December 2026; offices without a recorded holder are left blank.</p></section>';
+  $('#pbody').scrollTop=0;
+  const B=$('#pbody');
+  for(const b of B.querySelectorAll('[data-go]'))b.onclick=()=>{const g=b.dataset.go;
+    if(g==='c')goL1();else if(g==='u1'){if(DM.lvl===3&&DM.i1!=null)goL2(DM.i1);else if(DM.lvl===2){DM.focus={k:'u1',i:DM.i1};VW.sel=-1;req();renderPanel(c)}else goL1()}
+    else if(g==='city'){DM.focus={k:'city'};VW.sel=-1;req();renderPanel(c)}
+    else if(g==='u2'){DM.focus={k:'u1',i:DM.i1};VW.sel=-1;req();renderPanel(c)}};
+  for(const b of B.querySelectorAll('[data-u1]'))b.onclick=()=>goL2(+b.dataset.u1);
+  for(const b of B.querySelectorAll('[data-u2],[data-kid]'))b.onclick=()=>zoomUnit(+(b.dataset.u2??b.dataset.kid));
+  const mo=B.querySelector('.more');if(mo)mo.onclick=()=>{for(const r of B.querySelectorAll('.rst'))r.hidden=false;mo.remove()};
+}
+function renderPanel(c){
+  fl($('#pflag'),c,innerWidth<=760?32:40);$('#pflag').setAttribute('aria-label','Flag of '+c.n);
+  panel.classList.toggle('dmode',!!DM);
+  if(DM){dPanel(c);return}
+  $('#pname').textContent=c.n;
+  $('#poff').textContent=c.o!==c.n?c.o:'';
+  renderTab(c);
+}
+function renderTab(c){
+  $('#t-info').setAttribute('aria-selected',String(tab==='info'));$('#t-hist').setAttribute('aria-selected',String(tab==='hist'));
+  $('#pbody').innerHTML=tab==='info'?infoHtml(c):histHtml(c);
+  $('#pbody').scrollTop=0;
+  for(const b of $('#pbody').querySelectorAll('.chip'))b.onclick=()=>select(byCode[b.dataset.id]);
+  focusW='';req();
+  for(const b of $('#pbody').querySelectorAll('.wbtn'))b.onclick=()=>{
+    const open=b.getAttribute('aria-expanded')!=='true',d=b.nextElementSibling;
+    for(const o of $('#pbody').querySelectorAll('.wbtn[aria-expanded="true"]'))if(o!==b){o.setAttribute('aria-expanded','false');o.nextElementSibling.hidden=true}
+    b.setAttribute('aria-expanded',String(open));d.hidden=!open;
+    const im=d.querySelector('.wimg');if(open&&im&&!im.style.backgroundImage)im.style.backgroundImage='url('+im.dataset.src+')';
+    focusW=open?b.dataset.i:'';req();
+  };
+}
+$('#t-info').onclick=()=>{tab='info';sel&&renderTab(sel)};
+$('#t-hist').onclick=()=>{tab='hist';sel&&renderTab(sel)};
+function infoHtml(c){
+  const d=density(c),g=GEO[c.id]||{},x=X[c.id]||{};
+  const kpis=[[c.pop?compact(c.pop):'—','Population'],[c.area?compact(Math.round(c.area))+' km²':'—','Area'],[d==null?'—':d<1?'<1':fmt(Math.round(d)),'People per km²']];
+  const rows=[['Capital',c.cap.join(', ')||'None'],['Languages',c.lang.join(', ')||'—'],['Currency',c.cur.join(', ')||'—']];
+  const nb=c.b.map(id=>byCode[id]).filter(Boolean).sort((a,b)=>a.n.localeCompare(b.n));
+  const li=(cls,name,note)=>'<li><span class="sym '+cls+'"><i></i></span>'+esc(name)+(note?'<small>'+esc(note)+'</small>':'')+'</li>';
+  const drop=(key,cls,name,note,t,ds,src,pos,fl,fallback,bg)=>{
+    const href=t?'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_')):fallback;
+    return '<li class="wli"><button class="wbtn" aria-expanded="false" aria-controls="dd'+key+'" data-i="'+key+'"><span class="sym '+cls+'"><i></i></span><span class="wn">'+esc(name)+'</span>'+(note?'<small>'+esc(note)+'</small>':'')+'<span class="chev" aria-hidden="true"></span></button>'+
+      '<div class="wdrop" id="dd'+key+'" hidden>'+(src?'<div class="wimg" role="img" aria-label="Photo of '+esc(name)+'" data-src="'+esc(src)+'" style="'+(bg||'background-position:'+pos+'% 0')+'"></div>':'')+
+      (ds?'<p class="wdesc">'+esc(ds[0].toUpperCase()+ds.slice(1))+'</p>':'')+
+      '<div class="wlinks"><a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(t||name)+' on Wikipedia ↗</a>'+(fl?'<a class="wcred" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(fl.replace(/ /g,'_'))+'" target="_blank" rel="noopener">Photo: Wikimedia Commons</a>':'')+'</div></div></li>'};
+  const cd=CIT[c.id]||[];
+  /* capitals lead the list with their own symbol; k entries are capitals outside the three largest cities */
+  const ks=g.k||[],role=q=>q.r||'Capital';
+  const cityRow=(i,q)=>{const ci=g.ci[i],[t,ds,im,fl]=cd[i]||[];return drop('c'+i,q?'s-cap':'s-city',ci[0],(q?role(q)+' · ':'')+compact(ci[3]),t,ds,im?'cities/'+c.id+'.jpg':'',i*50,fl,wiki(ci[0]))};
+  const cities=ks.map((q,j)=>q.i!=null?cityRow(q.i,q):drop('k'+j,'s-cap',q.n,role(q)+(q.p?' · '+compact(q.p):''),q.t,q.d,q.im!=null?'cities/caps.jpg':'',0,q.f,wiki(q.n),q.im!=null?'background-size:100% '+(CAPN*100)+'%;background-position:0 '+(q.im/(CAPN-1)*100)+'%':'')).join('')+
+    (g.ci||[]).map((ci,i)=>ks.some(q=>q.i===i)?'':cityRow(i)).join('');
+  const wd=WON[c.id]||[];
+  const wonders=(x.w||[]).map((w,i)=>{const [t,ds,im,fl]=wd[i]||[];return drop('w'+i,'s-wonder',w[0],'',t,ds,im?'wonders/'+c.id+'.jpg':'',i*50,fl,wiki(w[0]))}).join('');
+  const rivers=(g.rv||[]).map(r=>li('s-river',r[1])).join('');
+  return '<section><div class="kpis">'+kpis.map(([v,l])=>'<div>'+esc(v)+'<small>'+esc(l)+'</small></div>').join('')+'</div></section>'+
+    '<section><h3>At a glance</h3><dl>'+rows.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl></section>'+
+    '<section><h3>On the map</h3>'+
+      '<h4 style="margin-top:0">'+(ks.length?(ks.length>1?'Capitals':'Capital')+' and largest cities':'Largest cities')+'</h4>'+(cities?'<ul class="mk">'+cities+'</ul>':'<p class="none">No cities.</p>')+
+      '<h4>Natural wonders</h4>'+(wonders?'<ul class="mk">'+wonders+'</ul>':'<p class="none">None listed.</p>')+
+      '<h4>Major rivers</h4>'+(rivers?'<ul class="mk">'+rivers+'</ul>':'<p class="none">No major rivers.</p>')+
+    '</section>'+
+    '<section><h3>Government</h3>'+govHtml(c)+'</section>'+
+    '<section><h3>Borders</h3>'+(nb.length?'<div class="chips">'+nb.map(n=>'<button class="chip" data-id="'+esc(n.id)+'">'+flagTag(n,18)+esc(n.n)+'</button>').join('')+'</div>':'<p class="none">No land borders.</p>')+'</section>';
+}
+function histHtml(c){
+  const yr=v=>+((String(v).match(/\d{4}/)||[0])[0]);
+  const h=((X[c.id]||{}).h||[]).map((e,i)=>[e,i]).sort((a,b)=>yr(b[0][0])-yr(a[0][0])||b[1]-a[1]).map(e=>e[0]);
+  return '<section><h3>The last 100 years</h3>'+(h.length?'<ol class="hist">'+h.map(([y,t,wt,bl])=>'<li><span class="yr">'+esc(y)+'</span><div><p>'+esc(t)+'</p>'+(bl?'<p class="blurb">'+esc(bl)+'</p>':'')+'<a href="'+esc(wiki(wt))+'" target="_blank" rel="noopener">'+esc(wt)+' on Wikipedia ↗</a></div></li>').join('')+'</ol>':'<p class="none">No events listed.</p>')+'</section>';
+}
+
+/* ---------- search, random, progress ---------- */
+const q=$('#q'),res=$('#results'),box=q.parentElement;let hits=[],hi=0;
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function renderHits(){
+  res.hidden=!hits.length;box.setAttribute('aria-expanded',String(!!hits.length));
+  res.innerHTML=hits.map((c,i)=>'<li role="option" id="opt'+i+'" aria-selected="'+(i===hi)+'" data-id="'+esc(c.id)+'">'+flagTag(c,20)+esc(c.n)+'<small>'+esc(c.cap[0]||'')+'</small></li>').join('');
+  q.setAttribute('aria-activedescendant',hits.length?'opt'+hi:'');
+}
+q.addEventListener('input',()=>{
+  const v=norm(q.value.trim());hi=0;
+  if(!v){hits=[];renderHits();return}
+  hits=LIST.filter(c=>norm(c.n).includes(v)||norm(c.o).includes(v)||c.cap.some(x=>norm(x).startsWith(v))).sort((a,b)=>(norm(b.n).startsWith(v))-(norm(a.n).startsWith(v))||a.n.localeCompare(b.n)).slice(0,8);
+  renderHits();
+});
+q.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'&&hits.length){e.preventDefault();hi=(hi+1)%hits.length;renderHits()}
+  else if(e.key==='ArrowUp'&&hits.length){e.preventDefault();hi=(hi-1+hits.length)%hits.length;renderHits()}
+  else if(e.key==='Enter'&&hits[hi]){e.preventDefault();choose(hits[hi])}
+  else if(e.key==='Escape'){hits=[];renderHits();q.blur()}
+});
+res.addEventListener('pointerdown',e=>{const li=e.target.closest('li');if(li){e.preventDefault();choose(byCode[li.dataset.id])}});
+q.addEventListener('blur',()=>setTimeout(()=>{hits=[];renderHits()},150));
+function choose(c){q.value='';hits=[];renderHits();select(c)}
+$('#rand').onclick=()=>{const pool=LIST.filter(c=>c.id!==(sel&&sel.id));const un=pool.filter(c=>!visited.has(c.id));const p=un.length?un:pool;select(p[Math.floor(Math.random()*p.length)])};
+function updateStat(){
+  $('#cnt').textContent=visited.size;$('#tot').textContent=LIST.length;
+  $('#barfill').style.width=(LIST.length?visited.size/LIST.length*100:0)+'%';
+  $('#reset').hidden=!visited.size;
+}
+$('#reset').onclick=()=>{visited=new Set();store.set('ge-visited',[]);updateStat();req()};
+function fromHash(){const id=location.hash.slice(1).toUpperCase();if(byCode[id]&&(!sel||sel.id!==id))select(byCode[id])}
+addEventListener('hashchange',fromHash);
+addEventListener('resize',resize);
+
+const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+Promise.all([J('world.json'),J('countries.json'),J('geo.json'),J('gov.json'),J('officials.json').catch(()=>({})),J('wonders.json').catch(()=>({})),J('cities.json').catch(()=>({}))]).then(([topo,list,geo,gov,off,won,cit])=>{
+  GEO=geo;GOV=gov;OFF=off;WON=won;CIT=cit;
+  LIST=list.sort((a,b)=>a.n.localeCompare(b.n));
+  for(const c of LIST)byCode[c.id]=c;
+  const grouped={};
+  for(const f of topojson.feature(topo,topo.objects.countries).features)(grouped[f.id]=grouped[f.id]||[]).push(f);
+  features=Object.entries(grouped).map(([id,fs])=>{
+    const g=fs.length===1?fs[0]:{type:'Feature',id,geometry:topojson.merge(topo,topo.objects.countries.geometries.filter(x=>x.id===id))};
+    g.id=id;g.bb=d3.geoBounds(g);g.fit=fitOf(g);byId[id]=g;return g;
+  });
+  topoMesh=topojson.mesh(topo,topo.objects.countries,(a,b)=>a!==b);
+  dots=LIST.filter(c=>!byId[c.id]&&c.ll);
+  updateStat();resize();
+  const ld=$('#loading');ld.style.opacity=0;setTimeout(()=>ld.remove(),400);
+  requestAnimationFrame(loop);
+  fromHash();
+  J('rivers.json').then(r=>{RIV=r;req()}).catch(()=>{});
+  J('d/index.json').then(d=>{DPK=d;for(const id of d.ids)DSET[id]=1;updFilt()}).catch(()=>{});
+}).catch(()=>{$('#loading').textContent='Could not load the map. Please reload the page.'});
+};
+{
+const LIBS=[
+  ['d3',['https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js','https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js','https://unpkg.com/d3@7.9.0/dist/d3.min.js']],
+  ['topojson',['https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js','https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js','https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js']]
+];
+const load=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s);setTimeout(no,12000)});
+const fail=msg=>{const l=document.getElementById('loading');if(l)l.innerHTML='<div style="max-width:420px;padding:20px;text-align:center"><p style="margin:0 0 6px;color:var(--text);font-weight:500">The globe could not load.</p><p style="margin:0">'+msg+'</p></div>'};
+(async()=>{
+  for(const [name,urls] of LIBS){
+    let ok=!!window[name];
+    for(const u of urls){if(ok)break;try{await load(u);ok=!!window[name]}catch(e){}}
+    if(!ok){fail('Its map library could not be downloaded. Your network, browser or an ad-blocker may be blocking public code sites (cdnjs, jsDelivr, unpkg). Try another network or browser, or allow this page in the blocker, then reload.');return}
+  }
+  try{window.startApp()}catch(e){console.error(e);fail('Something went wrong while starting. Please reload the page.')}
+})();
+}
+</script>
+</body>
+</html>
