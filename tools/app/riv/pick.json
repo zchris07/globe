@@ -425,7 +425,7 @@
 "Shebele": {
 "t": "Shebelle River",
 "c": [
-"Beledweyne 02.jpg"
+"ATMIS Support in Beletweyne.jpg"
 ]
 },
 "Kemi": {
@@ -506,9 +506,7 @@
 },
 "Mbini": {
 "t": "Benito River",
-"c": [
-"Sendje 17 04 2020.jpg"
-]
+"c": []
 },
 "Haliacmon": {
 "t": "Haliacmon",
@@ -844,9 +842,7 @@
 },
 "Ruvuma": {
 "t": "Ruvuma River",
-"c": [
-"Near the Cataracts of the Rovuma.jpg"
-]
+"c": []
 },
 "Sénégal": {
 "t": "Senegal River",
@@ -1232,7 +1228,8 @@
 "t": "Red River (Asia)",
 "c": [
 "Yuanyang-to-honghe-1.jpg"
-]
+],
+"y": 1
 },
 "Vaal": {
 "t": "Vaal River",
