@@ -256,7 +256,7 @@ const X=window.X||{};
 
 const cv=$('#globe'),ctx=cv.getContext('2d');
 let W=0,H=0,DPR=1,k=1,rot=[-10,-20,0],dragging=false;
-let features=[],byId={},dots=[],hover=null,sel=null,topoMesh=null,GEO={},GOV={},RIV={},OFF={},WON={},CIT={},marks=[];
+let features=[],byId={},dots=[],hover=null,sel=null,topoMesh=null,GEO={},GOV={},RIV={},OFF={},WON={},CIT={},RINF={},marks=[],tags=[];
 let visited=new Set(store.get('ge-visited',[]));
 const proj=d3.geoOrthographic().clipAngle(90).precision(.3);
 const path=d3.geoPath(proj,ctx);
@@ -385,7 +385,7 @@ function draw(){
     ctx.fill();
   }
   if(topoMesh&&!fine){ctx.beginPath();path(topoMesh);ctx.strokeStyle=P.edge;ctx.lineWidth=.6;ctx.stroke()}
-  marks=[];
+  marks=[];tags=[];
   if(sel&&byId[sel.id]&&!fine){
     ctx.beginPath();path(byId[sel.id]);ctx.strokeStyle=P.selEdge;ctx.lineWidth=1.4;ctx.stroke();
   }
@@ -404,7 +404,7 @@ function draw(){
 function drawOverlay(c){
   const g=GEO[c.id]||{},x=X[c.id]||{},f=byId[c.id];
   /* each river lists the pieces to draw, including those that carry on into bordering countries */
-  const rn=(g.rv||[]).map(([raw,name,ps])=>({name,l:(ps||[[raw]]).flatMap(([n,ix])=>RIV[n]?(ix?ix.map(i=>RIV[n][i]):RIV[n]):[])})).filter(r=>r.l.length);
+  const rn=(g.rv||[]).map(([raw,name,ps],i)=>({name,i,l:(ps||[[raw]]).flatMap(([n,ix])=>RIV[n]?(ix?ix.map(i=>RIV[n][i]):RIV[n]):[])})).filter(r=>r.l.length);
   const rv=rn.map(r=>r.l);let rshapes=[];
   /* leaving for districts: everything fades; coming back: rivers draw down their course, landmarks pop back in */
   const now=performance.now(),fx=landFx&&(landFx.mode==='out'||now<landFx.t0+2200)?landFx:null;
@@ -457,7 +457,7 @@ function drawOverlay(c){
       if(b[0]<4||b[2]>W-4)continue;
       if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
       if(lab.some(o=>o!==m&&o.x>b[0]-4&&o.x<b[2]+4&&o.y>b[1]-4&&o.y<b[3]+4))continue;
-      boxes.push(b);
+      boxes.push(b);if(!DM)tags.push({b,p:m.p});
       ctx.lineWidth=3.2;ctx.strokeStyle=P.halo;ctx.lineJoin='round';ctx.strokeText(t,lx,ly);
       ctx.fillStyle=m.p.kind==='wonder'?'#3d5530':P.label;ctx.fillText(t,lx,ly);
       break;
@@ -565,6 +565,7 @@ function labelRivers(c,f,rn,shapes,lab,boxes,fade){
     if(!RL.at[ri])RL.at[ri]=proj.invert(best.mid);
     if(!kept)(RL.set=RL.set||{})[ri]={g:best.g,mid:best.mid,ll:proj.invert(best.mid)};
     for(const [x,y] of best.g)placed.push([x,y]);
+    if(!DM)tags.push({p:{kind:'river',name:r.name,key:'r'+r.i},g:best.g.map(([x,y,a])=>[x+Math.sin(a)*size*.3,y-Math.cos(a)*size*.3]),r:size*.8,c:shapes.filter(s=>s.ri===ri).map(s=>s.c),f});
     ctx.globalAlpha=al*fade;
     for(const pass of [0,1])best.g.forEach(([x,y,an],m)=>{ctx.save();ctx.translate(x,y);ctx.rotate(an);
       if(pass){ctx.fillStyle='#2f5a78';ctx.fillText(ch[m],0,0)}else{ctx.lineWidth=3;ctx.lineJoin='round';ctx.strokeStyle='rgba(226,211,186,.8)';ctx.strokeText(ch[m],0,0)}ctx.restore()});
@@ -574,7 +575,14 @@ function labelRivers(c,f,rn,shapes,lab,boxes,fade){
 if(document.fonts&&document.fonts.load)document.fonts.load('italic 500 14px Fraunces').then(()=>req()).catch(()=>{});
 
 const CAPN=17;/* photos in cities/caps.jpg */
-function hitMark(x,y){let b=null,bd=10;for(const m of marks){const d=Math.hypot(m.x-x,m.y-y);if(d<=bd){bd=d;b=m.p}}return b}
+/* what is under the pointer: a symbol first, then a name, then the water of a river itself (inside the selected country) */
+function hitMark(x,y){
+  let b=null,bd=10;for(const m of marks){const d=Math.hypot(m.x-x,m.y-y);if(d<=bd){bd=d;b=m.p}}if(b)return b;
+  for(const t of tags)if(t.b&&x>=t.b[0]-2&&x<=t.b[2]+2&&y>=t.b[1]-3&&y<=t.b[3]+4)return t.p;
+  for(const t of tags)if(t.g&&t.g.some(q=>Math.hypot(q[0]-x,q[1]-y)<t.r))return t.p;
+  const ll=proj.invert([x,y]);
+  for(const t of tags)if(t.c&&t.c.some(c=>c.some((q,i)=>{const p=c[Math.max(0,i-1)],dx=q[0]-p[0],dy=q[1]-p[1],L=dx*dx+dy*dy,u=L?Math.max(0,Math.min(1,((x-p[0])*dx+(y-p[1])*dy)/L)):0;return Math.hypot(p[0]+dx*u-x,p[1]+dy*u-y)<6}))&&ll&&d3.geoContains(t.f,ll))return t.p;
+  return null}
 
 /* ---------- districts ----------
    Boundaries are written onto the map the way the stroop words are: every border is one stroke that draws from its
@@ -987,7 +995,7 @@ cv.addEventListener('pointermove',e=>{
   const dx=e.clientX-last[0],dy=e.clientY-last[1];last=[e.clientX,e.clientY];moved+=Math.abs(dx)+Math.abs(dy);
   const f=.25/k;rot[0]+=dx*f;rot[1]=Math.max(-90,Math.min(90,rot[1]-dy*f));req();showTip(null);
 });
-/* clicking a city dot or wonder diamond opens its drop-down in the Info tab */
+/* clicking a city, wonder or river, on its symbol or its name, opens its drop-down in the Info tab */
 function openMark(p){
   if(!sel||!p.key)return;
   if(tab!=='info'){tab='info';renderTab(sel)}
@@ -1020,7 +1028,7 @@ cv.addEventListener('keydown',e=>{
 const tip=$('#tip');
 function showTip(c,x,y,m){
   if(!c&&!m){tip.style.display='none';return}
-  if(m){$('#tipf').style.display='none';$('#tipn').innerHTML=esc(m.name)+' <small>'+(m.kind==='city'?'city · '+compact(m.pop):'natural wonder')+'</small>'}
+  if(m){$('#tipf').style.display='none';$('#tipn').innerHTML=esc(m.name)+' <small>'+(m.kind==='city'?'city'+(m.pop?' · '+compact(m.pop):''):m.kind==='river'?'river':'natural wonder')+'</small>'}
   else{const f=$('#tipf');f.style.display='';fl(f,c,20);$('#tipn').textContent=c.n}
   tip.style.display='flex';
   const tw=tip.offsetWidth;tip.style.left=Math.min(x+14,innerWidth-tw-8)+'px';tip.style.top=(y+16)+'px';
@@ -1381,7 +1389,6 @@ function infoHtml(c){
   const kpis=[[c.pop?compact(c.pop):'—','Population'],[c.area?compact(Math.round(c.area))+' km²':'—','Area'],[d==null?'—':d<1?'<1':fmt(Math.round(d)),'People per km²']];
   const rows=[['Capital',c.cap.join(', ')||'None'],['Languages',c.lang.join(', ')||'—'],['Currency',c.cur.join(', ')||'—']];
   const nb=c.b.map(id=>byCode[id]).filter(Boolean).sort((a,b)=>a.n.localeCompare(b.n));
-  const li=(cls,name,note)=>'<li><span class="sym '+cls+'"><i></i></span>'+esc(name)+(note?'<small>'+esc(note)+'</small>':'')+'</li>';
   const drop=(key,cls,name,note,t,ds,src,pos,fl,fallback,bg)=>{
     const href=t?'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_')):fallback;
     return '<li class="wli"><button class="wbtn" aria-expanded="false" aria-controls="dd'+key+'" data-i="'+key+'"><span class="sym '+cls+'"><i></i></span><span class="wn">'+esc(name)+'</span>'+(note?'<small>'+esc(note)+'</small>':'')+'<span class="chev" aria-hidden="true"></span></button>'+
@@ -1396,7 +1403,7 @@ function infoHtml(c){
     (g.ci||[]).map((ci,i)=>ks.some(q=>q.i===i)?'':cityRow(i)).join('');
   const wd=WON[c.id]||[];
   const wonders=(x.w||[]).map((w,i)=>{const [t,ds,im,fl]=wd[i]||[];return drop('w'+i,'s-wonder',w[0],'',t,ds,im?'wonders/'+c.id+'.jpg':'',i*50,fl,wiki(w[0]))}).join('');
-  const rivers=(g.rv||[]).map(r=>li('s-river',r[1])).join('');
+  const rivers=(g.rv||[]).map((r,i)=>{const [t,ds,im,fl]=RINF[r[1]+':'+c.id]||RINF[r[1]]||[];return drop('r'+i,'s-river',r[1],'',t,ds,im?'rivers/'+im+'.jpg':'',0,fl,wiki(r[1]+' river'),'background-size:cover;background-position:center')}).join('');
   return '<section><div class="kpis">'+kpis.map(([v,l])=>'<div>'+esc(v)+'<small>'+esc(l)+'</small></div>').join('')+'</div></section>'+
     '<section><h3>At a glance</h3><dl>'+rows.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl></section>'+
     '<section><h3>On the map</h3>'+
@@ -1448,8 +1455,8 @@ addEventListener('hashchange',fromHash);
 addEventListener('resize',resize);
 
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
-Promise.all([J('world.json'),J('countries.json'),J('geo.json'),J('gov.json'),J('officials.json').catch(()=>({})),J('wonders.json').catch(()=>({})),J('cities.json').catch(()=>({}))]).then(([topo,list,geo,gov,off,won,cit])=>{
-  GEO=geo;GOV=gov;OFF=off;WON=won;CIT=cit;
+Promise.all([J('world.json'),J('countries.json'),J('geo.json'),J('gov.json'),J('officials.json').catch(()=>({})),J('wonders.json').catch(()=>({})),J('cities.json').catch(()=>({})),J('riverinfo.json').catch(()=>({}))]).then(([topo,list,geo,gov,off,won,cit,rinf])=>{
+  GEO=geo;GOV=gov;OFF=off;WON=won;CIT=cit;RINF=rinf;
   LIST=list.sort((a,b)=>a.n.localeCompare(b.n));
   for(const c of LIST)byCode[c.id]=c;
   const grouped={};
