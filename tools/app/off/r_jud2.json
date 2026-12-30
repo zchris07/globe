@@ -1,0 +1,2703 @@
+{
+  "head" : {
+    "vars" : [ "iso", "body", "bodyLabel", "off", "offLabel", "p", "pLabel", "img", "art", "start" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83019"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/C%C3%A1rmen_L%C3%BAcia"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1rmen%20L%C3%BAcia%20em%202016%2002%20%28cropped%203x4%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carmen Lúcia"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q506261"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Valery_Zorkin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584759"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104878255"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Valery%20Zorkin%20official%20portrait.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Russia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chairman of the Constitutional Court of Russia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Valery Zorkin"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2003-02-21T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q702356"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cao_Jianming"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2682024"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17279692"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Cao%20Jianming.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme People's Procuratorate of the People's Republic of China"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Procurator-General of the Supreme People's Procuratorate"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cao Jianming"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2008-01-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11153"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/John_Roberts"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "USA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11201"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11147"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20roberts%20CJ.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of the United States"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the United States"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John Roberts"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2005-09-29T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q867733"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Joaquim_Barbosa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Joaquim%20barbosa%20stf.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joaquim Barbosa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q977974"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pierre_Joxe"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1137614"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23956505"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20joxe.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Audit"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "First President of the Court of Auditors of France"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pierre Joxe"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1085017"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Christoph_Grabenwarter"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AUT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q873868"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41436150"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/VfGH-Pr%C3%A4sident%20Christoph%20Grabenwarter%202020.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Austria"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Constitutional Court (Austria)"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christoph Grabenwarter"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-19T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2362405"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gilmar_Mendes"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gilmar%20Mendes%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gilmar Mendes"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3009637"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/C%C3%A1ndido_Conde-Pumpido"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1566394"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28518041"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1ndido%20Conde-Pumpido.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Spain"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Constitutional Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cándido Conde-Pumpido"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-11T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3051421"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ellen_Gracie_Northfleet"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ellen%20Gracie%20Northfleet%20December.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ellen Gracie"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3275959"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tomas_Davulis"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LTU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1474348"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131807424"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Tomas%20Davulis.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Lithuania"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Constitutional Court of Lithuania"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tomas Davulis"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-04-21T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3431309"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Richard_Wagner_(judge)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CAN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q196615"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1339242"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Honourable%20Richard%20Wagner.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Canada"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Canada"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Richard Wagner"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-12-18T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3509658"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ayres_Britto"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20ayres%20britto.JPG"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carlos Ayres Britto"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3624733"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Luiz_Fux"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/19.12.2025%20-%20Luiz%20Fux.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luiz Fux"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124596377"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/P%C3%A1l_Sonnevend"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "HUN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q923292"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q122974450"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Hungary"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Constitutional Court of Hungary"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pál Sonnevend"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-02T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130223431"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Isabel_Perell%C3%B3"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19746"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29934477"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Isabel%20Perell%C3%B3%202024%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Spain"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Supreme Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Isabel Perelló"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-09-04T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134708278"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hugo_Aguilar_Ortiz"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MEX"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130925"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6085566"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Justice of the Nation"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Justice of the Nation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hugo Aguilar"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136281795"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pasquale_D%27Ascola"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ITA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1135541"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63346594"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Cassation"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pasquale D'Ascola"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-09T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137385268"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lia_Savonea"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ROU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5755230"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131344736"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "High Court of Cassation and Justice"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the High Court of Cassation and Justice"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lia Savonea"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-08-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3625473"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cezar_Peluso"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Cezar%20Peluso%202011.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cezar Peluso"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4571856"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Toril_Marie_%C3%98ie"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1574420"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1772291"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Toril%20Marie%20%C3%98ie%20p%C3%A5%20Sentralbanksjefens%20%C3%A5rstale%202018%20%28175322%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Norway"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Supreme Court of Norway"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Toril Marie Øie"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-03-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6154327"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Janice_Pereira"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRD"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3001122"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113679784"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Janice%20Pereira%20ECSC%20%28cropped%29.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eastern Caribbean Supreme Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Eastern Caribbean Supreme Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Janice Pereira"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-09-28T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6828828"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Michael_Briggs,_Lord_Briggs_of_Westbourne"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GBR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1122261"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7241377"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lord%20Briggs%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of the United Kingdom"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of the United Kingdom"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Briggs"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2027-01-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7267281"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Qazi_Faez_Isa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PAK"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2989473"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3249579"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Pakistan"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Pakistan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Qazi Faez Isa"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-09-17T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7322696"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ricardo_Lewandowski"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ricardo%20Lewandowski%202011.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ricardo Lewandowski"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7609284"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Stephen_Gageler"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1358798"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3409185"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/GagelerSwearingIn.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "High Court of Australia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Australia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stephen Gageler"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-06T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7639265"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sundaresh_Menon"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SGP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3001103"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5096799"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sundaresh%20Menon%20at%20the%20Arts%20House%20at%20the%20Old%20Parliament%2C%20Singapore%20-%2020160720.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Singapore"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Singapore"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sundaresh Menon"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-11-06T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8053893"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Yitzhak_Amit"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q399798"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12409951"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Yitzhak%20Amit%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israeli Supreme Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Israel"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Isaac Amit"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-10-07T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8340349"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Zhang_Jun_(politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q691994"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10301264"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Zhang%20Jun%20in%202020.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme People's Court of the People's Republic of China"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme People's Court of China"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zhang Jun"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-03-11T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9134379"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ying_Yong"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2682024"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17279692"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ying%20Yong%20in%20September%202026.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme People's Procuratorate of the People's Republic of China"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Procurator-General of the Supreme People's Procuratorate"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ying Yong"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-03-11T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10266077"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dias_Toffoli"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Toffoli%20aniversario%20da%20constitui%C3%A7%C3%A3o.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dias Toffoli"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10364534"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Rosa_Weber"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q519138"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125897117"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Weber%20em%20abril%20de%202019.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Federal Court"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Federal Supreme Court of Brazil"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rosa Weber"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11496225"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Saburo_Tokura"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "JPN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1142255"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6566884"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sabur%C5%8D%20Tokura.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Japan"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Japan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Saburō Tokura"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-06-23T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12378710"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Villu_K%C3%B5ve"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EST"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1514159"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16412391"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B5ve%2C%20Villu.20250110%20134431.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Estonia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Supreme Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Villu Kõve"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-02-04T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12712408"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Wan_Ahmad_Farid_Wan_Salleh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MYS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5440171"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7362926"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Wan%20Ahmad%20Farid%20Wan%20Salleh.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Federal Court of Malaysia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Malaysia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wan Ahmad Farid Wan Salleh"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-28T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13593432"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Adly_Mansour"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EGY"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2156821"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13593920"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Adly%20Mansour%20%28cropped%29.JPG"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Constitutional Court of Egypt"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Supreme Constitutional Court of Egypt"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Adly Mansour"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-07-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18733656"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q623906"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q277239"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jo%20Heede%20in%20his%2017th%20Chief%20Justice%20inauguration%20ceremony.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Korea"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Supreme Court of Korea"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jo Hee-de"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-12-08T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19630999"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Marc_Guillaume"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q769657"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54996617"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conseil d'État"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vice President of the State Council of France"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marc Guillaume"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-21T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19874968"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kudirat_Kekere-Ekun"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NGA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3509369"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3511642"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Nigeria"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Nigeria"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kudirat Kekere-Ekun"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19908285"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Igor_Krasnov"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2622450"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4431732"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Igor%20Krasnov%20%282025-11-05%29.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Russia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Russian Federation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Igor Krasnov"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-24T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21062940"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Olukayode_Ariwoola"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NGA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3509369"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3511642"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Olukayode%20Ariwoola%202022.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Nigeria"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Nigeria"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Olukayode Ariwoola"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-06-27T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23915002"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Anders_Eka"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SWE"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q741421"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96472130"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Sweden"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Sweden"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anders Eka"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-09-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27921045"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Yukihiko_Imasaki"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "JPN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1142255"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6566884"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Yukihiko%20Imasaki%20cropped%202%20Yukihiko%20Imasaki%2020250602.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Japan"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Japan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yukihiko Imasaki"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-08-16T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30379410"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Am%C3%A9lie_de_Montchalin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1137614"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23956505"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Am%C3%A9lie%20de%20Montchalin%20Ministre%20de%20la%20Transformation%20et%20de%20la%20Fonction%20publiques.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Audit"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "First President of the Court of Auditors of France"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amélie de Montchalin"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-23T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50825755"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Zubayer_Rahman_Chowdhury"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGD"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3346963"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5096780"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Zubayer%20Rahman%20Chowdhury.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Bangladesh"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Bangladesh"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zubayer Rahman Chowdhury"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60675363"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sanjiv_Khanna"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IND"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213380"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3243690"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Chief%20Justice%20Sanjiv%20Khanna.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of India"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of India"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sanjiv Khanna"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-11-11T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60735935"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Surya_Kant"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IND"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213380"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3243690"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Surya%20Kant.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of India"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of India"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Surya Kant"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-11-24T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61115115"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Stanislav_Kravchenko"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2274281"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16171693"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%20%D0%9A%D1%80%D0%B0%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%20%28Rbc.ua%29%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Ukraine"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Ukrainian Supreme Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stanislav Kravchenko"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-05-26T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q73265910"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Francisco_Mar%C3%ADn_Cast%C3%A1n"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19746"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29934477"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Spain"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Supreme Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Francisco Marín Castán"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-12T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q73265910"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Francisco_Mar%C3%ADn_Cast%C3%A1n"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19746"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29934477"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Spain"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the Supreme Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Francisco Marín Castán"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-12T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85804596"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Syed_Refaat_Ahmed"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGD"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3346963"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5096780"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Syed%20Refaat%20Ahmed.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Bangladesh"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Bangladesh"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Syed Refaat Ahmed"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-08-10T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q97226062"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kim_Sanghwan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q488491"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12592564"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Sang-hwan%27s%20Official%20Portrait%20%282025.8%29.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Korea"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Constitutional Court of Korea"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kim Sanghwan"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-24T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108405801"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Obaidul_Hassan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGD"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3346963"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5096780"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Obaidul%20Hasan%20National%20Eidgah%20Dhaka%20April%2011%202024%20%28PID-0009270%29%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Bangladesh"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of Bangladesh"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Obaidul Hassan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110761452"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Doris_Morales_Mart%C3%ADnez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "URY"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6512554"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q138854529"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Uruguay"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Presidente de la Suprema Corte de Justicia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doris Morales"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116033294"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Daniel_Mekobe_Sone"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CMR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136989"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116031979"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Cameroon"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cameroon Supreme Court President"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Mekobe Sone"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-12-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q119992362"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Benedikt_Bogason"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135356"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q119992540"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Iceland"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Iceland"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Benedikt Bogason"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-10-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q498933"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DEU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q702424"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135916138"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Federal Administrative Court"
+      },
+      "offLabel" : {
+        "type" : "literal",
+        "value" : "Q135916138"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andreas Korbmacher"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-09-08T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13593969"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EGY"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2156821"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13593920"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Constitutional Court of Egypt"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chief Justice of the Supreme Constitutional Court of Egypt"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mamdouh Marei"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61103149"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FIN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2011233"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q100796356"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Administrative Court of Finland"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Administrative Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kari Kuusiniemi"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-01-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102177403"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PSE"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q87751176"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124972889"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Palestinian Supreme Judicial Council"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Palestinian Supreme Judicial Council"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Muhammad Abdul-Ghani Al-Awiwi"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-03-17T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111836113"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1138599"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50823624"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Christophe%20Soulard.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Cassation"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "First president of the Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christophe Soulard"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-07-01T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124094402"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q374398"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6634829"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ricardo%20Blanco%20Herrera.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Chile"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court (Chile)"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ricardo Blanco Herrera"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-08T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128113519"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1230309"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q66725349"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belgian Court of Cassation"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "First president of the Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eric de Formanoir de la Cazerie"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-04-19T00:00:00Z"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141592463"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "THA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6152383"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109569744"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Thailand"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Supreme Court of Thailand"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q141592463"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-01T00:00:00Z"
+      }
+    } ]
+  }
+}

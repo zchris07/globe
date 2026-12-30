@@ -13,6 +13,11 @@ python3 -m http.server 8000
 
 Then go to http://localhost:8000. D3, TopoJSON and the fonts load from public CDNs, so you need an internet connection.
 
+## Put it online
+
+GitHub Pages can serve this repo as it is. In the repo's settings, open Pages, choose "Deploy from a branch", then
+`main` and `/ (root)`. Every push to `main` then updates the site. GitHub limits a site to about 1 GB and a file to 100 MB.
+
 ## Files
 
 | Path | What it holds |
@@ -23,6 +28,7 @@ Then go to http://localhost:8000. D3, TopoJSON and the fonts load from public CD
 | `cities.json`, `wonders.json`, `x.js` | City and wonder summaries, wonder locations, history events |
 | `cities/`, `wonders/`, `people.jpg`, `flags.png` | Photo sheets, portraits and flags |
 | `d/` | District data in bundles; `d/index.json` maps each country to its bundles |
+| `tools/` | Scripts that built the data; see [tools/README.md](tools/README.md) |
 
 In `d/`, `a*.json` holds regions, `b*.json` holds sub-districts and city neighbourhoods, and `i*.jpg` holds photos.
 

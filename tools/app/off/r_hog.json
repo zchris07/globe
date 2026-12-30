@@ -1,0 +1,6227 @@
+{
+  "head" : {
+    "vars" : [ "iso", "body", "bodyLabel", "p", "pLabel", "img", "art", "start" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q946"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Donald_Tusk"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "POL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-12-13T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Premier%20Donald%20Tusk%20KPRM.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donald Tusk"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1058"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Narendra_Modi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IND"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-05-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Of%20Bharat%20Shri%20Narendra%20Damodardas%20Modi.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Narendra Modi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180280"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Turgut_%C3%96zal"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Turgut%20%C3%96zal%20as%20Turkish%20Prime%20Minister.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Turgut Özal"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192533"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mark_Carney"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CAN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-14T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Carney%20Argentina%20v%20Spain%2019%20July%202026-303%20%283x4%20close%20up%20cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Carney"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q151729"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/S%C3%BCleyman_Demirel"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Suleyman%20Demirel%201998.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Süleyman Demirel"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12219691"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sabah_Al-Khalid_Al-Sabah"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KWT"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sabah%20Al-Khalid%20Al-Sabah%202014%20%28portrait%20crop%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sabah Al-Khalid Al-Sabah"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12219691"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sabah_Al-Khalid_Al-Sabah"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KWT"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Evangelos%20Venizelos%20and%20Sabah%20Al-Khalid%20Al-Sabah%202014.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sabah Al-Khalid Al-Sabah"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12250314"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Haitham_bin_Tariq"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "OMN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20portrait%20of%20Sultan%20Haitham%20bin%20Tariq%20%282021%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haitham bin Tarik Al Said"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12612463"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lee_Jae_Myung"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-06-04T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Lee%20Jae-myung%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lee Jae Myung"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q315685"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Joseph_Bech"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Bech%2C%20Benelux%20conference%20The%20Hague%20March%201949%2C%20Luxembourg%20Delegation.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joseph Bech"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q315685"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Joseph_Bech"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Bech%20%28detail%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joseph Bech"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q316901"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Edi_Rama"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ALB"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Edi%20Rama%202026%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edi Rama"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q195725"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/William_Ruto"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KEN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-09-13T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/William%20Ruto%202023%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "William Ruto"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212178"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Victor_de_Tornaco"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Victor%20de%20Tornaco%201865.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Victor de Tornaco"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q269726"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Emmanuel_Servais"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel%20Servais%20by%20Bernhoeft-101.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Emmanuel Servais"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q269909"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Andy_Burnham"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GBR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Andy%20Burnham%20portrait%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andy Burnham"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12850075"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ali_Asadov"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AZE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-10-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ali%20Asadov%20at%20the%202026%20Moscow%20CIS%20meeting%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ali Asadov"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13018661"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Phumtham_Wechayachai"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "THA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Phumtham%20Wechayachai%2030%20May%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Phumtham Wechayachai"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13024351"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hun_Manet"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KHM"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hun%20Manet%20in%20Australia%20on%20March%205%2C%202024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hun Manet"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13026319"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Paetongtarn_Shinawatra"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "THA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-08-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/PM%20Paetongtarn%20of%20Thailand%20%282024%29%20%28cropped-4%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paetongtarn Shinawatra"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q335697"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Anthony_Albanese"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AUS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-05-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20Albanese%20portrait%20%28re-crop%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anthony Albanese"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q336599"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bart_De_Wever"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-02-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Belgian%20Prime%20Minister%20Bart%20De%20Wever%20%28head%20%2B%20shoulders%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bart De Wever"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q367825"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SAU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2015-01-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9%20%D9%84%D8%AE%D8%A7%D8%AF%D9%85%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B3%D9%84%D9%85%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A2%D9%84%20%D8%B3%D8%B9%D9%88%D8%AF.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Salman bin Abdulaziz Al Saud"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q375687"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/B%C3%BClend_Ulusu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bülent Ulusu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q387491"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Borjana_Kri%C5%A1to"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BIH"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-12-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Borjana%20Kri%C5%A1to%20%282025-06-11%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Borjana Krišto"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16190544"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Patrick_Herminie"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SYC"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-10-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Patrick%20Herminie%20-%20President%20of%20Seychelles%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Patrick Herminie"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16190741"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bob_Loughman"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VUT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-04-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Loughman%202022.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bob Loughman"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16192933"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammad_Shtayyeh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PSE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-03-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammad%20Shtayyeh%20September%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammad Shtayyeh"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16193885"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Samia_Suluhu_Hassan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TZA"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Samia%20Suluhu%20at%20the%20XXIX%20St%20Petersburg%20International%20Economic%20Forum%20-%202026%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Samia Suluhu Hassan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16202782"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lazarus_Chakwera"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MWI"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Blinken%20Meets%20With%20Malawian%20President%20Lazarus%20Chakwera%20%2852389622307%29%20%28cropped2%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lazarus Chakwera"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16202782"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lazarus_Chakwera"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MWI"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lazarus%20Chakwera%202017.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lazarus Chakwera"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39259"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-06-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/10.11.2026%20-%20Reuni%C3%A3o%20Bilateral%20com%20o%20Presidente%20da%20Turquia%20-%2055645239849%20%28Recep%20Tayyip%20Erdo%C4%9Fan%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Recep Tayyip Erdoğan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q274460"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%C3%89douard_Thilges"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Thilges.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Édouard Thilges"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q286417"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%C3%89mile_Reuter"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Luxemburger-Wort-1946.07.23-p1-Emile-Reuter-2.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Émile Reuter"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q299574"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Anwar_Ibrahim"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MYS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-11-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Anwar%20Ibrahim%20in%20June%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anwar Ibrahim"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q315500"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pushpa_Kamal_Dahal"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NPL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-12-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pushpa%20Kamal%20Dahal%202016.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pushpa Kamal Dahal"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15222839"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Qohir_Rasulzoda"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TJK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-11-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kokhir%20Rasulzoda.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kokhir Rasulzoda"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16146159"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nasry_Asfura"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "HND"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-01-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Rubio%20Meets%20with%20Honduran%20President-Elect%20%2855037313932%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nasry Asfura"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4414"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Faure_Gnassingb%C3%A9"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TGO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20of%20Togo%20Faure%20Gnassingb%C3%A9%20on%20November%2013%2C%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Faure Essozimna Gnassingbé"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5015"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mette_Frederiksen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DNK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-06-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mette%20Frederiksen%20by%20Christian%20Ursilva%20%282026%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mette Frederiksen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11509"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TLS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Xanana%202011.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Xanana Gusmão"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22686"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "USA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20Presidential%20Portrait%20of%20President%20Donald%20J.%20Trump%20%282025%29%20%283x4%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donald Trump"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37181"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Foto%20oficial%20de%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20%28estreita%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luiz Inácio Lula da Silva"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q558287"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1r%C4%B1m_Akbulut"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Yildirim%20Akbulut%20%281988%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yıldırım Akbulut"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q558718"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lien_Chan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2005KMT%20NanjingTour%20LienChan.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lien Chan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q560557"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ren%C3%A9_Harris"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2001-01-01T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "René Harris"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q566257"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Friedrich_Merz"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DEU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-06T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2025-02-23%20Bundestagswahl%20%E2%80%93%20Wahlabend%20CDU%20by%20Sandro%20Halank%E2%80%93070.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Friedrich Merz"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q592101"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Luc_Frieden"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Luc%20Frieden%20EP%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luc Frieden"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q627337"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Rui_Duarte_de_Barros"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GNB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-12-21T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rui Duarte de Barros"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638463"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nawaf_Salam"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LBN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-02-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Nawaf%20Salam.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nawaf Salam"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20089181"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/S%C3%A9bastien_Lecornu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-09T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9bastien%20Lecornu%202024%20%282x3%20crop%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sébastien Lecornu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20090884"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hilda_Heine"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MHL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hilda%20Heine%202022.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hilda Heine"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20423278"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammad_Mustafa_(politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PSE"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammad%20Mustafa%20July%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammad Mustafa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21001195"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Xavier_Espot_Zamora"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AND"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-05-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Xavier%20Espot%20Zamora%20in%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Xavier Espot Zamora"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57315"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Salva_Kiir"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SSD"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Salva%20Kiir%20at%20the%20Kremlin%20%282026-10-30%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Salva Kiir Mayardit"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57327"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hassanal_Bolkiah"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Visita%20de%20Estado%20del%20Sult%C3%A1n%20de%20Brun%C3%A9i%20Darussalam%2C%20Hassanal%20Bolkiah%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hassanal Bolkiah I of Brunei"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57348"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Isaias_Afwerki"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ERI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1993-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Isaias%20Afewerki%20%282026-10-30%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Isaias Afwerki"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57402"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Daniel_Ortega"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NIC"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2007-01-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Ortega%20on%20July%2020%2C%202024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Ortega"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57543"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sprent_Dabwido"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2011-11-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sprent%20Dabwido%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sprent Dabwido"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57606"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Robert_Fico"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SVK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-10-25T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Fico%20%2854359433078%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robert Fico"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57627"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Janez_Jan%C5%A1a"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SVN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-06-04T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Janez%20Jan%C5%A1a%20official%20portrait%202026%20%28cropped%203%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Janez Janša"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q440403"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jennifer_Geerlings-Simons"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SUR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Geerlings-Simons%2C%20November%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jennifer Geerlings-Simons"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q451791"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Giorgia_Meloni"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ITA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-22T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Giorgia%20Meloni%20Official%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q451791"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q467948"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NOR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-10-14T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jonas%20Gahr%20St%C3%B8re%20under%20%C3%A5pningen%20av%20det%20nye%20regjeringskvartalet%20130426%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jonas Gahr Støre"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q472310"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Frank_Hsieh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Hsieh.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Frank Hsieh"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q505200"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Andrew_Holness"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "JAM"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Holness%20Press%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andrew Holness"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q510523"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Emmerson_Mnangagwa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ZWE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-11-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Emmerson%20Mnangagwa%20Official%20Portrait%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Emmerson Mnangagwa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q515602"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Azali_Assoumani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "COM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-05-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Azali%20Assoumani%20in%20New%20York%20City%20on%20September%2019%2C%202023%20-%2053199606411%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Azali Assoumani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q552751"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRC"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-06-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kyriakos%20Mitsotakis%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kyriakos Mitsotakis"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16215793"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jenniffer_Gonz%C3%A1lez-Col%C3%B3n"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jenniffer%20Gonz%C3%A1lez%20Colon%20Portrait.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jenniffer González"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16262782"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jens-Frederik_Nielsen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jens-Frederik%20Nielsen.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jens-Frederik Nielsen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16594097"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Luis_Abinader"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DOM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-08-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Luis%20Abinader%20at%20the%20National%20Palace%20of%20the%20Dominican%20Republic%20in%20Santo%20Domingo%20on%20April%2025%2C%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luis Abinader"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16669148"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Patrice_Talon"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-04-06T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Patrice%20Talon%20at%20USAID%20HQ%20%284%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Patrice Talon"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16905281"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pak_Thae-song"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-12-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pak%20Thae-song%20in%20Moscow%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pak Thae-song"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17177542"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gaston_Browne"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ATG"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/PM%20Gaston%20Browne%20%2836764147103%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gaston Browne"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17177542"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gaston_Browne"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ATG"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gaston%20Browne%20Coronation%202023.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gaston Browne"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17712353"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nayib_Bukele"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SLV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-06-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Nayib%20Bukele%20in%20the%20White%20House%2C%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nayib Bukele"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18352991"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Edgar_Lungu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ZMB"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Lungu%20in%20TICAD%20VII%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edgar Lungu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19946921"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Yamand%C3%BA_Orsi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "URY"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Yamand%C3%BA%20Orsi.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yamandú Orsi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q888033"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Derog_Gioura"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2003-01-01T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Derog Gioura"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q920403"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Miche%C3%A1l_Martin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2026%20Miche%C3%A1l%20Martin%20-%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Micheál Martin"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q945406"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Paul_Eyschen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Therese%20Glaesener-Hartmann%20-%20Portrait%20du%20Ministre%20d%27%C3%89tat%20Paul%20Eyschen%20-%201916.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul Eyschen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q945927"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pierre_Dupong"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Dupong%2C%20Benelux%20conference%20The%20Hague%20March%201949%2C%20Luxembourg%20Delegation.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pierre Dupong"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q975968"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/L%C3%A9on_Kauffman"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Kauffman%20%281869-1952%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Léon Kauffman"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q976032"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Victor_Thorn"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Thorn%20%281844-1930%29.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Victor Thorn"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q981324"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pierre_Pr%C3%BCm"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Pr%C3%BCm%20%281886-1950%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pierre Prüm"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q981549"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sitiveni_Rabuka"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FJI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-12-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2025%20Sitiveni%20Rabuka%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sitiveni Rabuka"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28319076"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Godwin_Friday"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VCT"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Godwin%20Friday%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Godwin Friday"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28650390"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jo%C3%A3o_Louren%C3%A7o"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AGO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-09-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20of%20Angola%20Jo%C3%A3o%20Louren%C3%A7o%20during%20a%20bilateral%20exchange%20at%20the%20Angola%20presidential%20palace%20in%20Luanda%2C%20Angola%2C%20September%2027%2C%202023%20-%20230927-D-PM193-1914%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "João Lourenço"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28860866"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Rob_Jetten"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NLD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Rob%20Jetten%2C%20March%202026%20-%2002.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rob Jetten"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29934395"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Christophe_Mirmand"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MCO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Christophe%20Mirmand%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christophe Mirmand"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37860840"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Robert_Abela"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MLT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Abela%2C%202025.06.26%20%2803%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robert Abela"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131140314"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "HTI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-11-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Alix%20Didier%20Fils-Aim%C3%A9%20-%20Premier%20ministre.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alix Didier Fils-Aimé"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131749390"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Am%C3%A9rico_Ramos"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "STP"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-12T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Am%C3%A9rico%20Ramos%20%2814-01-2025%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Américo Ramos"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133540883"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sifi_Ghrieb"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DZA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-08-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sifi%20Ghrieb%20Moscow%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sifi Ghrieb"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135454730"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Justin_Nsengiyumva"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RWA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-07-25T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Justin%20Nsengiyumva%20in%20June%202026%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Justin Nsengiyumva"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137204778"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "COL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-08-07T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Colombian%20Presidential%20Candidate%20Abelardo%20de%20la%20Espriella%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abelardo de la Espriella"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q138678989"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mamitiana_Rajaonarison"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MDG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-03-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mamitiana%20Rajonarison%20cropped%201.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mamitiana Rajaonarison"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139594211"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Francisco_Carvalho"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CPV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-06-19T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20Carvalho%2006072026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Francisco Carvalho"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140480413"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Vasile_Tofan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MDA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-22T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Vasile%20Tofan%20official%20portrait%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vasile Tofan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57838"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Wu_Den-yih"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Wu%20Den-yih.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wu Den-yih"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57856"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Raymond_Ndong_Sima"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GAB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-09-07T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Raymond%20Ndong%20Sima%202024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Raymond Ndong Sima"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58096"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/David_Adeang"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-10-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Adeang%20in%20July%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "David Adeang"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58140"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Salman_bin_Hamad_Al_Khalifa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BHR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-11-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kingdom%20of%20Bahrain%20Crown%20Prince%20and%20Prime%20Minister%2C%20His%20Royal%20Highness%20Salman%20bin%20Hamad%20Al%20Khalifa%20%28Salman%20bin%20Hamad%20bin%20Isa%20Al%20Khalifa%29%20participates%20in%20a%20bilateral%20exchange%20at%20the%20Pentagon%20on%20September%2014%2C%202023%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Salman bin Hamad, Crown Prince of Bahrain"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q641102"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/F%C3%A9lix_de_Blochausen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20d%27Huart%20-%20F%C3%A9lix%20de%20Blochausen%20%28102%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Félix de Blochausen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q665685"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mathias_Mongenast"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mongenast%20Mathias.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mathias Mongenast"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q700659"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Vincent_Siew"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20Siew%20%28chopped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vincent Siew"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q706106"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pierre_Frieden"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Frieden%201954.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pierre Frieden"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q716710"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Chang_Chun-hsiung"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%BC%B5%E4%BF%8A%E9%9B%84%E9%99%A2%E9%95%B7.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chang Chun-hsiung"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q718601"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nana_Akufo-Addo"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GHA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Nana%20Akufo%20Addo%2C%20Jan.%202020.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nana Akufo-Addo"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725755"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gaspard-Th%C3%A9odore-Ignace_de_la_Fontaine"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gaspard%20De%20La%20Fontaine.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gaspard-Théodore-Ignace de la Fontaine"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q730154"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hubert_Loutsch"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20Loutsch%201925.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hubert Loutsch"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q738855"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jean-Jacques_Willmar"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Jacques%20Willmar.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jean-Jacques Willmar"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739463"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Charles-Mathias_Simons"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mathias%20Simon.JPG"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Charles-Mathias Simons"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q796885"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-12-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gadi%20Eisenkot%202%20%28cropped2%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gadi Eisenkot"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22209348"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bah_Oury"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GIN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-02-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Bah%20Oury.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bah Oury"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22695687"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Santiago_Pe%C3%B1a"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRY"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20Pe%C3%B1a%20junio%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Santiago Peña"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23020336"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammed_bin_Abdulrahman_bin_Jassim_Al_Thani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "QAT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammed%20bin%20Abdulrahman%20Al-Thani%20of%20Qatar%20on%2025%20January%202024%20-%202%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammed bin Abdulrahman Al Thani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23034482"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Taneti_Maamau"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KIR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-03-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Taneti%20Maamau%20Feb%202023.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taneti Maamau"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23728768"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/David_Moinina_Sengeh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SLE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Moinina%20Sengeh%20in%20Boston%20in%202013%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "David Sengeh"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26257557"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Rumen_Radev"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20Portrait%20of%20Rumen%20Radev%20v2%20%282026%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rumen Radev"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26703072"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Surangel_Whipps_Jr."
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PLW"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Surangel%20Whipps%20Jr%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Surangel Whipps Jr."
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27654948"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdalla_Hamdok"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SDN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-08-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Green%20and%20Abdalla%20Hamdok%20at%20USAID%20HQ%20%282%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abdalla Hamdok"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27885302"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Irakli_Kobakhidze"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GEO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-02-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Irakli%20Kobakhidze%2C%20Georgian%20Prime%20Minister%2C%20at%20the%20European%20Commission.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Irakli Kobakhidze"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27917049"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Adama_Barrow"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GMB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Adama%20Barrow%20at%20the%2015th%20OIC%20Summit.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Adama Barrow"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57655"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammed_bin_Rashid_Al_Maktoum"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ARE"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammed%20bin%20Rashid%20Al%20Maktoum%20%2815-02-2021%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammed bin Rashid Al Maktoum"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57712"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kamla_Persad-Bissessar"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TTO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2025%20Kamla%20Persad-Bissessar%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kamla Persad-Bissessar"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57723"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tuila%CA%BBepa_Sa%CA%BBilele_Malielegaoi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "WSM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1998-11-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Tuilaepa%20Aiono%20Sailele%20Malielegaoi%202014%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tuilaʻepa Saʻilele Malielegaoi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57808"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UZB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-12-14T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Shavkat%20Mirziyoyev%20official%20portrait%20%28cropped%202%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shavkat Mirziyoyev"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57823"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Roosevelt_Skerrit"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DMA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2004-01-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/RooseveltSkerrit.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Roosevelt Skerrit"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983324"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PHL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-06-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20President%20Ferdinand%20R.%20Marcos%2C%20Jr%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bongbong Marcos"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1148669"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ZAF"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-02-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/21.11.2025%20%E2%80%93%20Presidente%20da%20Rep%C3%BAblica%20da%20%C3%81frica%20do%20Sul%2C%20Cyril%20Ramaphosa%20%2854938010569%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cyril Ramaphosa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1348747"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Erdal_%C4%B0n%C3%B6n%C3%BC"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUR"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Erdal%20%C4%B0n%C3%B6n%C3%BC%20%281941%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Erdal İnönü"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1705028"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sanae_Takaichi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "JPN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-10-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20portrait%20of%20Sanae%20Takaichi%2C%20Prime%20Minister%20of%20Japan%20%28HD%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sanae Takaichi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1780398"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ulf_Kristersson"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SWE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-18T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ulf%20Kristersson%20on%2029%20June%202023.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ulf Kristersson"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1789192"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kristen_Michal"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EST"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-07-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kristen%20Michal%20in%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kristen Michal"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42478807"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%C4%90uro_Macut"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SRB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-04-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%C4%90uro%20Macut%20in%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Đuro Macut"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46675558"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hristijan_Mickoski"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MKD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-06-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hristijan%20Mickoski%20official%20portrait%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hristijan Mickoski"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46675558"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hristijan_Mickoski"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MKD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-06-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hristijan%20Mickoski%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hristijan Mickoski"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48905549"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nikos_Christodoulides"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CYP"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-02-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Nikos%20CHRISTODOULIDES%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nicos Christodoulides"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50365049"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abiy_Ahmed"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ETH"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-04-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20of%20Ethiopia%20Abiy%20Ahmed%20Ali%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abiy Ahmed"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51874548"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Serdar_Berdimuhamedow"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TKM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-03-19T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Serdar%20Berdimuhamedow%20%282022-06-10%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Serdar Berdimuhamedow"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51885479"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pedro_Alliana"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRY"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-07T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Alliana%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pedro Alliana"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52395487"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Javier_Milei"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ARG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-12-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mattarella%20Milei%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Javier Milei"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54901515"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mostafa_Madbouly"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EGY"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-06-14T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mostafa%20Madbouly%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mostafa Madbouly"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55082182"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Han_Seong-sook"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Han%20Seong-sook%2020260707.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Han Seong-sook"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56235580"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Alexander_Turchin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BLR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Aliaksandr%20Tur%C4%8Dyn.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alexander Turchyn"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56818689"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kim_Jae-ryong"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-04-11T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kim Jae-ryong"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60441515"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Joseph_Ngute"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CMR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-04T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/BOOK%20OF%20CONDOLENCE%20%2852364883717%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joseph Ngute"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62481397"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Robinah_Nabbanja"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UGA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Robinah%20Nabbanja.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nabbanja Robinah"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4752077"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Anatole_Collinet_Makosso"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "COG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-05-12T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Anatole%20Collinet%20Makosso%202022%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anatole Collinet Makosso"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5116472"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cho_Jung-tai"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-05-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%E8%A1%8C%E6%94%BF%E9%99%A2%E9%95%B7%20%E5%8D%93%E6%A6%AE%E6%B3%B0.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cho Jung-tai"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5360975"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Elijah_Ngurare"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NAM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Elijah%20T.%20Ngurare%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elijah Ngurare"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106928258"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kiril_Petkov"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-12-13T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kiril%20Petkov%20%2848NS%29.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kiril Petkov"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107136851"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gervais_Ndirakobuca"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BDI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-09-07T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gervais Ndirakobuca"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107254030"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GTM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20oficial%20de%20Presidente%20Bernardo%20Ar%C3%A9valo%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bernardo Arévalo de León"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108444479"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hasan_Akhund"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AFG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-07-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hasan%20Akhund.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammad Hasan Akhund"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108454869"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Mulino"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PAN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-07-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Ra%C3%BAl%20Mulino%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "José Raúl Mulino"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108856371"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kristr%C3%BAn_Frostad%C3%B3ttir"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-12-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/NYCW%202026%20-%20Kristr%C3%BAn%20Frostad%C3%B3ttir%2009%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kristrún Mjöll Frostadóttir"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108892374"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sara_Zaafarani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sara%20Zaafarani%20Moscow%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sarra Zaafrani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109385659"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Raffaella_Petrini"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VAT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20general%20Raffaella%20Petrini%20delivers%20remarks%20at%20Independence%20Day%202023%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Raffaella Petrini"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109781648"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Russ_Kun"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-09-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/10.09%20%E7%B8%BD%E7%B5%B1%E8%88%87%E8%AB%BE%E9%AD%AF%E5%85%B1%E5%92%8C%E5%9C%8B%E7%B8%BD%E7%B5%B1%E6%98%86%E6%B4%9B%E6%96%AF%E9%96%A3%E4%B8%8B%E4%BC%89%E5%84%B7%E9%9B%99%E9%82%8A%E6%9C%83%E6%99%A4%20%28cropped-2%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Russ J Kun"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110520817"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Rodrigo_Paz"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BOL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-11-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Rodrigo%20Paz%20enero%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rodrigo Paz"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110962738"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nyam-Osoryn_Uchral"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MNG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-03-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Nyam-Osoryn%20Uchral%2C%20Official%20Portrait%202026%20%28cropped%29.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Uchral Nyam-Osor"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1936326"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mindaugas_Sinkevi%C4%8Dius"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LTU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-14T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mindaugas%20Sinkevi%C4%8Dius%20in%20August%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mindaugas Sinkevičius"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2096387"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Shehbaz_Sharif"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PAK"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-04-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Shehbaz%20Sharif%20in%202024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shehbaz Sharif"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2107268"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Prabowo_Subianto"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IDN"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prabowo%20Subianto%202024%20official%20portrait.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Prabowo Subianto"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2630483"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Joseph_Boakai"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LBR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Boakai%20in%20Yokohama%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joseph Boakai"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2646711"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ali_Lamine_Zeine"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NER"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-08-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ali%20Lamine%20Zeine%2C%20IMF%202008.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ali Lamine Zeine"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2646711"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ali_Lamine_Zeine"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NER"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-08-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ali%20Lamine%20Zeine%20%282024%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ali Lamine Zeine"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3067221"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Fatima_Ezzahra_El_Mansouri"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MAR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-09-29T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Fatima%20Ezzahra%20El%20Mansouri%20Moscow%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fatima Ezzahra El Mansouri"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3401447"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pravind_Jugnauth"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MUS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Prime%20Minister%2C%20Shri%20Narendra%20Modi%20meeting%20the%20Prime%20Minister%20of%20the%20Republic%20of%20Mauritius%2C%20Mr.%20Pravind%20Kumar%20Jugnauth%2C%20in%20New%20Delhi%20on%20December%2006%2C%202019%20%281%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pravind Jugnauth"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3434569"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Robert_Beugr%C3%A9_Mamb%C3%A9"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CIV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-10-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Beugr%C3%A9%20Mamb%C3%A9%202.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robert Beugré Mambé"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3462649"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Min_Aung_Hlaing"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MMR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-02-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Min%20Aung%20Hlaing%202026%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Min Aung Hlaing"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3510872"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bola_Tinubu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NGA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-05-29T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Bola%20Tinubu%20portrait.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bola Tinubu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3700793"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammed_Shia%27_al-Sudani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRQ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammed%20Shia%27%20Al%20Sudani%2C%20Prime%20Minister%20of%20Iraq%2C%20at%20the%20Pentagon%2C%20Virginia%20on%2015%20April%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Muhammad Shia' al-Sudani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4298520"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mikhail_Mishustin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Mishustin%20%282026-02-25%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mikhail Mishustin"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4414390"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Li_Qiang"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-03-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Li%20Qiang%2C%20Premier%20of%20the%20People%27s%20Republic%20of%20China%20on%20October%2027%2C%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Li Qiang"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63967715"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sylvestre_Ilunga"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "COD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-09-07T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sylvestre%20Ilunga%20Ilunkamba%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ilunga Ilunkamba Sylvestre"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64576653"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Christian_Stocker"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AUT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Stocker%20EuCo%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christian Stocker"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65743450"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Milakulo_Tukumuli"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NCL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-31T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Milakulo%20Tukumuli%20in%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Milakulo Tukumuli"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q66765492"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lionel_Aingimea"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NRU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-08-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Au%C3%9Fenminister%20Schallenberg%20empf%C3%A4ngt%20den%20Au%C3%9Fenminister%20von%20Nauru%20in%20Wien%2C%2010.12.2024%2004%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lionel Aingimea"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q66793577"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mokhtar_Ould_Djay"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MRT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-08-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Moctar%20Ould%20Diay%2C%20Ouagadougou%2C%204%20Feb%202019%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moctar Ould Djay"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q68837007"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Salem_Saleh_bin_Braik"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "YEM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-03T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Fagin%20and%20bin%20Braik%2C%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Salem Saleh bin Braik"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q74370310"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Christopher_Luxon"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NZL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-27T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Luxon%202025%20%28mid%20cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christopher Luxon"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79358625"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Manuel_Marrero_Cruz"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CUB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-12-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Manuel%20Marrero%20Cruz%20before%20the%20funeral%20of%20Shinzo%20Abe.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Manuel Marrero Cruz"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q88310768"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/F%C3%A9lix_Moloua"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CAF"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-02-07T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Moloua.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Félix Moloua"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q97011032"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jafar_Hassan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "JOR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-09-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/HE%20Jafar%20Hassan%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jafar Hassan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q98053664"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mark_Phillips_(Guyanese_politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GUY"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-08-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/PM%20Mark%20Phillips%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hugo Chávez"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q98298397"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Harini_Amarasuriya"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LKA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-09-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/PM%20Harini%20%28profile%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Harini Amarasuriya"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101225458"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Milojko_Spaji%C4%87"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MNE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-10-31T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Milojko%20Spaji%C4%87%20at%20EU-Montenegro%20Intergovernmental%20Conference%20European%20Council%20on%2026%20June%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Milojko Spajić"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104914585"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sonexay_Siphandone"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LAO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-12-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sonexay%20Siphandone%2010%20June%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sonexay Siphandone"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105319569"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LBY"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-02-05T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Visit%20of%20Abdul%20Hamid%20Dbeibah%2C%20Prime%20Minister%20of%20the%20Government%20of%20National%20Unity%20of%20Libya%2C%20to%20the%20European%20Commission%2004%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abd al-Hamid Al-Dabiba"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5437258"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Fatafehi_Fakaf%C4%81nua"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TON"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-12-18T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Fatafehi%20Fakaf%C4%81nua%20January%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fatafehi Fakafānua, 8th Lord Fakafānua"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5441662"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Feleti_Teo"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-02-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Feleti%20Teo%202024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ben Do"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5446290"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Fiam%C4%93_Naomi_Mata%CA%BBafa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "WSM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-05-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Fiam%C4%93%20Naomi%20Mata%CA%BBafa%20in%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fiamē Naomi Mataʻafa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5771800"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MEX"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-09-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Claudia%20Sheinbaum%20Argentina%20v%20Spain%2019%20July%202026-283.jpg"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q5771800"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5933752"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Masoud_Pezeshkian"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-07-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Masoud%20Pezeshkian%20Moscow%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Masoud Pezeshkian"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5937916"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Kast"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CHL"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-03-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20Presidente%20Jos%C3%A9%20Antonio%20Kast.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "José Antonio Kast"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6029546"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Petteri_Orpo"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FIN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-06-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Petteri-Orpo-01%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Petteri Orpo"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6070218"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-06-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Peramato%20entrega%20a%20S%C3%A1nchez%20la%20memoria%20de%20la%20Fiscal%C3%ADa%20de%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pedro Sánchez"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112075625"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Daniel_Noboa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ECU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Noboa%20en%2024%20mayo%20de%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Noboa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112075625"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Daniel_Noboa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ECU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Noboa%20en%20marzo%20de%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Noboa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112598575"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hamza_Abdi_Barre"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SOM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-06-25T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hamza%20Abdi%20Barre.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamza Abdi Barre"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112679881"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dickon_Mitchell"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20of%20Grenada%20Mr.%20Dickon%20Mitchell.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dickon Mitchell"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112703041"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Adylbek_Kasymaliev"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KGZ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-12-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Adylbek%20Kasymaliev%20%282024-14-05%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Adylbek Kasymaliev"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113443525"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Terrance_Drew"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KNA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Terrance%20Drew%202022.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Terrance Drew"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113577661"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdoulaye_Maiga_(officer)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MLI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-08-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Deputy%20PM%20Abdoulaye%20Ma%C3%AFga%20in%202024%20%28cropped%29.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abdoulaye Maïga"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114588964"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sam_Matekane"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LSO"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Matekane%20candidate%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sam Matekane"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114705150"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Laura_Fern%C3%A1ndez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CRI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Laura%20Fern%C3%A1ndez%20March%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laura Fernández Delgado"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114835874"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Apollinaire_J._Ky%C3%A9lem_de_Tamb%C3%A8la"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BFA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-23T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Apollinaire%20Kyelem%20de%20Tamb%C3%A8la%20%28cropped%29.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apollinaire Joachim Kyélem de Tambèla"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115604300"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Andris_Kulbergs"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LVA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Andris%20Kulbergs%202023%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andris Kulbergs"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116293030"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohamed_Muizzu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MDV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Muizzu%20in%20December%202023.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohamed Muizzu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q121140873"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Luca_Niculescu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ROU"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-20T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/First%20press%20conference%20of%20PM%20Luca%20Niculescu%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luca Niculescu"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123342092"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Russell_Dlamini"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SWZ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-04T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Dlamini%20official%20portrait.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edeupa Yerimin"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124101558"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Serhii_Koretskyi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%BE%D1%80%D0%B5%D1%86%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9.webp"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Serhii Koretskyi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124382437"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SEN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-04-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Bassirou%20Diomaye%20Faye%209%20juillet%202025%20Washington%20DC%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bassirou Diomaye Faye"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124436646"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Oljas_Bektenov"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KAZ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-02-06T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Olzhas%20Bektenov%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Olzhas Bektenov"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124488292"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/P%C3%A9ter_Magyar"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "HUN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-09T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/P%C3%A9ter%20Magyar%20MEP%20%282024%29.jpg"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q124488292"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6138903"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/James_Marape"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PNG"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-05-30T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Papua%20New%20Guinea%20Prime%20Minister%20James%20Marape%20in%20Port%20Moresby%2C%20Papua%20New%20Guinea%20on%20July%2027%2C%202023%20-%20230727-D-TT977-0140%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Marape"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6180897"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jeremiah_Manele"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SLB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-05-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jeremiah%20Manele%20January%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jeremiah Manele"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6266369"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Johnny_Brice%C3%B1o"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BLZ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-11-12T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Johnny%20Brice%C3%B1o%20%2852135383761%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Johnny Briceño"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6504758"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lawrence_Wong"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SGP"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-05-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lawrence%20Wong%2C%20August%202026%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lawrence Wong"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6761049"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Maria_Benvinda_Levy"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MOZ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-15T00:00:00Z"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Maria Benvinda Levy"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6827147"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mia_Mottley"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BRB"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-05-25T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/06.11.2025%20%E2%80%93%20Recep%C3%A7%C3%A3o%20Oficial%20dos%20Chefes%20de%20Delega%C3%A7%C3%A3o%20da%20C%C3%BApula%20do%20Clima%20%2854906293485%29%20%28Mia%20Mottley%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mia Mottley"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7035479"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Nikol_Pashinyan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ARM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-05-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Nikol%20Pashinyan%202026-04-01.png"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nikol Pashinyan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7183082"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Philip_Davis_(Bahamian_politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BHS"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-09-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Philip%20Davis%20in%202022.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Philip \"Brave\" Davis"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7184214"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Philip_J._Pierre"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LCA"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-07-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Philip%20Pierre%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Philip J. Pierre"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7686199"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tarique_Rahman"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Prime%20Minister%20Tarique%20Rahman%20addressing%2013th%20National%20Parliament%2C%20Dhaka%2C%202026-03-12%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tarique Rahman"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7686199"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tarique_Rahman"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BGD"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Tarique%20Rahman%20as%20chief%20guest%20at%20inaugural%20ceremony%20of%20Ekushey%20Book%20Fair%202026%2C%20Bangla%20Academy%2C%20Dhaka%2C%202026-02-26%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tarique Rahman"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7849613"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tshering_Tobgay"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BTN"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-28T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Tshering%20Tobgay.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tshering Tobgay"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7984081"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Wesley_Simina"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FSM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Wesley%20Simina%2C%20Federated%20States%20of%20Micronesia%20President%2C%20at%20the%20Department%20of%20State%20in%20Washington%2C%20D.C.%20on%20March%2018%2C%202024%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wesley Simina"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10522744"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdoulkader_Kamil_Mohamed"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DJI"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-04-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Djiboutian%20PM%20Mohamed%20at%20the%20MOD%202019%20%281%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abdoulkader Kamil Mohamed"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10806940"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ph%E1%BA%A1m_Minh_Ch%C3%ADnh"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VNM"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-04-05T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pham%20Minh%20Chinh%202021.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Phạm Minh Chính"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10819807"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CZE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-12-09T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Andrej%20Babi%C5%A1%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andrej Babiš"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11685764"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Andrej_Plenkovi%C4%87"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "HRV"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-10-19T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Andrej%20Plenkovi%C4%87.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andrej Plenković"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11764394"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lu%C3%ADs_Montenegro"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRT"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-04-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lu%C3%ADs%20Montenegro%2C%202025.06.26%20%2805%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luís Montenegro"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11869065"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kaja_Kallas"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EST"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-26T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kaja%20Kallas%2C%20High%20Representative%20of%20the%20Union%2C%20and%20Vice-President%20of%20the%20European%20Commission%20-%20P064583-775481%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kaja Kallas"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129263796"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Manuel_Osa_Nsue_Nsua"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GNQ"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-08-17T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Manuel%20Osa%20Nsue%20Nsua%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Manuel Osa Nsue Nsua"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129676165"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Brigitte_Haas"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LIE"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-04-10T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Brigitte%20Haas%202025%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brigitte Haas"
+      }
+    } ]
+  }
+}

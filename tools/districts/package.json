@@ -1,0 +1,8 @@
+{
+  "name": "globe-district-tools",
+  "private": true,
+  "dependencies": {
+    "mapshaper": "^0.6.121",
+    "osmtogeojson": "^3.0.0-beta.5"
+  }
+}

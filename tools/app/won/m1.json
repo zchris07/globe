@@ -1,0 +1,2730 @@
+{
+"AFG/1": {
+"src": "label",
+"dist": 44,
+"art": "https://en.wikipedia.org/wiki/Wakhan_Corridor",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sahrad.jpg",
+"d": "region in Badakhshan province in northeastern Afghanistan",
+"lab": "Wakhan Corridor"
+},
+"AFG/2": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Panjshir_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Panjshir%20River%20Valley%20in%20May%202011.jpg",
+"d": "valley in Eastern Afghanistan",
+"lab": "Panjshir Valley"
+},
+"AGO/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Kalandula_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kalandula%20Falls%20C.jpg",
+"d": "waterfall on the Lucala River in Angola",
+"lab": "Kalandula Falls"
+},
+"AGO/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Tundavala_Gap",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tundavala%20Gap.jpg",
+"d": "canyon in Angola",
+"lab": "Tundavala Gap"
+},
+"AGO/2": {
+"src": "label",
+"dist": 38,
+"art": "https://en.wikipedia.org/wiki/Iona_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Imbondeiro%20Tree.jpg",
+"d": "natural protection zone in the province of Namib, state of Angola",
+"lab": "Iona National Park"
+},
+"ALB/1": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Albanian_Riviera",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Karte%20Albanische%20Riviera.png",
+"d": "coastline in south Albania",
+"lab": "Albanian Riviera"
+},
+"AND/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Madriu-Perafita-Claror_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Perafita.jpg",
+"d": "glacial valley in Andorra",
+"lab": "Madriu-Perafita-Claror Valley"
+},
+"AND/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Coma_Pedrosa",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Comapedrosa01.jpg",
+"d": "mountain in Andorra",
+"lab": "Coma Pedrosa"
+},
+"ARE/1": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Jebel_Jais",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jabel%20Jais%20-%20Summit%20--.jpg",
+"d": "mountain on the Emirates",
+"lab": "Jebel Jais"
+},
+"ARG/1": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Perito%20Moreno%20Glacier%202023.jpg",
+"d": "glacier located in the Patagonian Andes",
+"lab": "Perito Moreno Glacier"
+},
+"ARG/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Aconcagua",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aconcagua2016.jpg",
+"d": "highest mountain in both the Southern and the Western Hemispheres (6967 m)",
+"lab": "Aconcagua"
+},
+"ARM/0": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Lake_Sevan",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sevan%20aerial.jpg",
+"d": "lake in Armenia",
+"lab": "Lake Sevan"
+},
+"ARM/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Aragats",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Aragats%202020-05-11.jpg",
+"d": "mountain in the Lesser Caucasus",
+"lab": "Mount Aragats"
+},
+"ATA/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Mount_Erebus",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mt%20erebus.jpg",
+"d": "volcano on Ross Island, Antarctica",
+"lab": "Mount Erebus"
+},
+"ATA/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bull%20Pass%20-%20Antarctica.jpg",
+"d": "snow-free valleys in Antarctica",
+"lab": "McMurdo Dry Valleys"
+},
+"ATA/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Lambert_Glacier",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Icefall%20hires%202.jpg",
+"d": "major glacier in East Antarctica",
+"lab": "Lambert Glacier"
+},
+"ATF/0": {
+"src": "label",
+"dist": 78,
+"art": "https://en.wikipedia.org/wiki/Kerguelen_Islands",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mirounga%20leonina%20harem.JPG",
+"d": "archipelago in the southern Indian Ocean, and one of the districts of the French Southern and Antarctic Lands",
+"lab": "Kerguelen Islands"
+},
+"ATF/1": {
+"src": "label",
+"dist": 21,
+"art": "https://en.wikipedia.org/wiki/Mont_Ross",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mont%20Ross%20-%20Archipel%20des%20Kerguelen.jpg",
+"d": "mountain in French Southern and Antarctic Lands, France",
+"lab": "Mont Ross"
+},
+"ATF/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/%C3%8Ele_Amsterdam",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20ASTER.jpg",
+"d": "islands in the southern Indian Ocean",
+"lab": "Île Amsterdam"
+},
+"ATG/0": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Devil%27s_Bridge_(Antigua_and_Barbuda)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Antigua%20Willikies%20Devil%27s%20Bridge%20National%20Park.jpg",
+"d": "bridge in Antigua and Barbuda",
+"lab": "Devil's Bridge"
+},
+"ATG/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mill_Reef%E2%80%93Half_Moon_Bay",
+"img": null,
+"d": "human settlement in Antigua and Barbuda",
+"lab": "Half Moon Bay"
+},
+"ATG/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Codrington_Lagoon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Decker%20Barbuda%201813%20color.png",
+"d": "lagoon in Antigua and Barbuda",
+"lab": "Codrington Lagoon"
+},
+"AUS/0": {
+"src": "label",
+"dist": 291,
+"art": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/GreatBarrierReef-EO.JPG",
+"d": "over 2300 km long coral reef off Australia's northeast coast, UNESCO World Heritage Site",
+"lab": "Great Barrier Reef"
+},
+"AUS/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Uluru",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20at%20Uluru%20on%20July%2030%2C%202005.jpg",
+"d": "large sandstone isolated mount in Australia",
+"lab": "Uluru"
+},
+"AUS/2": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Daintree_Rainforest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Daintree%20Rainforest%202.jpg",
+"d": "rainforest in the region of the Daintree River, Queensland, Australia",
+"lab": "Daintree Rainforest"
+},
+"AUT/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Grossglockner",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gro%C3%9Fglockner1.jpg",
+"d": "highest mountain in Austria",
+"lab": "Grossglockner"
+},
+"AUT/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Krimml_Waterfalls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/1444%20-%20Nationalpark%20Hohe%20Tauern%20-%20Krimmler%20Wasserf%C3%A4lle.JPG",
+"d": "waterfall",
+"lab": "Krimml Waterfalls"
+},
+"AZE/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Yanar_Dagh",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yanardag%20hill.png",
+"d": "place in Azerbaijan",
+"lab": "Yanar Dag"
+},
+"BDI/2": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Kibira_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ivyo%20dusanga%20kugwinjiriro%20rw%27ikibira%20i%20bugarama.jpg",
+"d": "national park in northwestern Burundi",
+"lab": "Kibira National Park"
+},
+"BEL/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Grotten%20van%20Han%20-%20grot%201.jpg",
+"d": "caves near the village of Han-sur-Lesse, Belgium",
+"lab": "Caves of Han-sur-Lesse"
+},
+"BEL/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Sonian_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Brussels%20Zonienwoud.jpg",
+"d": "forest southeast of Brussels, Belgium",
+"lab": "Sonian Forest"
+},
+"BEN/0": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Pendjari_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parc%20national%20de%20la%20Pendjari.JPG",
+"d": "national park",
+"lab": "Pendjari National Park"
+},
+"BEN/1": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Lake_Nokou%C3%A9",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Nokoue%20NASA.jpg",
+"d": "lake in Benin",
+"lab": "Lake Nokoué"
+},
+"BGD/0": {
+"src": "label",
+"dist": 50,
+"art": "https://en.wikipedia.org/wiki/Sundarbans",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sundarbans%2002.jpg",
+"d": "Reserved Forest in Bengal",
+"lab": "Sundarbans"
+},
+"BGR/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Seven_Rila_Lakes",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8%D1%82%D0%B5%20%D0%B5%D0%B7%D0%B5%D1%80%D0%B0%20-%20%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+"d": "group of lakes in Bulgaria",
+"lab": "Seven Rila Lakes"
+},
+"BGR/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Belogradchik_Rocks",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A7%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5%20%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B8%20%D1%81%D0%BA%D0%B0%D0%BB%D0%B8%20-%20%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA.jpg",
+"d": "natural monument in Bulgaria",
+"lab": "Belogradchik Rocks"
+},
+"BHR/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tree%20of%20Life%2C%20Bahrain%20-%20%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86%20%E0%B4%AE%E0%B4%B0%E0%B4%82%2C%20%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB%2001.JPG",
+"d": "tree in Bahrain",
+"lab": "Tree of Life"
+},
+"BHR/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Hawar_Islands",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Qatar%2031%20January%202003.jpg",
+"d": "desert islands in the Gulf of Bahrain",
+"lab": "Hawar Islands"
+},
+"BHS/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Dean%27s_Blue_Hole",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Will2.JPG",
+"d": "world's deepest known blue hole",
+"lab": "Dean's Blue Hole"
+},
+"BIH/1": {
+"src": "label",
+"dist": 12,
+"art": "https://en.wikipedia.org/wiki/Una_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Una%20Unac%20Confluence.jpg",
+"d": "national park in Bosnia and Herzegovina",
+"lab": "Una National Park"
+},
+"BIH/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Sutjeska_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Perucica.jpg",
+"d": "national park in Bosnia and Herzegovina",
+"lab": "Sutjeska National Park"
+},
+"BLR/0": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Wisent.jpg",
+"d": "old forest in Poland and Belarus",
+"lab": "Białowieża Forest"
+},
+"BLZ/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Great_Blue_Hole",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Great%20Blue%20Hole.jpg",
+"d": "submarine sinkhole off the coast of Belize",
+"lab": "Great Blue Hole"
+},
+"BLZ/1": {
+"src": "label",
+"dist": 40,
+"art": "https://en.wikipedia.org/wiki/Belize_Barrier_Reef",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Belize%20Barrier%20Reef%20from%20space.png",
+"d": "series of coral reefs straddling the coast of Belize",
+"lab": "Belize Barrier Reef"
+},
+"BLZ/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Actun_Tunichil_Muknal",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Actun%20Tunichil%20Muknal.jpg",
+"d": "Cave in Belize",
+"lab": "Actun Tunichil Muknal"
+},
+"BOL/0": {
+"src": "label",
+"dist": 31,
+"art": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Salar%20de%20Uyuni%20-%20panoramio%20%2810%29.jpg",
+"d": "salt flat in Bolivia",
+"lab": "Salar de Uyuni"
+},
+"BRA/0": {
+"src": "label",
+"dist": 243,
+"art": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20Manaus%20forest.jpg",
+"d": "large rainforest in South America",
+"lab": "Amazon rainforest"
+},
+"BRA/2": {
+"src": "label",
+"dist": 25,
+"art": "https://en.wikipedia.org/wiki/Pantanal",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pantanal%2C%20south-central%20South%20America%205170.jpg",
+"d": "tropical wetland mostly within Brazil, and portions in Bolivia and Paraguay",
+"lab": "Pantanal"
+},
+"BRB/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Harrison%27s_Cave",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Harrisons%20Cave%20%286976862065%29.jpg",
+"d": "cave in Barbados",
+"lab": "Harrison's Cave"
+},
+"BRB/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Animal_Flower_Cave",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20from%20The%20Animal%20Flower%20Cave%2C%20Barbados%20%286807814333%29.jpg",
+"d": "sea cave in Barbados",
+"lab": "Animal Flower Cave"
+},
+"BRN/0": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Ulu_Temburong_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Long%20way%20to%20go....jpg",
+"d": "national park in Brunei Darussalam",
+"lab": "Ulu Temburong National Park"
+},
+"BRN/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Tasek_Merimbun",
+"img": null,
+"d": "lake in Brunei",
+"lab": "Tasek Merimbun"
+},
+"BTN/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Gangkhar_Puensum",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Himalayan%20peak%20from%20Bumthang.jpg",
+"d": "mountain on the Bhutan-China border",
+"lab": "Gangkhar Puensum"
+},
+"BTN/2": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Phobjikha_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Phobjika%20Valley%20view%2C%20Bhutan.jpg",
+"d": "valley in Bhutan",
+"lab": "Phobjikha Valley"
+},
+"BWA/0": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Okavango_Delta",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Okavango11.jpg",
+"d": "river delta in Botswana",
+"lab": "Okavango Delta"
+},
+"BWA/1": {
+"src": "label",
+"dist": 57,
+"art": "https://en.wikipedia.org/wiki/Makgadikgadi_Pan",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/DeltaOkawango.jpg",
+"d": "salt pan landscape in Botswana",
+"lab": "Makgadikgadi Pans"
+},
+"BWA/2": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Chobe_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gnus%20zebras%20chobe%20national%20park.jpg",
+"d": "national park in Botswana",
+"lab": "Chobe National Park"
+},
+"CAN/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Niagara_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niagara%20Falls%20USA%20Canada%20from%20Skylon%20Tower%20on%202002-05-28%2C%20full%20size.jpg",
+"d": "three waterfalls that straddle the international border between Canada and the United States",
+"lab": "Niagara Falls"
+},
+"CAN/2": {
+"src": "label",
+"dist": 59,
+"art": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Overlooking%20the%20Bay%20of%20Fundy.JPG",
+"d": "bay on the Atlantic coast of Canada noted for high tides",
+"lab": "Bay of Fundy"
+},
+"CHE/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Matterhorn",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cervino%20cloud.jpg",
+"d": "4,478 m mountain between Zermatt (Valais, Switzerland) and Valtournenche (Aosta Valley, Italy)",
+"lab": "Matterhorn"
+},
+"CHE/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Aletsch_Glacier",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Glacier%20d%27Aletsch%20-%202021.jpg",
+"d": "glacier in Switzerland",
+"lab": "Aletsch Glacier"
+},
+"CHE/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Rhine_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chutes%20du%20Rhin%20-%20Octobre%202021.jpg",
+"d": "waterfall on the Rhein River in Switzerland",
+"lab": "Rhine Falls"
+},
+"CHL/0": {
+"src": "label",
+"dist": 54,
+"art": "https://en.wikipedia.org/wiki/Torres_del_Paine_(commune)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/PN%20Torres%20del%20Paine.jpg",
+"d": "commune of Chile",
+"lab": "Torres del Paine"
+},
+"CHL/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Atacama_Desert",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Atacama.png",
+"d": "desert in South America",
+"lab": "Atacama Desert"
+},
+"CHL/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Easter_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Easter%20Island%205.jpg",
+"d": "Polynesian island and special territory of Chile",
+"lab": "Easter Island"
+},
+"CIV/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Ta%C3%AF_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ta%C3%AF%20National%20Park%20%2824148248710%29.jpg",
+"d": "protected areas of Côte d'Ivoire",
+"lab": "Taï National Park"
+},
+"CIV/1": {
+"src": "label",
+"dist": 18,
+"art": "https://en.wikipedia.org/wiki/Como%C3%A9_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/NationalparkComoe4.jpg",
+"d": "protected areas of Côte d'Ivoire",
+"lab": "Comoé National Park"
+},
+"CMR/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Mount_Cameroon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Char%20des%20Dieux%20-%20Fako%20Mountain%20-%20Mount%20Cameroon%20National%20Park%20-%20R%C3%A9gion%20du%20Sud-ouest.jpg",
+"d": "active volcano in Cameroon near the Gulf of Guinea",
+"lab": "Mount Cameroon"
+},
+"CMR/2": {
+"src": "label",
+"dist": 21,
+"art": "https://en.wikipedia.org/wiki/Waza_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kamerun%20WasaPark%20Elefanten.jpg",
+"d": "national park in Cameroon",
+"lab": "Waza National Park"
+},
+"COD/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Salonga_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20rivi%C3%A8re%20Lulilaka%2C%20parc%20national%20de%20Salonga%2C%202005.jpg",
+"d": "national park in the Democratic Republic of the Congo",
+"lab": "Salonga National Park"
+},
+"COL/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ca%C3%B1o%20Cristales%2001.jpg",
+"d": "river in Colombia",
+"lab": "Caño Cristales"
+},
+"COM/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Mount_Karthala",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Karthala%20volcano-Comoros.jpg",
+"d": "volcano in the Comoros",
+"lab": "Mount Karthala"
+},
+"CPV/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Pico_do_Fogo",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pico-94-117-13.jpg",
+"d": "active volcano and highest peak of Cape Verde, located in the island of Fogo",
+"lab": "Pico do Fogo"
+},
+"CRI/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Arenal_Volcano",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arenal%20volcano%20%2870785p%29%20%28cropped%29.jpg",
+"d": "active stratovolcano in Alajuela Province, Costa Rica",
+"lab": "Arenal Volcano"
+},
+"CRI/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Corcovado_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Nacional%20Corcovado.JPG",
+"d": "national park in Costa Rica",
+"lab": "Corcovado National Park"
+},
+"CUB/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Vi%C3%B1ales_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Vi%C3%B1ales%20Valley.jpg",
+"d": "valley",
+"lab": "Viñales Valley"
+},
+"CUB/1": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Ci%C3%A9naga_de_Zapata",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cuba%20Playa%20Larga.jpg",
+"d": "municipality in Cuba",
+"lab": "Ciénaga de Zapata"
+},
+"CUB/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Topes_de_Collantes",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Natural%20Topes%20de%20Collantes%20-%20panoramio%20%282%29.jpg",
+"d": "protected area and village in Cuba",
+"lab": "Topes de Collantes"
+},
+"CYP/0": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Troodos_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Troodos%20mountains.jpg",
+"d": "mountain range in Cyprus",
+"lab": "Troodos Mountains"
+},
+"CYP/2": {
+"src": "label",
+"dist": 7,
+"art": "https://en.wikipedia.org/wiki/Cape_Greco",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/FamagustaDistrict%2001-2017%20img10%20Cape%20Greco.jpg",
+"d": "headland in the island of Cyprus",
+"lab": "Cape Greco"
+},
+"CZE/0": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Bohemian_Switzerland",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rock%20round%20Prav%C4%8Dick%C3%A1%20br%C3%A1na%20%284%29.jpg",
+"d": "Region in northwestern Czech Republic",
+"lab": "Bohemian Switzerland"
+},
+"CZE/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Adr%C5%A1pach-Teplice_Rocks",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Adr%C5%A1pa%C5%A1skoteplick%C3%A9%20sk%C3%A1ly%2002.JPG",
+"d": "protected area in Czech Republic",
+"lab": "Adršpach-Teplice Rocks"
+},
+"DEU/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Zugspitze",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Zugspitzmassiv-von-Almkopf-2024.jpg",
+"d": "highest peak of the Wetterstein Mountains (Eastern Alps)",
+"lab": "Zugspitze"
+},
+"DEU/1": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Saxon_Switzerland",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Falkenstein.jpg",
+"d": "mountain range",
+"lab": "Saxon Switzerland"
+},
+"DEU/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Black_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Blick%20ins%20Renchtal.JPG",
+"d": "mountain range in Baden-Württemberg, southwestern Germany",
+"lab": "Black Forest"
+},
+"DJI/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Assal%20NASA.jpg",
+"d": "crater lake in Djibouti",
+"lab": "Lake Assal"
+},
+"DMA/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Boiling_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dominica%20boiling%20lake.jpg",
+"d": "lake in Morne Trois Pitons National Park, Dominica",
+"lab": "Boiling Lake"
+},
+"DNK/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/M%C3%B8ns_Klint",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20M%C3%B8ns%20Klint%20asv2024-07%20img5.jpg",
+"d": "chalk cliffs on the Danish island Møn",
+"lab": "Møns Klint"
+},
+"DNK/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/R%C3%A5bjerg_Mile",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A5bjerg%20mile.jpg",
+"d": "migrating coastal dune in Denmark",
+"lab": "Råbjerg Mile"
+},
+"DNK/2": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Wadden_Sea",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg",
+"d": "intertidal zone in the southeastern part of the North Sea (Netherlands, Germany and Denmark)",
+"lab": "Wadden Sea"
+},
+"DOM/0": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Los_Haitises_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Los%20Haitises%20Park.jpeg",
+"d": "national park in the Dominican Republic",
+"lab": "Los Haitises National Park"
+},
+"DOM/1": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Pico_Duarte",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pico%20Duarte.jpg",
+"d": "highest mountain in Dominican Republic",
+"lab": "Pico Duarte"
+},
+"DZA/0": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tassili%20Desert%20Algeria.jpg",
+"d": "Sandstone massif in Algeria’s central Sahara Desert",
+"lab": "Tassili n'Ajjer"
+},
+"DZA/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Hoggar_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parc%20culturel%20de%20l%27Ahaggar%2008.jpg",
+"d": "highland region in Algeria",
+"lab": "Hoggar Mountains"
+},
+"DZA/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Djurdjura_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parc%20national%20djurdjura%2C%20Bouira%2C%20Algerie.jpg",
+"d": "national park in Algeria",
+"lab": "Djurdjura National Park"
+},
+"ECU/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Cotopaxi",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/V%C3%B3lcan%20Cotopaxi.jpg",
+"d": "active stratovolcano in Ecuador",
+"lab": "Cotopaxi"
+},
+"EGY/0": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/White%20Desert%2C%20Rock%20formations%20in%20desert%20landscape%2C%20Egypt.jpg",
+"d": "natural protectorate north of the el-Farafra depression",
+"lab": "White Desert"
+},
+"ERI/0": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Dahlak_Archipelago",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ISS067-E-939%20-%20View%20of%20Earth.jpg",
+"d": "archipelago",
+"lab": "Dahlak Archipelago"
+},
+"ERI/1": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Danakil_Depression",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Afar%20asv2018-01%20img46%20Dallol.jpg",
+"d": "geological depression, northern part of the Afar Triangle or Afar Depression in Ethiopia",
+"lab": "Danakil Depression"
+},
+"ESP/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Teide",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Teide%20von%20Nordosten%20%28Zuschnitt%202%29.jpg",
+"d": "volcano on Tenerife in the Canary Islands",
+"lab": "Teide"
+},
+"ESP/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Picos_de_Europa",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lamedo.jpg",
+"d": "mountain range",
+"lab": "Picos de Europa"
+},
+"EST/0": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Lahemaa_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/EE-Lahemaa-Bagno%20Viru.jpg",
+"d": "protected area in Estonia",
+"lab": "Lahemaa National Park"
+},
+"EST/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Kaali_crater",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kaali-crater-saaremaa-estonia-aug-2007.jpg",
+"d": "meteorite crater in Estonia, main crater of a crater field",
+"lab": "Kaali crater"
+},
+"ETH/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Danakil_Depression",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Afar%20asv2018-01%20img46%20Dallol.jpg",
+"d": "geological depression, northern part of the Afar Triangle or Afar Depression in Ethiopia",
+"lab": "Danakil Depression"
+},
+"ETH/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Blue_Nile_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Bahir%20Dar%20asv2018-02%20img17%20Tis%20Issat.jpg",
+"d": "waterfall in Ethiopia",
+"lab": "Blue Nile Falls"
+},
+"FIN/1": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Koli_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Koli%20hill%20view.jpg",
+"d": "national park in North Karelia region, Finland",
+"lab": "Koli National Park"
+},
+"FIN/2": {
+"src": "label",
+"dist": 149,
+"art": "https://en.wikipedia.org/wiki/Lapland_(Finland)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pallastunturi.jpg",
+"d": "region of Finland",
+"lab": "Lapland"
+},
+"FJI/0": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Great_Astrolabe_Reef",
+"img": null,
+"d": "reef in Fiji",
+"lab": "Great Astrolabe Reef"
+},
+"FLK/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Sea_Lion_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gentoo%20penguins%20on%20Elephant%20Beach%3B%20Sea%20Lion%20Island%20%2849705668377%29.jpg",
+"d": "island off the south coast of East Falkland, part of the the British Overseas Territory of the Falkland Islands",
+"lab": "Sea Lion Island"
+},
+"FRA/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mont_Blanc",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20of%20Mont%20Blanc%20du%20Tacul%2C%20Mont%20Maudit%20and%20Mont%20Blanc%20from%20Aiguille%20du%20Midi%2C%20Chamonix%2C%20Haute-Savoie.jpg",
+"d": "highest mountain in the Alps",
+"lab": "Mont Blanc"
+},
+"FSM/0": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Chuuk_Lagoon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chuuk%20Islands%20from%20ISS.jpg",
+"d": "Chuuk Lagoon",
+"lab": "Chuuk Lagoon"
+},
+"GAB/0": {
+"src": "label",
+"dist": 15,
+"art": "https://en.wikipedia.org/wiki/Loango_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gabon%20Loango%20National%20Park%20Elephant%20with%20offspring.jpeg",
+"d": "National park in Western Gabon",
+"lab": "Loango National Park"
+},
+"GAB/1": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Lop%C3%A9_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lop%C3%A9%20National%20Park%20river%20crop.jpg",
+"d": "national park in Gabon",
+"lab": "Lopé National Park"
+},
+"GBR/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Giant%27s%20Causeway%20%2836834542085%29.jpg",
+"d": "rock formation on the Antrim coast of Northern Ireland",
+"lab": "Giant's Causeway"
+},
+"GBR/1": {
+"src": "label",
+"dist": 7,
+"art": "https://en.wikipedia.org/wiki/Lake_District",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Keswick%20Panorama%20-%20Oct%202009.jpg",
+"d": "mountainous region in North West England, UK",
+"lab": "Lake District"
+},
+"GBR/2": {
+"src": "label",
+"dist": 37,
+"art": "https://en.wikipedia.org/wiki/Jurassic_Coast",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gad%20cliff%20dorset.jpg",
+"d": "World Heritage Site in England",
+"lab": "Jurassic Coast"
+},
+"GHA/0": {
+"src": "label",
+"dist": 45,
+"art": "https://en.wikipedia.org/wiki/Lake_Volta",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Volta%20lake.jpg",
+"d": "world's largest man-made reservoir by surface area, located in Ghana",
+"lab": "Lake Volta"
+},
+"GHA/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Kakum_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kakum%20National%20Park%20Canopy%20Walkway%28short%20walkway%20with%20sky%20view%29.jpg",
+"d": "national park in Ghana",
+"lab": "Kakum National Park"
+},
+"GMB/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/River_Gambia_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Riugambia-baboon.jpg",
+"d": "national park",
+"lab": "River Gambia National Park"
+},
+"GMB/1": {
+"src": "label",
+"dist": 7,
+"art": "https://en.wikipedia.org/wiki/Kiang_West",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gambia%20map%20division%203%20highlight%206.png",
+"d": "district of the Gambia",
+"lab": "Kiang West"
+},
+"GNQ/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Pico_Basil%C3%A9",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pico%20Basil%C3%A9.jpg",
+"d": "volcano and highest mountain in Equatorial Guinea",
+"lab": "Pico Basilé"
+},
+"GNQ/1": {
+"src": "label",
+"dist": 25,
+"art": "https://en.wikipedia.org/wiki/Monte_Al%C3%A9n_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nationalpark%20Monte%20Al%C3%A9n%20%28Tafel%29.jpg",
+"d": "a park in Equatorial Guinea",
+"lab": "Monte Alén National Park"
+},
+"GNQ/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Annob%C3%B3n_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Antonio%20de%20Pal%C3%A9%20Airport%20SDV-1.jpg",
+"d": "island of Equatorial Guinea",
+"lab": "Annobón Island"
+},
+"GRC/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Meteora",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/2017-4%20%CE%9C%CE%95%CE%A4%CE%95%CE%A9%CE%A1%CE%91%2013%20%CE%99.%CE%9C.%CE%A1%CE%BF%CF%85%CF%83%CE%AC%CE%BD%CE%BF%CF%85%20%28%CE%91%CE%B3.%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1%CF%82%29.jpg",
+"d": "rock formation with cluster of Greek Orthodox monasteries",
+"lab": "Meteora"
+},
+"GRC/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Olympus",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mt%20Olympus%20aerial%202.jpg",
+"d": "mountain in Elassona municipality, Greece",
+"lab": "Mount Olympus"
+},
+"GRL/0": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Ilulissat_Icefjord",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Greenland%20Ilulissat1.jpg",
+"d": "fjord covered with ice and icebergs in Greenland",
+"lab": "Ilulissat Icefjord"
+},
+"GRL/1": {
+"src": "label",
+"dist": 524,
+"art": "https://en.wikipedia.org/wiki/Greenland_ice_sheet",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Greenland%20ice%20sheet%20USGS.jpg",
+"d": "glacier in Greenland",
+"lab": "Greenland ice sheet"
+},
+"GRL/2": {
+"src": "label",
+"dist": 114,
+"art": "https://en.wikipedia.org/wiki/Northeast_Greenland_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Josef%20Fjord%2C%20glacier.jpg",
+"d": "national park in Greenland",
+"lab": "Northeast Greenland National Park"
+},
+"GTM/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lago%20de%20Atitlan%20seen%20from%20orbit.jpg",
+"d": "crater lake in the Western Highlands of Guatemala",
+"lab": "Lake Atitlán"
+},
+"GTM/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Semuc_Champey",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Semuc%20Champey%20natural%20wonder.jpg",
+"d": "natural monument in Alta Verapaz, Guatemala",
+"lab": "Semuc Champey"
+},
+"GUY/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/GuyanaKaieteurFalls2004.jpg",
+"d": "waterfall on the Potaro River in Guyana",
+"lab": "Kaieteur Falls"
+},
+"GUY/2": {
+"src": "label",
+"dist": 22,
+"art": "https://en.wikipedia.org/wiki/Iwokrama_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Iwokrama%20Rainforest%2C%20Guyana%20%2812179003713%29.jpg",
+"d": "forest in Guyana",
+"lab": "Iwokrama Forest"
+},
+"HTI/0": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Bassin_Bleu_(Jacmel)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bassin%20Bleu%2C%20Haiti.jpg",
+"d": "natural water site located west of the city of Jacmel, Haiti",
+"lab": "Bassin Bleu"
+},
+"HTI/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Pic_la_Selle",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pic%20La%20Selle%2C%20point%20culminant%20d%27Ha%C3%AFti.jpg",
+"d": "mountain in Haiti",
+"lab": "Pic la Selle"
+},
+"HUN/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Lake_Balaton",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Balatonlelle%2C%20Balaton%2C%2049.jpg",
+"d": "freshwater lake in Hungary",
+"lab": "Lake Balaton"
+},
+"IDN/0": {
+"src": "label",
+"dist": 15,
+"art": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Komodo%20dragon%20at%20Komodo%20National%20Park.jpg",
+"d": "national park in Indonesia",
+"lab": "Komodo National Park"
+},
+"IDN/1": {
+"src": "label",
+"dist": 56,
+"art": "https://en.wikipedia.org/wiki/Raja_Ampat_Regency",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Ampat%2C%20Mutiara%20Indah%20di%20Timur%20Indonesia.jpg",
+"d": "regency in Southwest Papua Province, Indonesia",
+"lab": "Raja Ampat"
+},
+"IDN/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Bromo",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Bromo%20closeup%20on%20sunrise%202.jpg",
+"d": "Active volcano in East Java, Indonesia",
+"lab": "Mount Bromo"
+},
+"IND/1": {
+"src": "label",
+"dist": 41,
+"art": "https://en.wikipedia.org/wiki/Kerala_backwaters",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kerala%20Backwaters.png",
+"d": "Water Bodies and Lagoons of Kerala, a southern state of India.",
+"lab": "Kerala backwaters"
+},
+"IRL/0": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ireland%20Cliffs%20of%20Moher%20BW%202025-09-11%2014-27-51.jpg",
+"d": "cliffs in Western Ireland, on the Atlantic shore",
+"lab": "Cliffs of Moher"
+},
+"IRL/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Ring_of_Kerry",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ring%20of%20Kerry%20View.JPG",
+"d": "tourist route in Ireland",
+"lab": "Ring of Kerry"
+},
+"IRL/2": {
+"src": "label",
+"dist": 13,
+"art": "https://en.wikipedia.org/wiki/The_Burren",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Burren%20karst.jpg",
+"d": "glaciated karst landscape region or alvar in northwest County Clare, Ireland",
+"lab": "The Burren"
+},
+"IRN/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Damavand",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/981012-Damavand-South-IMG%209861-2.jpg",
+"d": "potentially active stratovolcano, the highest peak in Iran",
+"lab": "Mount Damavand"
+},
+"IRN/1": {
+"src": "label",
+"dist": 123,
+"art": "https://en.wikipedia.org/wiki/Lut_Desert",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sand%20castles%20-%20Dasht-e%20Lut%20desert%20-%20Kerman.JPG",
+"d": "desert in Iran",
+"lab": "Dasht-e Lut"
+},
+"IRQ/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mesopotamian_Marshes",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Marsh%20Arabs%20in%20a%20mashoof.jpg",
+"d": "wetlands in Iraq, Iran and Kuwait",
+"lab": "Mesopotamian Marshes"
+},
+"ISL/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Gullfoss",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/GullfossOverview.jpg",
+"d": "waterfall in Iceland",
+"lab": "Gullfoss"
+},
+"ISL/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Island%20Vatnaj%C3%B6kull%2002.JPG",
+"d": "largest and most voluminous Icelandic glacier",
+"lab": "Vatnajökull"
+},
+"ISL/2": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/J%C3%B6kuls%C3%A1rl%C3%B3n",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/J%C3%B6kuls%C3%A1rl%C3%B3n%20%283587109332%29.jpg",
+"d": "glacial lake",
+"lab": "Jökulsárlón"
+},
+"ISR/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Dead_Sea",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dead%20Sea%20by%20David%20Shankbone.jpg",
+"d": "lake with no outflow (sea) in Western Asia",
+"lab": "Dead Sea"
+},
+"ISR/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Tiberias%20%28Sea%20of%20Galilee%29%2C%20Northern%20Israel.jpg",
+"d": "largest freshwater lake in Israel",
+"lab": "Sea of Galilee"
+},
+"ITA/0": {
+"src": "label",
+"dist": 34,
+"art": "https://en.wikipedia.org/wiki/Dolomites",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/1%20dolomites%20santa%20magdalena%202024%20val%20di%20funes.jpg",
+"d": "mountain range in the Alps",
+"lab": "Dolomites"
+},
+"ITA/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Etna",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Mount%20Etna%20from%20Reggio%20Calabria%20-%20Italy%20-%2010%20Feb.%202017%20-%20%281%29.jpg",
+"d": "active stratovolcano on the east coast of Sicily, Italy",
+"lab": "Mount Etna"
+},
+"ITA/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Amalfi_Coast",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ravello%20September%202007.jpg",
+"d": "coastal area in the Campania region, Italy",
+"lab": "Amalfi Coast"
+},
+"JAM/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Dunn%27s_River_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dunns%20River%20Falls%20climb.JPG",
+"d": "waterfall in Jamaica",
+"lab": "Dunn's River Falls"
+},
+"JAM/1": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Blue_Mountains_(Jamaica)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Mountains%2C%20Jamaica.jpg",
+"d": "mountain range in Jamaica",
+"lab": "Blue Mountains"
+},
+"JAM/2": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Cockpit_Country",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cockpit%20Country.jpg",
+"d": "geographical region in Trelawny, Jamaica",
+"lab": "Cockpit Country"
+},
+"JOR/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Wadi_Rum",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Wadi%20Rum%20in%20December.jpg",
+"d": "valley in southern Jordan",
+"lab": "Wadi Rum"
+},
+"JOR/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Wadi_Mujib",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/WadiMujib-Canyon.jpg",
+"d": "river canyon in Jordan",
+"lab": "Wadi Mujib"
+},
+"JPN/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Fuji",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodaki%20fuji%20frm%20shojinko%20refurb.jpg",
+"d": "volcano in Yamanashi and Shizuoka Prefectures, Japan",
+"lab": "Mount Fuji"
+},
+"KAZ/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Charyn_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Charyn%20Canyon%2C%20Kazakhstan%2003.jpg",
+"d": "canyon on the Charyn River in Kazakhstan",
+"lab": "Charyn Canyon"
+},
+"KAZ/2": {
+"src": "label",
+"dist": 29,
+"art": "https://en.wikipedia.org/wiki/Lake_Balkhash",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/STS039-085-00E%20Lake%20Balkhash%2C%20Kazakhstan%20April%201991.jpg",
+"d": "lake in southeastern Kazakhstan",
+"lab": "Lake Balkhash"
+},
+"KEN/1": {
+"src": "label",
+"dist": 13,
+"art": "https://en.wikipedia.org/wiki/Mount_Kenya",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20kenya.JPG",
+"d": "African stratovolcano",
+"lab": "Mount Kenya"
+},
+"KGZ/0": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Issyk-Kul",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Issyk%20Kul.jpg",
+"d": "lake in Kyrgyzstan",
+"lab": "Issyk-Kul"
+},
+"KGZ/1": {
+"src": "label",
+"dist": 65,
+"art": "https://en.wikipedia.org/wiki/Kajyrty",
+"img": null,
+"d": "river in Kyrgyzstan",
+"lab": "Song-Köl"
+},
+"KHM/1": {
+"src": "label",
+"dist": 23,
+"art": "https://en.wikipedia.org/wiki/Cardamom_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Koh%20Kong%20logging.JPG",
+"d": "mountain chain in Cambodia",
+"lab": "Cardamom Mountains"
+},
+"KIR/0": {
+"src": "label",
+"dist": 97,
+"art": "https://en.wikipedia.org/wiki/Phoenix_Islands_Protected_Area",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/3dPerspective%20wSeamounts%20NoRefs.jpg",
+"d": "large marine protected area in the central pacific",
+"lab": "Phoenix Islands Protected Area"
+},
+"KIR/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Kiritimati",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kiritimati-EO.jpg",
+"d": "coral atoll in the northern Line Islands, Kiribati",
+"lab": "Kiritimati"
+},
+"KNA/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Liamuiga",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ISS022-E-39042%20-%20View%20of%20the%20Lesser%20Antilles.jpg",
+"d": "dormant stratovolcano in Saint Kitts and Nevis",
+"lab": "Mount Liamuiga"
+},
+"KNA/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Nevis_Peak",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nevispeak1.jpg",
+"d": "mountain in Saint Kitts and Nevis",
+"lab": "Nevis Peak"
+},
+"KNA/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pinney%27s_Beach",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nevis%20Pinney%27s%20Beach.jpg",
+"d": "beach in Saint Kitts and Nevis",
+"lab": "Pinney's Beach"
+},
+"KOR/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Seoraksan",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Seoraksan%20National%20Park%20panorama%203.jpg",
+"d": "mountain in South Korea",
+"lab": "Seoraksan"
+},
+"KWT/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Bubiyan_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuwait-Islands.png",
+"d": "island in Kuwait",
+"lab": "Bubiyan Island"
+},
+"KWT/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Failaka_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Failaka%20Island%202.JPG",
+"d": "Kuwaiti island",
+"lab": "Failaka Island"
+},
+"LAO/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Kuang_Si_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuang%20Si%20Falls%20and%20a%20turquoise%20water%20pool%20in%20Luang%20Prabang%20province%20Laos.jpg",
+"d": "Laos falls",
+"lab": "Kuang Si Falls"
+},
+"LAO/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/20171115%20Plain%20of%20Jars%20Laos%202540%20DxO.jpg",
+"d": "megalithic archaeological landscape in Laos, consisting of thousands of stone jars scattered around the upland valleys and the lower foothills of the central plain of the Xiangkhoang Plateau",
+"lab": "Plain of Jars"
+},
+"LAO/2": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Si_Phan_Don",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Champasak%20DonKhone%20LiPhi1%20tango7174.jpg",
+"d": "archipelago in Laos",
+"lab": "Si Phan Don"
+},
+"LBN/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Jeita_Grotto",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Upper%20Jeita%20Grotto.jpg",
+"d": "system of two separate, but interconnected, karstic limestone caves 18 km north of Beirut",
+"lab": "Jeita Grotto"
+},
+"LBN/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Cedars_of_God",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Forest%20of%20The%20cedars%20of%20God.jpg",
+"d": "forest in Lebanon",
+"lab": "Cedars of God"
+},
+"LBR/0": {
+"src": "label",
+"dist": 13,
+"art": "https://en.wikipedia.org/wiki/Sapo_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Zwergflusspferd%20-%20Pygmy%20Hippopotamus%20-%20Hexaprotodon%20liberiensis.jpg",
+"d": "national park in Liberia",
+"lab": "Sapo National Park"
+},
+"LBR/2": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Lake_Piso",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Piso.jpg",
+"d": "lake in Liberia",
+"lab": "Lake Piso"
+},
+"LBY/2": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Waw_an_Namus",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Waw%20An%20Namus%20-%20STS052.JPG",
+"d": "mountain in Libya",
+"lab": "Waw an Namus"
+},
+"LCA/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pitons_(Saint_Lucia)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pitonpair.JPG",
+"d": "volcanic spires in Saint Lucia",
+"lab": "Pitons"
+},
+"LIE/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Ruggeller_Riet",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ruggeler%20Riet%20478.jpg",
+"d": "wetland in Liechtenstein",
+"lab": "Ruggeller Riet"
+},
+"LKA/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Adam%27s_Peak",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Adam%27s%20Peak%20-%20February%202020%20%284%29.jpg",
+"d": "mountain in Sri Lanka",
+"lab": "Adam's Peak"
+},
+"LKA/2": {
+"src": "label",
+"dist": 20,
+"art": "https://en.wikipedia.org/wiki/Yala_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yala%20Beach.jpg",
+"d": "national park in Sri Lanka",
+"lab": "Yala National Park"
+},
+"LSO/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Maletsunyane_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maletsunyanefalls.JPG",
+"d": "waterfall on the Maletsunyane River in Lesotho",
+"lab": "Maletsunyane Falls"
+},
+"LSO/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Sehlabathebe_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sehlabathebe%20National%20Park.jpg",
+"d": "national park of Lesotho",
+"lab": "Sehlabathebe National Park"
+},
+"LTU/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Curonian_Spit",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Curonian%20Spit%20NP%2005-2017%20img15%20Epha%20Dune.jpg",
+"d": "dune spit in Lithuania and Russia",
+"lab": "Curonian Spit"
+},
+"LTU/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Hill_of_Crosses",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Berg%20der%20kreuze%2001.JPG",
+"d": "pilgrimage site in northern Lithuania",
+"lab": "Hill of Crosses"
+},
+"LUX/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Mullerthal,_Luxembourg",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Waldbillig%2C%20M%C3%ABllerdall%20%28101%29.jpg",
+"d": "village in Luxembourg",
+"lab": "Mullerthal"
+},
+"LUX/1": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Upper_S%C3%BBre_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Leifreg%202.JPG",
+"d": "reservoir in Luxembourg",
+"lab": "Upper Sûre Lake"
+},
+"LVA/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Gauja_Valley",
+"img": null,
+"d": "valley in Latvia",
+"lab": "Gauja valley"
+},
+"LVA/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Sl%C4%ABtere_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/P%C4%93terezera%20dabas%20taka.jpg",
+"d": "national park in Latvia",
+"lab": "Slītere National Park"
+},
+"MAR/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Erg_Chebbi",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Merzouga%20Dunes%202011.jpg",
+"d": "Dune landscape in Morocco",
+"lab": "Erg Chebbi"
+},
+"MAR/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Ouzoud_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cascades%20d%27ouzoud%20maroc%2001.jpg",
+"d": "Moroccan cultural heritage site",
+"lab": "Ouzoud Falls"
+},
+"MCO/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Rock_of_Monaco",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Monaco%20Ville%20from%20T%C3%AAte%20de%20Chien%20-%20panoramio.jpg",
+"d": "rock and old town district in Monaco",
+"lab": "Rock of Monaco"
+},
+"MDG/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Baobab%20Avenue%20Morondava%20Madagascar%20-%20panoramio.jpg",
+"d": "protected area in Madagascar",
+"lab": "Avenue of the Baobabs"
+},
+"MEX/0": {
+"src": "label",
+"dist": 16,
+"art": "https://en.wikipedia.org/wiki/Copper_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Piedra%20bolada%20-%20panoramio.jpg",
+"d": "mountain range in Mexico",
+"lab": "Copper Canyon"
+},
+"MHL/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Bikini_Atoll",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bikini%20Atoll%202001-01-14%2C%20Landsat%207%20ETM%2B%2C%20bands%203-2-1-8.png",
+"d": "atoll of the Marshall Islands, former site of nuclear tests",
+"lab": "Bikini Atoll"
+},
+"MHL/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Arno_Atoll",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ArnoAtoll%20ASTER%202002jul25.jpg",
+"d": "atoll of the Marshall Islands",
+"lab": "Arno Atoll"
+},
+"MKD/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Lake_Ohrid",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Ohrid%2C%20Macedonia-Albania%20viewed%20from%20a%20NASA%20satellite.jpg",
+"d": "lake in North Macedonia and Albania",
+"lab": "Lake Ohrid"
+},
+"MKD/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Matka_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matka2.jpg",
+"d": "canyon west of central Skopje, North Macedonia",
+"lab": "Matka Canyon"
+},
+"MKD/2": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Mavrovo,_Mavrovo_i_Rostu%C5%A1e",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D0%B2%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%20%D0%95%D0%B7%D0%B5%D1%80%D0%BE%20%D1%81%D0%BE%20%D0%9C%D0%B0%D0%B2%D1%80%D0%BE%D0%B2%D0%BE%201.jpg",
+"d": "village in Mavrovo and Rostuša Municipality, North Macedonia",
+"lab": "Mavrovo"
+},
+"MLI/0": {
+"src": "label",
+"dist": 31,
+"art": "https://en.wikipedia.org/wiki/Bandiagara_Escarpment",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bandiagara%20escarpment%201.jpg",
+"d": "Escarpment in Dogon country of Mali",
+"lab": "Bandiagara Escarpment"
+},
+"MLI/1": {
+"src": "label",
+"dist": 43,
+"art": "https://en.wikipedia.org/wiki/Inner_Niger_Delta",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inland%20Niger%20Delta%202007.jpg",
+"d": "Inland delta of the Niger River",
+"lab": "Inner Niger Delta"
+},
+"MLI/2": {
+"src": "label",
+"dist": 32,
+"art": "https://en.wikipedia.org/wiki/Hand_of_Fatima_(rock_formation)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hand%20der%20Fatima.jpg",
+"d": "mountain range",
+"lab": "Hand of Fatima"
+},
+"MLT/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Grotto0287.JPG",
+"d": "Sea caverns in Malta",
+"lab": "Blue Grotto"
+},
+"MMR/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Inle_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inle%20Lake%2C%20Fisherman%20on%20the%20boat%202%2C%20Myanmar.jpg",
+"d": "lake in Myanmar",
+"lab": "Inle Lake"
+},
+"MMR/1": {
+"src": "label",
+"dist": 56,
+"art": "https://en.wikipedia.org/wiki/Mergui_Archipelago",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lampis%20Island%20River.JPG",
+"d": "archipelago in far southern Myanmar",
+"lab": "Mergui Archipelago"
+},
+"MMR/2": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Hkakabo_Razi",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hkakabo%20Razi%20Burma%2029%20Sept%202015%20Landsat%208%20ETM%20%2B%20Channels%20654%20panchromatic%20sharpened.jpg",
+"d": "mountain in Myanmar",
+"lab": "Hkakabo Razi"
+},
+"MNE/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Bay_of_Kotor",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kotor%20Bay%20of%20Kotor%2007.jpg",
+"d": "bay",
+"lab": "Bay of Kotor"
+},
+"MNE/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Lake_Skadar",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Skadarsko%20Jezero.jpg",
+"d": "lake on the border of Albania and Montenegro",
+"lab": "Lake Skadar"
+},
+"MNG/2": {
+"src": "label",
+"dist": 67,
+"art": "https://en.wikipedia.org/wiki/Orkhon_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Orchon-mongolei.JPG",
+"d": "valley",
+"lab": "Orkhon Valley"
+},
+"MOZ/0": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Bazaruto_Archipelago",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bazaruto%20island.jpg",
+"d": "archipelago in Mozambique",
+"lab": "Bazaruto Archipelago"
+},
+"MOZ/1": {
+"src": "label",
+"dist": 18,
+"art": "https://en.wikipedia.org/wiki/Gorongosa_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gorongosa%20Park%20Gate.JPG",
+"d": "national park in Mozambique",
+"lab": "Gorongosa National Park"
+},
+"MRT/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Richat_Structure",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/RichatStructure.jpg",
+"d": "circular feature in the Sahara desert",
+"lab": "Richat Structure"
+},
+"MRT/2": {
+"src": "label",
+"dist": 16,
+"art": "https://en.wikipedia.org/wiki/Adrar_Plateau",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauritanie%20-%20Adrar2.jpg",
+"d": "mountain range",
+"lab": "Adrar Plateau"
+},
+"MUS/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Le_Morne_Brabant",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Morne%20Peninsula%20in%20Mauritius%20%2853697779236%29.jpg",
+"d": "peninsula and mountain in Mauritius",
+"lab": "Le Morne Brabant"
+},
+"MWI/0": {
+"src": "label",
+"dist": 25,
+"art": "https://en.wikipedia.org/wiki/Lake_Malawi",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cape%20McLear%2C%20Malawi%20%282498445835%29.jpg",
+"d": "African Great Lake",
+"lab": "Lake Malawi"
+},
+"MWI/2": {
+"src": "label",
+"dist": 35,
+"art": "https://en.wikipedia.org/wiki/Nyika_Plateau",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nyika%20typical.jpg",
+"d": "mountain range",
+"lab": "Nyika Plateau"
+},
+"MYS/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Kinabalu",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kinabalu%20Sabah%20Borneo%20Kampong%20Kundasang%202.jpg",
+"d": "mountain in Malaysia",
+"lab": "Mount Kinabalu"
+},
+"NAM/1": {
+"src": "label",
+"dist": 13,
+"art": "https://en.wikipedia.org/wiki/Fish_River_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Fish%20River%20Canyon%20Namibia.jpg",
+"d": "canyon located in the south of Namibia",
+"lab": "Fish River Canyon"
+},
+"NAM/2": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Etosha_Pan",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dry%20Etosha%20Pan.jpg",
+"d": "big endorheic salt lake in Namibia's north",
+"lab": "Etosha Pan"
+},
+"NCL/0": {
+"src": "label",
+"dist": 155,
+"art": "https://en.wikipedia.org/wiki/New_Caledonian_barrier_reef",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lagoons%20and%20Reefs%20of%20New%20Caledonia%20May%2010%2C%202001.jpg",
+"d": "World Heritage site in New Caledonia",
+"lab": "New Caledonia Barrier Reef"
+},
+"NCL/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Isle_of_Pines_(island)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Noum%C3%A9a%20Ile%20des%20Pins%20Upi.JPG",
+"d": "island in Nouvelle-Calédonie, France",
+"lab": "Isle of Pines"
+},
+"NER/0": {
+"src": "label",
+"dist": 58,
+"art": "https://en.wikipedia.org/wiki/A%C3%AFr_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Intrusions%20air%20mountains%20nasa.jpg",
+"d": "mountain range in Niger",
+"lab": "Aïr Mountains"
+},
+"NER/1": {
+"src": "label",
+"dist": 705,
+"art": "https://en.wikipedia.org/wiki/T%C3%A9n%C3%A9r%C3%A9",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Fachi-Bilma-D%C3%BCnen.jpg",
+"d": "desert in Niger",
+"lab": "Ténéré desert"
+},
+"NER/2": {
+"src": "label",
+"dist": 17,
+"art": "https://en.wikipedia.org/wiki/W_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Elephants%20bath%20park%20w%20wide%202006.jpg",
+"d": "national park in West Africa, on River Niger",
+"lab": "W National Park"
+},
+"NGA/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Zuma_Rock",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Zuma%20rock%2C%20Niger.%20Human%20face%20like%20rock%201.jpg",
+"d": "monolith in Nigeria",
+"lab": "Zuma Rock"
+},
+"NGA/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Obudu_Plateau",
+"img": null,
+"d": "plateau in the Sankwala Mountain range in Nigeria",
+"lab": "Obudu Plateau"
+},
+"NLD/0": {
+"src": "label",
+"dist": 95,
+"art": "https://en.wikipedia.org/wiki/Wadden_Sea",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg",
+"d": "intertidal zone in the southeastern part of the North Sea (Netherlands, Germany and Denmark)",
+"lab": "Wadden Sea"
+},
+"NOR/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Geirangerfjord",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord%20waterfall.jpg",
+"d": "fjord in Norway",
+"lab": "Geirangerfjord"
+},
+"NOR/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Preikestolen",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Preikestolen%20Norge.jpg",
+"d": "steep cliff in Norway",
+"lab": "Preikestolen"
+},
+"NOR/2": {
+"src": "label",
+"dist": 16,
+"art": "https://en.wikipedia.org/wiki/Lofoten",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Moskenes%20Reinebringen%20lub%202025-07-21%20img09%20Aussicht.jpg",
+"d": "archipelago and traditional district in Nordland county, Norway",
+"lab": "Lofoten"
+},
+"NPL/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Everest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Everest%20as%20seen%20from%20Drukair2%20PLW%20edit.jpg",
+"d": "Earth's highest mountain above sea level, located in the Mahalangur Himal sub-range of the Himalayas",
+"lab": "Mount Everest"
+},
+"NPL/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Annapurna_(mountain_range)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Annapurna%20I.jpg",
+"d": "mountain range in the Himalayas",
+"lab": "Annapurna"
+},
+"NPL/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Chitwan_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chitwan%20swamp.jpg",
+"d": "national park of Nepal",
+"lab": "Chitwan National Park"
+},
+"NRU/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Buada_Lagoon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Buada%20Lagoon%2C%20Nauru%202007.jpg",
+"d": "lake in Buada District, Nauru",
+"lab": "Buada Lagoon"
+},
+"NRU/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Anibare_Bay",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nauru%20Anibare%20Bay.jpg",
+"d": "bay",
+"lab": "Anibare Bay"
+},
+"NZL/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Milford_Sound_(village)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Milford%20Sound%20visitor%20centre%20and%20wharf.jpg",
+"d": "locality in Southland District, Southland Region, New Zealand",
+"lab": "Milford Sound"
+},
+"NZL/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/00%200985%20Mount%20Cook%20-%20New%20Zealand%20Alps.jpg",
+"d": "mountain in the Southern Alps of New Zealand",
+"lab": "Aoraki / Mount Cook"
+},
+"NZL/2": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Tongariro_(village)",
+"img": null,
+"d": "locality in Ruapehu District, Manawatū-Whanganui Region, New Zealand",
+"lab": "Tongariro"
+},
+"OMN/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Sharqiya_Sands",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Wahiba%20Sands%20%2812%29.jpg",
+"d": "region of desert in Oman",
+"lab": "Wahiba Sands"
+},
+"PAK/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/K2",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chogori.jpg",
+"d": "2nd-highest mountain on Earth",
+"lab": "K2"
+},
+"PAK/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Hunza_Valley",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hunza%20Valley%2C%20view%20from%20Eagle%27s%20Nest.jpg",
+"d": "vall, Pakistan",
+"lab": "Hunza Valley"
+},
+"PER/1": {
+"src": "label",
+"dist": 30,
+"art": "https://en.wikipedia.org/wiki/Colca_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ca%C3%B1on%20del%20Colca%2C%20Arequipa.jpg",
+"d": "natural canyon in Peru",
+"lab": "Colca Canyon"
+},
+"PER/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Huascar%C3%A1n",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Huascaran%20norte.JPG",
+"d": "mountain in the Peruvian province of Yungay",
+"lab": "Huascarán"
+},
+"PHL/0": {
+"src": "label",
+"dist": 7,
+"art": "https://en.wikipedia.org/wiki/Tubbataha_Reef",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tubbataha%20Shark.jpg",
+"d": "marine protected area in the Sulu Sea, Philippines",
+"lab": "Tubbataha Reef"
+},
+"PHL/2": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Chocolate_Hills",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chocolate%20Hills%20overview.JPG",
+"d": "geological formation in Bohol, Philippines",
+"lab": "Chocolate Hills"
+},
+"PLW/0": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Rock_Islands",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Palau-rock-islands20071222.jpg",
+"d": "archipelago in Koror State, Palau",
+"lab": "Rock Islands"
+},
+"PLW/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jellyfish%20Lake%20Palau.jpg",
+"d": "marine lake located on Eil Malk island in Palau",
+"lab": "Jellyfish Lake"
+},
+"PNG/0": {
+"src": "label",
+"dist": 85,
+"art": "https://en.wikipedia.org/wiki/Kokoda_Track",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kokoda%20track%20Papua%20New%20Guinea.JPG",
+"d": "trail in Papua New Guinea, WW2 battlefield",
+"lab": "Kokoda Track"
+},
+"PNG/2": {
+"src": "label",
+"dist": 27,
+"art": "https://en.wikipedia.org/wiki/Kimbe_Bay",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lybia%20tessellata.jpg",
+"d": "bay",
+"lab": "Kimbe Bay"
+},
+"POL/0": {
+"src": "label",
+"dist": 7,
+"art": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Wisent.jpg",
+"d": "old forest in Poland and Belarus",
+"lab": "Białowieża Forest"
+},
+"POL/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Tatra_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lomnicky%20and%20Kezmarsky%20stit%20from%20Skalnate%20pleso%20II.jpg",
+"d": "mountain range on the Polish–Slovak border",
+"lab": "Tatra Mountains"
+},
+"POL/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1%20%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1%205021.jpg",
+"d": "salt mine (Wieliczka, Poland)",
+"lab": "Wieliczka Salt Mine"
+},
+"PRK/0": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Mount_Paektu",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Baitou%20Mountain%20Tianchi.jpg",
+"d": "volcano on the border between North Korea and China",
+"lab": "Mount Paektu"
+},
+"PRK/2": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Chilbosan_(North_Hamgyong)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chilbo%20Mountains%20%2814582302783%29.jpg",
+"d": "mountain",
+"lab": "Chilbosan"
+},
+"PRT/0": {
+"src": "label",
+"dist": 214,
+"art": "https://en.wikipedia.org/wiki/Azores",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/A%C3%A7ores%202010-07-19%20%285047589237%29.jpg",
+"d": "Atlantic Ocean archipelago and autonomous region of Portugal",
+"lab": "Azores"
+},
+"PRY/1": {
+"src": "label",
+"dist": 279,
+"art": "https://en.wikipedia.org/wiki/Gran_Chaco",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chaco%20Boreal%20Paraguay.jpg",
+"d": "region of South America",
+"lab": "Gran Chaco"
+},
+"PSE/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Wadi_Qelt",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nahal%20prat2.jpg",
+"d": "river in Israel",
+"lab": "Wadi Qelt"
+},
+"PSE/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_of_Temptation",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Palestine%20Jericho2%20tango7174.jpg",
+"d": "mountain in the Jordan Valley",
+"lab": "Mount of Temptation"
+},
+"ROU/0": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Danube_Delta",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/RO%20TL%20Delta%20Dun%C4%83rii.JPG",
+"d": "river delta in Eastern Europe located on the territory of Romania and Ukraine",
+"lab": "Danube Delta"
+},
+"RUS/0": {
+"src": "label",
+"dist": 22,
+"art": "https://en.wikipedia.org/wiki/Lake_Baikal",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Olkhon%20Island%20and%20Lake%20Baikal.jpg",
+"d": "freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world",
+"lab": "Lake Baikal"
+},
+"RUS/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Elbrus%20in%20Russia.jpg",
+"d": "highest mountain of the Caucasus and highest mountain in Europe",
+"lab": "Mount Elbrus"
+},
+"RWA/0": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Volcanoes_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Parc%20National%20Des%20Volcans%20-%20Flickr%20-%20Dave%20Proffer%20%284%29.jpg",
+"d": "national park in Rwanda",
+"lab": "Volcanoes National Park"
+},
+"RWA/1": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Nyungwe_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sunrisenyungwe.jpg",
+"d": "national park located in southwest part of Rwanda",
+"lab": "Nyungwe Forest"
+},
+"RWA/2": {
+"src": "label",
+"dist": 18,
+"art": "https://en.wikipedia.org/wiki/Lake_Kivu",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rwanda%20Scenic%20View.jpg",
+"d": "lake in East Africa between Rwanda and the Democratic Republic of the Congo",
+"lab": "Lake Kivu"
+},
+"SAU/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Rub%27_al_Khali",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rub%20al-Chali.jpg",
+"d": "desert in the southern Arabian Peninsula",
+"lab": "Rub' al Khali"
+},
+"SDN/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Dinder_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/DinderNationalPark%20Sudan.svg",
+"d": "national park in Sudan",
+"lab": "Dinder National Park"
+},
+"SEN/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Niokolo-Koba_Airport",
+"img": null,
+"d": "airstrip serving the Niokolo-Koba National Park in Senegal",
+"lab": "Niokolo-Koba"
+},
+"SGP/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pulau_Ubin",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/House%20near%20the%20northern%20coast%20of%20Pulau%20Ubin%2C%20Singapore%20-%2020050803.jpg",
+"d": "North-Eastern Island of Singapore",
+"lab": "Pulau Ubin"
+},
+"SLB/0": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Marovo_Lagoon",
+"img": null,
+"d": "lagoon in the Solomon Islands",
+"lab": "Marovo Lagoon"
+},
+"SLB/1": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/East_Rennell",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dugout%20canoe%20Rennell.jpg",
+"d": "southern portion of Rennell Island in the Solomon Islands",
+"lab": "East Rennell"
+},
+"SLB/2": {
+"src": "label",
+"dist": 32,
+"art": "https://en.wikipedia.org/wiki/Tenaru_Falls",
+"img": null,
+"d": "waterfall in the rainforest of Guadalcanal, Solomon Islands",
+"lab": "Tenaru Falls"
+},
+"SLE/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Tiwai_Island",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tiwai%20Island%20River.jpg",
+"d": "protected area",
+"lab": "Tiwai Island"
+},
+"SLE/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Banana_Islands",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Banana%20Islands%20%28Sierra%20Leone%29.jpg",
+"d": "island group in Sierra Leone",
+"lab": "Banana Islands"
+},
+"SLV/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Santa_Ana_Volcano",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Ana%20Volcano.USAF.C-130.1.jpg",
+"d": "Volcano in the Department of Santa Ana, El Salvador.",
+"lab": "Santa Ana Volcano"
+},
+"SMR/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Monte_Titano",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20marino%2C%20veduta%20del%20monte%20titano%2002.jpg",
+"d": "mountain",
+"lab": "Monte Titano"
+},
+"SRB/1": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Tara_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tarski%20pejza%C5%BE%2C%20jezero%20Spaji%C4%87i%2C%20Nacionalni%20park%20Tara.jpg",
+"d": "national park in Serbia",
+"lab": "Tara National Park"
+},
+"SSD/1": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Boma_National_Park",
+"img": null,
+"d": "national park in South Sudan",
+"lab": "Boma National Park"
+},
+"SSD/2": {
+"src": "label",
+"dist": 12,
+"art": "https://en.wikipedia.org/wiki/Imatong_Mountains",
+"img": null,
+"d": "mountains in South Sudan",
+"lab": "Imatong Mountains"
+},
+"STP/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pico_C%C3%A3o_Grande",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/2012SaoTome-470%20%288042896150%29.jpg",
+"d": "mountain in São Tomé and Príncipe",
+"lab": "Pico Cão Grande"
+},
+"SUR/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Central_Suriname_Nature_Reserve",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20jungle%20from%20above.jpg",
+"d": "nature reserve in Suriname",
+"lab": "Central Suriname Nature Reserve"
+},
+"SVK/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/High_Tatras",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20High%20Tatras%20from%20Poprad.jpg",
+"d": "mountain range along the border of Slovakia and Poland",
+"lab": "High Tatras"
+},
+"SVK/1": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Slovak_Paradise",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Prielom%20Horn%C3%A1du%201.jpg",
+"d": "mountain range on Slovakia",
+"lab": "Slovak Paradise"
+},
+"SVN/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Lake_Bled",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20Lake%20Bled%20%28view%20from%20the%20southwest%29.jpg",
+"d": "lake in Slovenia",
+"lab": "Lake Bled"
+},
+"SVN/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Triglav",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Triglav.jpg",
+"d": "highest mountain in Slovenia",
+"lab": "Triglav"
+},
+"SWE/0": {
+"src": "label",
+"dist": 19,
+"art": "https://en.wikipedia.org/wiki/Laponia",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarek%20Skierffe%20Rapadelta.jpg",
+"d": "protected area in Norrbotten County, Sweden",
+"lab": "Laponia"
+},
+"SWE/1": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/High_Coast",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hoge%20Kust.jpg",
+"d": "coastal area in Sweden",
+"lab": "High Coast"
+},
+"SWE/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Abisko",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Lights%20in%20Abisko%20%2810739341995%29.jpg",
+"d": "village in northern Sweden",
+"lab": "Abisko"
+},
+"SYC/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Vall%C3%A9e_de_Mai",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Valle%C3%A9%20de%20mai2.jpg",
+"d": "protected area",
+"lab": "Vallée de Mai"
+},
+"TCD/0": {
+"src": "label",
+"dist": 53,
+"art": "https://en.wikipedia.org/wiki/Ennedi_Plateau",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/24%20Kamele%20ziehen%20zur%20Wasserstelle%20im%20Ennedi-Gebirge%20im%20Tschad.jpg",
+"d": "mountain range in Chad, Africa",
+"lab": "Ennedi Plateau"
+},
+"TCD/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Zakouma_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Antilope%20Bubale.jpg",
+"d": "national park in Chad",
+"lab": "Zakouma National Park"
+},
+"TGO/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Lake_Togo",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lagune%20in%20An%C3%A9ho.jpg",
+"d": "lake in Togo",
+"lab": "Lake Togo"
+},
+"THA/0": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Phang_Nga_Bay",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dramatic%20karst%20landscape%20of%20Phang%20Nga%20Bay%2C%20Thailand.jpg",
+"d": "large bay of Thailand",
+"lab": "Phang Nga Bay"
+},
+"THA/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Doi_Inthanon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/InthanonChedi1.jpg",
+"d": "highest mountain of Thailand",
+"lab": "Doi Inthanon"
+},
+"TJK/0": {
+"src": "label",
+"dist": 103,
+"art": "https://en.wikipedia.org/wiki/Pamir_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gutman%20Karakul%20lake.jpg",
+"d": "mountain range in Central Asia",
+"lab": "Pamir Mountains"
+},
+"TJK/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Iskanderkul",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Iskander-kul%2C%20Tajikistan.JPG",
+"d": "lake in Tajikistan",
+"lab": "Iskanderkul"
+},
+"TJK/2": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Seven_Lakes_(Tajikistan)",
+"img": null,
+"d": "lake in Sughd Province, Tajikistan",
+"lab": "Seven Lakes"
+},
+"TKM/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Door%20to%20Hell.jpg",
+"d": "burning natural gas field in Turkmenistan",
+"lab": "Darvaza gas crater"
+},
+"TKM/1": {
+"src": "label",
+"dist": 64,
+"art": "https://en.wikipedia.org/wiki/Yangykala_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yangykala%20Canyon%20%2842422309071%29.jpg",
+"d": "landform in Turkmenistan",
+"lab": "Yangykala Canyon"
+},
+"TTO/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pitch_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pitch%20Lake.JPG",
+"d": "landform",
+"lab": "Pitch Lake"
+},
+"TTO/1": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Maracas_Bay",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maracas%20-%20panoramio.jpg",
+"d": "bay in Trinidad and Tobago",
+"lab": "Maracas Bay"
+},
+"TTO/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Buccoo_Reef",
+"img": null,
+"d": "Coral reef ecosystem of Tobago",
+"lab": "Buccoo Reef"
+},
+"TUN/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Chott_el_Djerid",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chott%20Djerid%20002.jpg",
+"d": "chott in Tunisia",
+"lab": "Chott el Djerid"
+},
+"TUR/0": {
+"src": "label",
+"dist": 3,
+"art": "https://en.wikipedia.org/wiki/Cappadocia",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cappadocia%20Aerial%20View%20%286998755984%29.jpg",
+"d": "historical region of Anatolia in Turkey",
+"lab": "Cappadocia"
+},
+"TUR/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Pamukkale",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale%2C%20Denizli%202026%2068.jpg",
+"d": "hot springs in Turkey",
+"lab": "Pamukkale"
+},
+"TUR/2": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Ararat",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Ararat%20and%20the%20Araratian%20plain%20%28cropped%29.jpg",
+"d": "highest peak in Turkey",
+"lab": "Mount Ararat"
+},
+"TUV/0": {
+"src": "label",
+"dist": 5,
+"art": "https://en.wikipedia.org/wiki/Funafuti_Conservation_Area",
+"img": null,
+"d": "marine conservation area",
+"lab": "Funafuti Conservation Area"
+},
+"TWN/0": {
+"src": "label",
+"dist": 10,
+"art": "https://en.wikipedia.org/wiki/Taroko_Gorge",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Taiwan%202009%20HuaLien%20Taroko%20Gorge%20Biking%20PB160057.jpg",
+"d": null,
+"lab": "Taroko Gorge"
+},
+"TWN/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Sun_Moon_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sun%20Moon%20Lake%20Sentinel-2B%20MSI%202024-04-04.jpg",
+"d": "largest lake in Taiwan",
+"lab": "Sun Moon Lake"
+},
+"TZA/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Kilimanjaro%2012.2006.jpg",
+"d": "mountain massif in Kilimanjaro National Park in Tanzania",
+"lab": "Mount Kilimanjaro"
+},
+"TZA/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Serengeti",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20Serengeti%202012%2005%2031%202828%20%287522638524%29.jpg",
+"d": "geographical region in Africa",
+"lab": "Serengeti"
+},
+"TZA/2": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Ngorongoro_Crater",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ngorongoro-1001-2.jpg",
+"d": "inactive, intact and unfilled volcanic caldera",
+"lab": "Ngorongoro Crater"
+},
+"UGA/0": {
+"src": "label",
+"dist": 8,
+"art": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_Forest",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Bwindi%20mountains.jpg",
+"d": "forest of Uganda",
+"lab": "Bwindi Impenetrable Forest"
+},
+"UGA/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Murchison_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Murchison%20Falls%20from%20above.jpg",
+"d": "waterfall on the Nile in Uganda",
+"lab": "Murchison Falls"
+},
+"UGA/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Rwenzori_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/1172%20ruwenzori.jpg",
+"d": "mountain range of eastern equatorial Africa",
+"lab": "Rwenzori Mountains"
+},
+"UKR/0": {
+"src": "label",
+"dist": 149,
+"art": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Morskie%20oko%20o%20swicie.jpg",
+"d": "mountain range in Central and Eastern Europe",
+"lab": "Carpathians"
+},
+"URY/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Cabo_Polonio",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ranchos%20del%20Cabo.jpg",
+"d": "hamlet in Rocha, Uruguay",
+"lab": "Cabo Polonio"
+},
+"URY/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Quebrada_de_los_Cuervos",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arroyo%20Yerbal%20Ch%20en%20Quebrada%20de%20los%20Cuervos.jpg",
+"d": "landform in Uruguay, protected area",
+"lab": "Quebrada de los Cuervos"
+},
+"USA/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Grand_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Canyon%20view%20from%20Pima%20Point%202010.jpg",
+"d": "steep-sided canyon carved by the Colorado River in Arizona, United States",
+"lab": "Grand Canyon"
+},
+"USA/2": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Yosemite_Valley,_California",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ahwahnee%20Hotel%20and%20Half%20Dome.JPG",
+"d": "census-designated place in Mariposa County, California, United States",
+"lab": "Yosemite Valley"
+},
+"UZB/2": {
+"src": "label",
+"dist": 21,
+"art": "https://en.wikipedia.org/wiki/Aydar_Lake",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aidar-Kul.JPG",
+"d": "lake in Uzbekistan",
+"lab": "Aydar Lake"
+},
+"VCT/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/La_Soufri%C3%A8re_(Saint_Vincent)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Soufriere.jpg",
+"d": "volcano on the island of Saint Vincent in Saint Vincent and the Grenadines",
+"lab": "La Soufrière"
+},
+"VCT/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Tobago_Cays",
+"img": null,
+"d": "island in Saint Vincent and the Grenadines",
+"lab": "Tobago Cays"
+},
+"VEN/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Angel_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/SaltoAngel4.jpg",
+"d": "waterfall in Venezuela; highest uninterrupted waterfall in the world",
+"lab": "Angel Falls"
+},
+"VEN/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Mount_Roraima",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Roraima3%20%2879%29.JPG",
+"d": "High plateau in South America",
+"lab": "Mount Roraima"
+},
+"VNM/2": {
+"src": "label",
+"dist": 4,
+"art": "https://en.wikipedia.org/wiki/Mekong_Delta",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mekong%20delta.jpg",
+"d": "region in southwestern Vietnam",
+"lab": "Mekong Delta"
+},
+"VUT/0": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Mount_Yasur",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Yasur%20eruption%202006%2C%20Tanna%20Island%2C%20Vanuatu%2C%20VAN%200516.jpg",
+"d": "mountain (volcano) in Vanuatu",
+"lab": "Mount Yasur"
+},
+"VUT/1": {
+"src": "label",
+"dist": 0,
+"art": "https://en.wikipedia.org/wiki/Champagne_Beach_(Vanuatu)",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Champagne%20Beach.jpg",
+"d": "beach",
+"lab": "Champagne Beach"
+},
+"WSM/1": {
+"src": "label",
+"dist": 9,
+"art": "https://en.wikipedia.org/wiki/Alofaaga_Blowholes",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Alofaaga%20Blowholes%2C%20Savai%27i%2C%202026-10-12%2001.jpg",
+"d": "group of blowholes in Samoa",
+"lab": "Alofaaga Blowholes"
+},
+"YEM/0": {
+"src": "label",
+"dist": 13,
+"art": "https://en.wikipedia.org/wiki/Socotra",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Socotra%20satview.jpg",
+"d": "main island of Socotra Archipelago in the Guardafui Channel",
+"lab": "Socotra"
+},
+"ZAF/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Table_Mountain",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Table%20Mountain%20DanieVDM.jpg",
+"d": "mountain in Cape Town, South Africa",
+"lab": "Table Mountain"
+},
+"ZAF/1": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Blyde_River_Canyon",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Blyde%20River%20Canyon%2C%20Mpumalanga%2C%20South%20Africa%20%2820328002030%29.jpg",
+"d": "South Africa",
+"lab": "Blyde River Canyon"
+},
+"ZAF/2": {
+"src": "label",
+"dist": 2,
+"art": "https://en.wikipedia.org/wiki/Kruger_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rhino%2C%20Kruger%20National%20Park%20%287826798766%29.jpg",
+"d": "national park in South Africa",
+"lab": "Kruger National Park"
+},
+"ZMB/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Victoria_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cataratas%20Victoria%2C%20Zambia-Zimbabue%2C%202018-07-27%2C%20DD%2005.jpg",
+"d": "waterfall on the Zambezi River in Zambia and Zimbabwe",
+"lab": "Victoria Falls"
+},
+"ZMB/2": {
+"src": "label",
+"dist": 11,
+"art": "https://en.wikipedia.org/wiki/Lake_Kariba",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kariba%2C%20Zimbabwe%2004.JPG",
+"d": "reservoir in Zimbabwe",
+"lab": "Lake Kariba"
+},
+"ZWE/0": {
+"src": "label",
+"dist": 1,
+"art": "https://en.wikipedia.org/wiki/Victoria_Falls",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cataratas%20Victoria%2C%20Zambia-Zimbabue%2C%202018-07-27%2C%20DD%2005.jpg",
+"d": "waterfall on the Zambezi River in Zambia and Zimbabwe",
+"lab": "Victoria Falls"
+},
+"ZWE/1": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Mana_Pools_National_Park",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/ZmbziRvr.jpg",
+"d": "national park",
+"lab": "Mana Pools"
+},
+"ZWE/2": {
+"src": "label",
+"dist": 6,
+"art": "https://en.wikipedia.org/wiki/Matobo_Hills",
+"img": "http://commons.wikimedia.org/wiki/Special:FilePath/Balancing%20Rocks%20in%20Matopos%20National%20Park.jpg",
+"d": "mountains in Zimbabwe",
+"lab": "Matobo Hills"
+}
+}

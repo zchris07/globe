@@ -1,0 +1,2665 @@
+{
+  "head" : {
+    "vars" : [ "iso", "body", "bodyLabel", "off", "offLabel", "p", "pLabel", "img", "art", "start" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q88158"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Julia_Kl%C3%B6ckner"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DEU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q154797"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56024"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2024-05-28-Julia%20Kl%C3%B6ckner-Hart%20aber%20fair-5323.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-25T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "German Bundestag"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Bundestag"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Julia Klöckner"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q542074"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mohammad_Bagher_Ghalibaf"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q378605"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6597965"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mohammmad%20Bagher%20Ghalibaf%202025.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-05-28T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Islamic Consultative Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Islamic Consultative Assembly"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammad-Bagher Ghalibaf"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58200"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jean_Asselborn"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q517449"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51625452"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Asselborn%20February%202015.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chamber of Deputies"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Chamber of Deputies"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jean Asselborn"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58200"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jean_Asselborn"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LUX"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q517449"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51625452"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Informal%20meeting%20of%20ministers%20for%20foreign%20affairs%20%28Gymnich%29.%20Arrivals%20Jean%20Asselborn%20%2836927346612%29%20CROPPED.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chamber of Deputies"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Chamber of Deputies"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jean Asselborn"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1369810"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Esteban_Lazo_Hern%C3%A1ndez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CUB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q720753"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99880254"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Esteban%20Lazo%20Hernandez%202022.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-02-24T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly of People's Power"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of People's Power"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Esteban Lazo Hernández"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1477867"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Albert_Frick_(politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "LIE"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1149644"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108823129"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Frick%2C%20President%20of%20the%20Landtag%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-03-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Landtag of Liechtenstein"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Landtag of Liechtenstein"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Albert Frick"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1555060"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jos%C3%A9_Pedro_Aguiar-Branco"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q740564"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25448371"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Panetta%20y%20Aguiar-Branco.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-03-27T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Assembly of the Republic"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Assembly of the Republic"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "José Pedro Aguiar Branco"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2637206"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Alban_Bagbin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GHA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1807513"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55633678"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Speaker%20Alban%20Bagbin-2.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-07T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Ghana"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Parliament of Ghana"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alban Bagbin"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3295308"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jorge_Rodr%C3%ADguez_(Venezuelan_politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VEN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1585014"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6597955"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Jorge%20Rodr%C3%ADguez%20G%C3%B3mez.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-05T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly  of Venezuela"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Venezuela"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jorge Rodríguez"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3431152"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Richard_Ra%C5%A1i"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SVK"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1139204"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13538565"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Ra%C5%A1i%20in%20May%202026.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-26T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Council of the Slovak Republic"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Council of the Slovak Republic"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Richard Raši"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3594635"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%CA%BBAlipate_Tu%CA%BBivanuavou_Vaea"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TON"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1287831"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108888391"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lord%20Vaea%202020.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-12-18T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislative Assembly of Tonga"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Legislative Assembly of Tonga"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ʻAlipate Tuʻivanuavou Vaea"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4142905"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gombojavyn_Zandanshatar"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MNG"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1544714"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110167911"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gombojavyn%20Zandanshatar%20%282019%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-02-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "State Great Khural"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the State Great Khural"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gombojavyn Zandanshatar"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6384066"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Keith_Biles"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FLK"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3365321"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7574291"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2009-02-27T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislative Assembly of the Falkland Islands"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Legislative Assembly of the Falkland Islands"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Keith Biles"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6428317"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Komi_S%C3%A9lom_Klassou"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TGO"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1969578"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113946320"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Komi%20S%C3%A9lom%20Klassou%2024%20mars%202017%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-10-28T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Togo"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Komi Klassou"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6734442"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mahmoud_al-Mashhadani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRQ"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973075"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20404109"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mahmoud%20al-Mashhadani.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-10-31T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Council of Representatives of Iraq"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of Council of Representatives of Iraq"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mahmoud al-Mashhadani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6734442"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mahmoud_al-Mashhadani"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRQ"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973075"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20404109"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mahmoud%20al-Mashhadani%2C%20altaghier.tv%20-%20Apr%2030%2C%202021.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-10-31T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Council of Representatives of Iraq"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of Council of Representatives of Iraq"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mahmoud al-Mashhadani"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6862146"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Mimi_Karlsen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1257966"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109527398"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Mimi%20Karlsen%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-09-22T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inatsisartut"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Inatsisartut"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mimi Karlsen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7148496"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Patteson_Oti"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SLB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q727851"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7574296"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Patteson%20Oti%20070822-N-6410J-063%200X7SU.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-05-15T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Parliament of Solomon Islands"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Parliament of Solomon Islands"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Patteson Oti"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7930216"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Viliami_Tangi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TON"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1287831"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108888391"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-11-20T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislative Assembly of Tonga"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Legislative Assembly of Tonga"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Viliami Tangi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8274095"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Han_Kuo-yu"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TWN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q715869"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7241342"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%E7%AB%8B%E6%B3%95%E9%99%A2%E9%95%B7%E9%9F%93%E5%9C%8B%E7%91%9C.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-02-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislative Yuan"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Legislative Yuan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Han"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10566620"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kim_Kielsen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1257966"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109527398"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Kielsen.%20Nordiska%20raoedets%20session%20i%20Helsingfors%202012.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-04-05T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inatsisartut"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Inatsisartut"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kim Kielsen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10855898"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kim_Jin-pyo_(politician)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q494162"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q625365"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Jin-pyo%202022-07.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-07-04T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Assembly of South Korea"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kim Jin-pyo"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12617041"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cho_Jeong-sik"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q494162"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q625365"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Cho%20Jeong-sik%202018-11-22.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-06-05T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Assembly of South Korea"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cho Jeong-sik"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13043483"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Niko_Peleshi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ALB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1135960"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1850524"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/230126-D-XI929-1019%20%2852651065568%29%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-12T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Albania"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of Albania"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Niko Peleshi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13043483"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Niko_Peleshi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ALB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1135960"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1850524"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/230126-D-XI929-1019%20%2852651065568%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-12T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Albania"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of Albania"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Niko Peleshi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13043483"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Niko_Peleshi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ALB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1135960"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1850524"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Niko%20Peleshi%202013%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-12T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Albania"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of Albania"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Niko Peleshi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15193651"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lindita_Nikolla"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ALB"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1135960"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1850524"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Speaker%20of%20Parliament%20Lindita%20Nikolla%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-09-10T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Albania"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of Albania"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lindita Nikolla"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16373886"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sahiba_Gafarova"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AZE"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330600"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127378174"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Sahiba%20Gafarova%20%2823-09-2020%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-03-10T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly of Azerbaijan"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Assembly of Azerbaijan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sahiba Gafarova"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17269736"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Marinus_Bee"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SUR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1760847"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113956843"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Marinus%20Bee%20%282016%29%201.png"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-07-14T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chairman of the National Assembly of Suriname"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marinus Bee"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20070130"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ruslan_Stefanchuk"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q176296"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q679817"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ruslan%20Stefanchuk%20podium%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-10-08T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Verkhovna Rada"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chairman of the Verkhovna Rada"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ruslan Stefanchuk"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109385659"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Raffaella_Petrini"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VAT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7478146"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2387238"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20general%20Raffaella%20Petrini%20delivers%20remarks%20at%20Independence%20Day%202023%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pontifical Commission for the Vatican City State"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Pontifical Commission for the Vatican City State"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Raffaella Petrini"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109908494"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sooroojdev_Phokeer"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1854129"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55318777"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Speaker%20Of%20The%20National%20Assembly%20Of%20Mauritius%20Sooroojdev%20Phokeer.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-11-21T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly of Mauritius"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the National Assembly of Mauritius"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sooroojdev Phokeer"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109950528"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Margarida_Talapa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MOZ"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1848595"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109951706"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-14T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Assembly of the Republic"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of the Republic of Mozambique"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Margarida Talapa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110030889"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Brenson_Wase"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MHL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1280186"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110030190"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Brenson%20Wase%2020240715.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-03T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislature of the Marshall Islands"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Legislature of the Marshall Islands"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brenson Wase"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116810406"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ousmane_Bougouma"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BFA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q619238"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q94701165"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ousmane%20Bougouma%20-%202023%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-11-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly of Burkina Faso"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "president of the National Assembly of Burkina Faso"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ousmane Bougouma"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117124418"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ibrahim_Bouderbala"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TUN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18342090"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3409183"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-03-13T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Assembly of the Representatives of the People"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Assembly of the Representatives of the People"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brahim Bouderbala"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123527527"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdul_Raheem_Abdulla"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MDV"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q650066"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108872155"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Abdul%20Raheem%20Abdulla%20portrait.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-05-28T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "People's Majlis"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the People's Majlis"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abdul Raheem Abdulla"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139603305"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Yara_Jim%C3%A9nez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CRI"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1386962"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113969536"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Yara%20Jim%C3%A9nez%20Fallas.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislative Assembly of Costa Rica"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Legislative Assembly of Costa Rica"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yara Jiménez Fallas"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41479234"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Brigitte_Boccone-Pag%C3%A8s"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MCO"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1127198"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99345980"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Brigitte%20Boccone-Pag%C3%A8s%20-%20Photo%20officielle.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-10-06T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Council"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Council of Monaco"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brigitte Boccone-Pagès"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47984268"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Annita_Demetriou"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CYP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1112381"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19358487"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Annita%20Demetriou%20visits%20Ireland%2C%20June%202023%2001%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-10T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "House of Representatives"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of House of Representatives (Cyprus)"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Annita Demetriou"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55752957"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Seah_Kian_Peng"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "SGP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1517231"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6597968"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Seah%20Kian%20Peng%20at%20International%20Co-operative%20Alliance%20General%20Assembly%202007%20in%20Singapore.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-08-02T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Singapore"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Parliament of Singapore"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Seah Kian Peng"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55863225"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Seule_Simeon"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VUT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q764201"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21094886"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hon.%20Seoule%20SIMEON%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-15T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Vanuatu"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Parliament of Vanuatu"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Seoule Simeon"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q59103045"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ruben_Rubinyan"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ARM"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1337463"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30340137"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ruben%20Rubinyan%20NA%20President.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-08-02T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly of Armenia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Armenia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ruben Rubinyan"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q73883858"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Marlen_Mamataliev"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "KGZ"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q578193"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4436204"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C.%20%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B5%D0%B2%20%D1%83%20%D0%BA%D0%B0%D0%BC%D0%B8%D0%BD%D0%B0.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-12T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Council"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Supreme Council of Kyrgyzstan"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marlen Mamataliev"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85626793"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Carles_Ensenyat_Reig"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AND"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24824"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6571687"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Carles%20Ensenyat%20Reig%2C%202023%20%2853220797417%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-04-26T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "General Council of Andorra"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "General Syndic of the General Council"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carles Ensenyat Reig"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96059533"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Amadou_Damaro_Camara"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GIN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1853235"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114643057"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Amadou%20Damaro%20Camara.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-04-22T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Guinea"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amadou Damaro Camara"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106484510"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dansa_Kourouma"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GIN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1853235"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140798017"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Dansa%20Kourouma.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-17T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "type" : "literal",
+        "value" : "Q140798017"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dansa Kourouma"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106528743"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Shalva_Papuashvili"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GEO"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1417210"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3652076"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Shalva%20Papuashvili%20in%202022.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-11-25T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Georgia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chairperson of the Parliament of Georgia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shalva Papuashvili"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107612855"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Haibat_al-Halbousi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IRQ"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973075"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20404109"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Haibetalhalbousi.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-12-29T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Council of Representatives of Iraq"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of Council of Representatives of Iraq"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haibet Alhalbousi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108929476"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Shirley_Rivera"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GTM"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1136026"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6594745"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Shirley%20Rivera%2014%20January%202022%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-14T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Congress of the Republic of Guatemala"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Congress of the Republic of Guatemala"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shirley Rivera"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21794010"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Amir_Ohana"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133396"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2668563"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Amir%20Ohana%20-%20Official.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-12-29T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Knesset"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Knesset"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amir Ohana"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23416906"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kenneth_Kedi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MHL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1280186"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110030190"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Kedi%2020171031.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-01-04T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Legislature of the Marshall Islands"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Legislature of the Marshall Islands"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kenneth Kedi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26234970"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lauri_Hussar"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "EST"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217799"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16412384"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Lauri%20Hussar%2C%202023%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-04-10T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Riigikogu"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Riigikogu"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lauri Hussar"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27973946"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Jacob_Oboth-Oboth"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UGA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2052850"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113130174"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Oboth%20Marksons%20Jacob.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-05-25T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Parliament of Uganda"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Parliament of Uganda"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Oboth Marksons Jacob"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28173996"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gustavo_Porras_Cort%C3%A9s"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NIC"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1969591"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113577101"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Gustavo%20Porras%20Cort%C3%A9s.png"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Asamblea Nacional de Nicaragua"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Nicaragua"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gustavo Porras Cortés"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28370112"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Moustadroine_Abdou"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "COM"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1573424"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113953758"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/M.%20Moustadroine%20Abdou%20%28cropped%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-04-05T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Assembly of the Union of the Comoros"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Assembly of the Union of the Comoros"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moustadroine Abdou"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30091555"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Henrik_Frandsen"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DNK"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209151"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18913290"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Henrik%20Frandsen%20by%20Christian%20Ursilva%20%282026%29.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-06T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Folketing"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Folketing"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Henrik Frandsen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30557451"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Afrim_Gashi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MKD"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1258164"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20567265"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Afrim%20Gashi%202021.jpg"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-05-28T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Assembly of North Macedonia"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the Assembly of the Republic of North Macedonia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Afrim Gashi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110183288"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "QAT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q818691"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110183297"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-10-26T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Consultative Assembly of Qatar"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Speaker of the Consultative Assembly of Qatar"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hassan Abdulla Al-Ghanim"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127002265"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "TGO"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1969578"
+      },
+      "off" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113946320"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-04-29T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "National Assembly"
+      },
+      "offLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "President of the National Assembly of Togo"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ayao Dzreke"
+      }
+    } ]
+  }
+}

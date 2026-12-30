@@ -1,0 +1,1005 @@
+{
+  "head" : {
+    "vars" : [ "iso", "body", "bodyLabel", "p", "pLabel", "img", "art", "start" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q506261"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Valery_Zorkin"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584759"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2003-02-21T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Valery%20Zorkin%20official%20portrait.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Russia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Valery Zorkin"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q908568"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Brenda_Hale,_Baroness_Hale_of_Richmond"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GBR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1122261"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-09-05T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20portrait%20of%20Baroness%20Hale%20of%20Richmond%20crop%202%2C%202024.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of the United Kingdom"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brenda Hale, Baroness Hale of Richmond"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1085017"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Christoph_Grabenwarter"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "AUT"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q873868"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-19T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/VfGH-Pr%C3%A4sident%20Christoph%20Grabenwarter%202020.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Austria"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christoph Grabenwarter"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11153"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/John_Roberts"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "USA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11201"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2005-09-29T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20roberts%20CJ.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of the United States"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John Roberts"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30068236"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Norma_Luc%C3%ADa_Pi%C3%B1a_Hern%C3%A1ndez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MEX"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130925"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-02T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Ministra%20Norma%20Luc%C3%ADa%20Pi%C3%B1a%20Hern%C3%A1ndez.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Justice of the Nation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Norma Lucía Piña Hernández"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60675363"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sanjiv_Khanna"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "IND"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213380"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-11-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Chief%20Justice%20Sanjiv%20Khanna.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of India"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sanjiv Khanna"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61115115"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Stanislav_Kravchenko"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2274281"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%20%D0%9A%D1%80%D0%B0%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%20%28Rbc.ua%29%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Ukraine"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stanislav Kravchenko"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123659630"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Caryslia_Rodr%C3%ADguez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "VEN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q578438"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Caryslia%20Rodr%C3%ADguez.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Tribunal of Justice of Venezuela"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Caryslia Rodríguez"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130223431"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Isabel_Perell%C3%B3"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19746"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-09-06T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Isabel%20Perell%C3%B3%202024%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Isabel Perelló"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137385268"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lia_Savonea"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ROU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5755230"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-08-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "High Court of Cassation and Justice"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lia Savonea"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2903894"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Uzi_Fogelman"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ISR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q399798"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-10-16T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Uzi%20Vogelman%20%28158313395%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israeli Supreme Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Uzi Vogelman"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3009637"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/C%C3%A1ndido_Conde-Pumpido"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "ESP"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1566394"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-11T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1ndido%20Conde-Pumpido.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Spain"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cándido Conde-Pumpido"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3430759"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Richard_Ferrand"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1127218"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89changes%20avec%20Richard%20Ferrand%2C%20Pr%C3%A9sident%20de%20l%27Assembl%C3%A9e%20nationale%2C%20%C3%A0%20la%20Facult%C3%A9%20de%20droit%20Paris-Est%2001%20%28cropped%202%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Council of France"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Richard Ferrand"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3431309"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Richard_Wagner_(judge)"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CAN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q196615"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Honourable%20Richard%20Wagner.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Canada"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Richard Wagner"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4571856"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Toril_Marie_%C3%98ie"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "NOR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1574420"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-03-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Toril%20Marie%20%C3%98ie%20p%C3%A5%20Sentralbanksjefens%20%C3%A5rstale%202018%20%28175322%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Norway"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Toril Marie Øie"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7286384"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Serhiy_Holovatyi"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "UKR"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2714836"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-12-29T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%94%D0%A3%206%20%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0%D1%82%D0%B8%D0%B9%20%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Ukraine"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Serhii Holovatyi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12025876"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Josef_Baxa"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "CZE"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1128501"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-08-08T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Baxa-vyrez.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of the Czech Republic"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Josef Baxa"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17612709"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Maite_Oronoz_Rodr%C3%ADguez"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "PRI"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7644991"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-02-22T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Hon-Maite-Oronoz-Rodriguez.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Puerto Rico"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Maite Oronoz Rodríguez"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19908285"
+      },
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Igor_Krasnov"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "RUS"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2622450"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-09-24T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Igor%20Krasnov%20%282025-11-05%29.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Russia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Igor Krasnov"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2319973"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1755321"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-09-25T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Luc%20Lavrysen.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Belgium"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luc Lavrysen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2938800"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1137614"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-01-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Carine-Camby-2.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Audit"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carine Camby"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3035377"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1513561"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cour de Justice de la République"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dominique Pauthe"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30174419"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FIN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q500459"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-09-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Valtiojohdon%20edustajat%20sytyttiv%C3%A4t%20kynttil%C3%A4t%20Helsingin%20Tuomiokirkossa%20itsen%C3%A4isyysp%C3%A4iv%C3%A4n%C3%A4%206.12.2021%20%28cropped%29.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Finland"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tatu Leppänen"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61103149"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FIN"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2011233"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-01-01T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Administrative Court of Finland"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kari Kuusiniemi"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107420172"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "MCO"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2743465"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9phane%20Braconnier.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Supreme Court of Monaco"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stéphane Braconnier"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110107587"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1755321"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-09-15T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Nihoul.png"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Constitutional Court of Belgium"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pierre Nihoul"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110198008"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "GRC"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q174932"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-07-02T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Maria Georgiou"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110694993"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "DEU"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q702415"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-25T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Federal Fiscal Court"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hans-Josef Thesling"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111836113"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "FRA"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1138599"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-07-01T00:00:00Z"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Christophe%20Soulard.jpg"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christophe Soulard"
+      }
+    }, {
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128113519"
+      },
+      "iso" : {
+        "type" : "literal",
+        "value" : "BEL"
+      },
+      "body" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1230309"
+      },
+      "start" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-04-19T00:00:00Z"
+      },
+      "bodyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belgian Court of Cassation"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eric de Formanoir de la Cazerie"
+      }
+    } ]
+  }
+}

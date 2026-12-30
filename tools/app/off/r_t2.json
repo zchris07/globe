@@ -1,0 +1,204 @@
+{
+  "head" : {
+    "vars" : [ "art", "p", "pLabel", "img" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%C5%BDeljko_Kom%C5%A1i%C4%87"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q297825"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%C5%BDeljko%20Kom%C5%A1i%C4%87%20%282025-12-17%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Željko Komšić"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1932603"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20D%C3%ADaz-Canel%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Miguel Díaz-Canel"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%C5%BDeljka_Cvijanovi%C4%87"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5528031"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%C5%BDeljka%20Cvijanovi%C4%87%20%282026-11-25%29%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Željka Cvijanović"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10831196"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/To%20Lam%20May%202025.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tô Lâm"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Denis_Be%C4%87irovi%C4%87"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13081568"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Denis%20Be%C4%87irovi%C4%87%20-%20March%202026.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Denis Bećirović"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/La%CA%BBauli_Leuatea_Schmidt"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16734600"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/La%CA%BBauli%20Leuatea%20Schmidt%20in%202023.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laʻauli Leuatea Schmidt"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/L%C6%B0%C6%A1ng_C%C6%B0%E1%BB%9Dng"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18459548"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Luong%20Cuong%2011112024.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lương Cường"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Josep-Llu%C3%ADs_Serrano_Pentinat"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93244592"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/JLSerranoP.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Josep-Lluís Serrano Pentinat"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105319569"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Visit%20of%20Abdul%20Hamid%20Dbeibah%2C%20Prime%20Minister%20of%20the%20Government%20of%20National%20Unity%20of%20Libya%2C%20to%20the%20European%20Commission%2004%20%28cropped%29.jpg"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abd al-Hamid Al-Dabiba"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/P%C3%A9ter_Magyar"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124488292"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/P%C3%A9ter%20Magyar%20MEP%20%282024%29.jpg"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q124488292"
+      }
+    }, {
+      "art" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142195374"
+      },
+      "img" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Aleksandar%20%C4%8Cupi%C4%87%20%282026-12%29.jpg"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q142195374"
+      }
+    } ]
+  }
+}
