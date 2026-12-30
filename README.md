@@ -36,6 +36,7 @@ In `d/`, `a*.json` holds regions, `b*.json` holds sub-districts and city neighbo
 
 - Region and sub-district boundaries: [geoBoundaries](https://www.geoboundaries.org) (CC BY 4.0)
 - Neighbourhood boundaries: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL)
+- Rivers: [Natural Earth](https://www.naturalearthdata.com) (public domain), with some names corrected
 - Places and populations: [GeoNames](https://www.geonames.org) (CC BY 4.0) and [Wikidata](https://www.wikidata.org) (CC0)
 - Photos: Wikimedia Commons, listed in [PHOTO_CREDITS.md](PHOTO_CREDITS.md)
 

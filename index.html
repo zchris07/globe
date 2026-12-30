@@ -7,7 +7,7 @@
 <meta name="claude:search" content="globe: an interactive 3D world map in a warm latte palette. Select any country to zoom in and see its three biggest cities, three best-known natural wonders and its two largest rivers on the map, plus key facts, a tree of its government's chain of command, its government type, corruption level and governing style, and five defining events of the last 100 years with Wikipedia links. A Districts filter writes each country's states and regions onto the map, highlights the most populous one and the seat of government, and drills into sub-districts and city neighbourhoods, each with photos, Wikipedia links and a chain of power from the national leaders down to local officeholders.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;
 --bg:#caaf93;--surface:#f5efe5;--surface-2:#ede4d6;--surface-3:#e4d7c4;--line:#dccdb8;--line-2:#c8b39a;
@@ -314,13 +314,7 @@ function riverShapes(rv,sc){
         const swell=1+.34*Math.sin(u*.8)+.2*Math.sin(u*1.9+1.7)+.08*Math.sin(u*3.7+.4);
         return (1.05+.9*t)*sc*Math.max(.45,swell)*(.15+.85*Math.sqrt(head));
       });
-      shapes.push({c:l,w});continue;
-      const L=[],Rr=[];
-      for(let i=0;i<l.length;i++){
-        const a=l[Math.max(0,i-1)],b=l[Math.min(l.length-1,i+1)];let nx=a[1]-b[1],ny=b[0]-a[0];const n=Math.hypot(nx,ny)||1;nx/=n;ny/=n;
-        const h=w[i]/2;L.push([l[i][0]+nx*h,l[i][1]+ny*h]);Rr.push([l[i][0]-nx*h,l[i][1]-ny*h]);
-      }
-      shapes.push({L,R:Rr,end:l[l.length-1],we:w[w.length-1]/2});
+      shapes.push({c:l,w,tot,ri:rv.indexOf(lines)});
     }
   }
   return shapes;
@@ -409,8 +403,9 @@ function draw(){
 }
 function drawOverlay(c){
   const g=GEO[c.id]||{},x=X[c.id]||{},f=byId[c.id];
-  /* rivers: one colour, filled ribbons that widen toward the sea */
-  const rv=(g.rv||[]).map(([raw])=>RIV[raw]).filter(Boolean);
+  /* each river lists the pieces to draw, including those that carry on into bordering countries */
+  const rn=(g.rv||[]).map(([raw,name,ps])=>({name,l:(ps||[[raw]]).flatMap(([n,ix])=>RIV[n]?(ix?ix.map(i=>RIV[n][i]):RIV[n]):[])})).filter(r=>r.l.length);
+  const rv=rn.map(r=>r.l);let rshapes=[];
   /* leaving for districts: everything fades; coming back: rivers draw down their course, landmarks pop back in */
   const now=performance.now(),fx=landFx&&(landFx.mode==='out'||now<landFx.t0+2200)?landFx:null;
   let fade=1,grow=1;
@@ -420,22 +415,9 @@ function drawOverlay(c){
   ctx.save();ctx.globalAlpha=fade;
   if(rv.length&&f&&grow>0){
     const sc=Math.max(.85,Math.min(1.9,.7+Math.sqrt(k)*.32));
-    ctx.save();ctx.beginPath();path(f);ctx.clip();
-    let shapes=riverShapes(rv,sc);
-    if(grow<1)shapes=shapes.map(({c,w})=>{const n=Math.max(2,Math.ceil(c.length*grow));return {c:c.slice(0,n),w:w.slice(0,n)}});
-    /* fill a ribbon around each centreline at a fraction of its width; dx/dy nudge it for the sheen */
-    const ribbon=(fr,col,add=0,dx=0,dy=0)=>{ctx.fillStyle=col;
-      for(const {c,w} of shapes){const L=[],Rr=[];
-        for(let i=0;i<c.length;i++){const a=c[Math.max(0,i-1)],b=c[Math.min(c.length-1,i+1)];let nx=a[1]-b[1],ny=b[0]-a[0];const n=Math.hypot(nx,ny)||1;
-          const h=Math.max(0,w[i]*fr+add)/2;nx/=n;ny/=n;L.push([c[i][0]+nx*h+dx,c[i][1]+ny*h+dy]);Rr.push([c[i][0]-nx*h+dx,c[i][1]-ny*h+dy])}
-        ctx.beginPath();ctx.moveTo(L[0][0],L[0][1]);for(const p of L)ctx.lineTo(p[0],p[1]);for(let i=Rr.length-1;i>=0;i--)ctx.lineTo(Rr[i][0],Rr[i][1]);ctx.closePath();ctx.fill();
-        const e=c[c.length-1],r=Math.max(0,w[w.length-1]*fr+add)/2;ctx.beginPath();ctx.arc(e[0]+dx,e[1]+dy,r,0,7);ctx.fill()}};
-    ribbon(1,'rgba(86,120,98,.16)',3.2*sc);    /* damp, greener banks */
-    ribbon(1,'#7fa6c0');                     /* shallows at the edges */
-    ribbon(.62,'#4f7e9f');                   /* main water */
-    ribbon(.3,'#36607f');                    /* deep channel */
-    ribbon(.12,'rgba(226,238,245,.55)',0,-.25*sc,-.25*sc);  /* faint sky sheen */
-    ctx.restore();
+    let shapes=rshapes=riverShapes(rv,sc);
+    if(grow<1)shapes=shapes.map(s=>{const n=Math.max(2,Math.ceil(s.c.length*grow));return {...s,c:s.c.slice(0,n),w:s.w.slice(0,n)}});
+    drawRivers(shapes,sc,f,(g.nb||[]).map(i=>byId[i]).filter(Boolean),fade);
   }
   const pts=[],drawn=[];
   (x.w||[]).forEach((w,i)=>pts.push({kind:'wonder',name:w[0],ll:[w[2],w[1]],key:'w'+i}));
@@ -481,8 +463,115 @@ function drawOverlay(c){
       break;
     }
   }
+  if(rshapes.length&&grow>=1)labelRivers(c,f,rn,rshapes,lab,boxes,fade);
   ctx.restore();
 }
+/* Rivers are painted once on a layer of their own, then laid onto the map twice: faintly over the bordering countries
+   and at full strength over the selected one, easing from one to the other across the border. */
+const layerA=document.createElement('canvas'),layerB=document.createElement('canvas');
+function layer(c){if(c.width!==cv.width||c.height!==cv.height){c.width=cv.width;c.height=cv.height}
+  const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='source-over';x.globalAlpha=1;x.clearRect(0,0,c.width,c.height);x.setTransform(DPR,0,0,DPR,0,0);return x}
+const mixC=(a,b,t)=>'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')+')';
+const FAINT=.36;
+function drawRivers(shapes,sc,f,near,fade){
+  const a=layer(layerA);
+  /* the glow: many wide, thin washes that add up toward the water, so the blue melts into the land */
+  a.lineCap=a.lineJoin='round';a.beginPath();
+  for(const {c} of shapes){a.moveTo(c[0][0],c[0][1]);for(const p of c)a.lineTo(p[0],p[1])}
+  const N=12,out=11*sc,inn=1.5*sc;
+  for(let i=0;i<N;i++){const t=i/(N-1);a.lineWidth=inn+(out-inn)*Math.pow(1-t,1.35);a.strokeStyle='rgba(92,142,176,'+(.03+.11*t*t).toFixed(3)+')';a.stroke()}
+  /* the water: ribbons of varying width, shading from pale shallows to a deep channel */
+  const M=7;
+  for(let j=0;j<M;j++){const t=j/(M-1),fr=1.12-.92*t;
+    a.fillStyle=mixC([128,167,193],[50,92,124],Math.pow(t,.8));if(j===0)a.globalAlpha=.6;
+    for(const {c,w} of shapes){const L=[],Rr=[];
+      for(let i=0;i<c.length;i++){const p=c[Math.max(0,i-1)],q=c[Math.min(c.length-1,i+1)];let nx=p[1]-q[1],ny=q[0]-p[0];const n=Math.hypot(nx,ny)||1,h=w[i]*fr/2;
+        nx/=n;ny/=n;L.push([c[i][0]+nx*h,c[i][1]+ny*h]);Rr.push([c[i][0]-nx*h,c[i][1]-ny*h])}
+      a.beginPath();a.moveTo(L[0][0],L[0][1]);for(const p of L)a.lineTo(p[0],p[1]);for(let i=Rr.length-1;i>=0;i--)a.lineTo(Rr[i][0],Rr[i][1]);a.closePath();a.fill()}
+    a.globalAlpha=1}
+  const put=(img,al,fs)=>{ctx.save();ctx.beginPath();for(const x of fs)path(x);ctx.clip();ctx.globalAlpha=al*fade;ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(img,0,0);ctx.restore()};
+  if(near.length)put(layerA,FAINT,near);
+  /* mask of the selected country with a soft rim; a river that is itself the border stays strong */
+  const b=layer(layerB),pb=d3.geoPath(proj,b);
+  b.lineJoin='round';b.beginPath();pb(f);b.fillStyle='#000';b.fill();
+  if(near.length)for(const w of [18,13,9,6]){b.strokeStyle='rgba(0,0,0,.4)';b.lineWidth=w;b.stroke()}
+  b.globalCompositeOperation='source-in';b.setTransform(1,0,0,1,0,0);b.drawImage(layerA,0,0);
+  put(layerB,1,[f]);if(near.length)put(layerB,1,near);
+}
+/* River names run along the water in italics, on the calmest stretch inside the country that is clear of other labels.
+   They wait for the camera to settle, then fade in; the chosen spot is remembered so it holds still while dragging. */
+let RL={id:null,k:0,at:{},t0:0};
+function labelRivers(c,f,rn,shapes,lab,boxes,fade){
+  if(viewAnim||layAnim){RL.id=null;return}
+  if(RL.id!==c.id||Math.abs(Math.log(k/RL.k))>.12)RL={id:c.id,k,at:{},t0:RL.id===c.id?RL.t0:performance.now()};
+  const al=reduce?1:Math.min(1,(performance.now()-RL.t0)/450);if(al<1)req();
+  const mob=innerWidth<=760,xr=panel.classList.contains('open')&&!mob?W-PW:W,yb=panel.classList.contains('open')&&mob?H*.36:H;
+  const size=Math.max(12,Math.min(15.5,11+k*.55)),sp=size*.07;
+  ctx.save();ctx.font='italic 500 '+size+'px Fraunces,Georgia,serif';ctx.textAlign='center';ctx.textBaseline='alphabetic';
+  /* a river that is itself the border counts as inside */
+  ctx.lineWidth=30;const inside=p=>ctx.isPointInPath(p[0]*DPR,p[1]*DPR)||ctx.isPointInStroke(p[0]*DPR,p[1]*DPR);
+  const placed=[];
+  rn.forEach((r,ri)=>{
+    const ch=[...r.name],cw=ch.map(x=>ctx.measureText(x).width+sp),tw=cw.reduce((x,y)=>x+y,0);let best=null;
+    /* while the globe is being dragged the names just ride along; they are set afresh when it stops */
+    const kept=dragging&&RL.set&&RL.set[ri];
+    if(kept){if(!visible(kept.ll))return;const p=proj(kept.ll),dx=p[0]-kept.mid[0],dy=p[1]-kept.mid[1];best={hit:0,mid:p,g:kept.g.map(([x,y,a])=>[x+dx,y+dy,a])}}
+    else{ctx.beginPath();path(f);ctx.lineWidth=30}
+    if(!kept)for(const s of shapes){if(s.ri!==ri)continue;
+      const st=4,q=[];let need=0,run=0;
+      for(let i=1;i<s.c.length;i++){const a=s.c[i-1],b=s.c[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);while(L&&need<=run+L){const t=(need-run)/L;q.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]);need+=st}run+=L}
+      const n=Math.ceil(tw/st)+2;if(q.length<n)continue;
+      const ins=q.map(inside),far=ins.map(v=>v?0:1e4);
+      for(let j=1;j<far.length;j++)far[j]=Math.min(far[j],far[j-1]+st);for(let j=far.length-2;j>=0;j--)far[j]=Math.min(far[j],far[j+1]+st);
+      for(let i=0;i+n<=q.length;i+=2){
+        let a=q[i],b=q[i+n-1];if(b[0]<a[0])[a,b]=[b,a];
+        let out=0,bad=0;for(let j=i;j<i+n;j+=2){if(!ins[j])out++;const p=q[j];if(p[0]<14||p[0]>xr-14||p[1]<70||p[1]>yb-14)bad=1}
+        const D=Math.hypot(b[0]-a[0],b[1]-a[1]);if(bad||D<tw*.6)continue;
+        /* the name sits on one gentle arc fitted to this stretch: u runs along the chord, v is the height above it */
+        const ux=(b[0]-a[0])/D,uy=(b[1]-a[1])/D,ox=(a[0]+b[0])/2,oy=(a[1]+b[1])/2,uv=[];
+        let s4=0,s2=0,sv=0,s2v=0,N=0;
+        for(let j=i;j<i+n;j++){const x=q[j][0]-ox,y=q[j][1]-oy,u=x*ux+y*uy,v=y*ux-x*uy;uv.push([u,v]);N++;s2+=u*u;s4+=u*u*u*u;sv+=v;s2v+=u*u*v}
+        const den=N*s4-s2*s2||1,lim=.6/tw;let q2=(N*s2v-s2*sv)/den;q2=Math.max(-lim,Math.min(lim,q2));const q0=(sv-q2*s2)/N;
+        let up=0,dn=0,dev=0;for(const [u,v] of uv){const e=v-q0-q2*u*u;up=Math.max(up,-e);dn=Math.max(dn,e);dev+=e*e}dev=Math.sqrt(dev/N);
+        const mid=[ox,oy],steep=Math.abs(uy);
+        for(const side of [-1,1]){
+          const off=side<0?-(up+size*.3+2):dn+size*.8+2,clear=side<0?up:dn;
+          /* letters on the inside of a bend need more of the arc each, on the outside less */
+          const wide=1/Math.max(.5,1-2*q2*off),g=[];let d=-tw/2,hit=0;
+          for(let m=0;m<ch.length;m++){const u=(d+cw[m]/2)*wide;d+=cw[m];
+            const an0=Math.atan(2*q2*u),v=q0+q2*u*u,x=ox+u*ux-(v)*uy-Math.sin(an0+Math.atan2(uy,ux))*off,y=oy+u*uy+v*ux+Math.cos(an0+Math.atan2(uy,ux))*off,an=an0+Math.atan2(uy,ux);
+            g.push([x,y,an]);
+            const cx=x+Math.sin(an)*size*.3,cy=y-Math.cos(an)*size*.3,h=size*.55;
+            if(boxes.some(o=>cx+h>o[0]&&cx-h<o[2]&&cy+h>o[1]&&cy-h<o[3])||lab.some(o=>Math.hypot(o.x-cx,o.y-cy)<h+9)||placed.some(o=>Math.hypot(o[0]-cx,o[1]-cy)<size*1.3))hit++;
+            else if(shapes.some(z=>z.c.some(p=>Math.abs(p[0]-cx)<h*.7&&Math.abs(p[1]-cy)<h*.7)))hit+=.5}
+          let sco=dev/size*1.6+clear/size*1.4+Math.abs(q2)*tw*.6+steep*1.1+out/n*2*4+Math.min(30,far[i+(n>>1)]*.09)+hit*1.6+(side>0?.25:0);
+          const w=RL.at[ri];if(w&&visible(w)){const p=proj(w);sco+=Math.min(40,Math.hypot(p[0]-mid[0],p[1]-mid[1])*.35)}
+          if(!best||sco<best.sco)best={sco,g,mid,hit};
+        }}
+    }
+    if(!best||best.hit>2.5){
+      /* too short or too crowded for a curved name: set it level, beside the water */
+      best=null;const h=size*.8;
+      for(const s of shapes){if(s.ri!==ri)continue;const m=s.c.length>>1;
+        for(let j=0;j<s.c.length;j+=2){const p=s.c[j];if(!inside(p))continue;
+          for(const gap of [size*.55,size*1.1])for(const [x0,y0] of [[p[0]+gap,p[1]+size*.3],[p[0]-gap-tw,p[1]+size*.3],[p[0]-tw/2,p[1]-gap],[p[0]-tw/2,p[1]+gap+h]]){
+            const B=[x0-2,y0-h,x0+tw+2,y0+3];
+            if(B[0]<8||B[2]>xr-8||B[1]<62||B[3]>yb-8||boxes.some(o=>B[0]<o[2]&&B[2]>o[0]&&B[1]<o[3]&&B[3]>o[1])||lab.some(o=>o.x>B[0]-7&&o.x<B[2]+7&&o.y>B[1]-7&&o.y<B[3]+7)||placed.some(o=>o[0]>B[0]-6&&o[0]<B[2]+6&&o[1]>B[1]-6&&o[1]<B[3]+h))continue;
+            let hit=0;for(const z of shapes)for(const c of z.c)if(c[0]>B[0]&&c[0]<B[2]&&c[1]>B[1]&&c[1]<B[3])hit++;
+            const w=RL.at[ri],a=w&&visible(w)?proj(w):null,mid=[x0+tw/2,y0],sco=hit*.6+Math.abs(j-m)/s.c.length*2+gap/size+(a?Math.min(40,Math.hypot(a[0]-mid[0],a[1]-mid[1])*.35):0);
+            if(!best||sco<best.sco){let d=0;best={sco,mid,g:cw.map(v=>{d+=v;return [x0+d-v/2,y0,0]})}}}}}
+      if(!best)return;
+    }
+    if(!RL.at[ri])RL.at[ri]=proj.invert(best.mid);
+    if(!kept)(RL.set=RL.set||{})[ri]={g:best.g,mid:best.mid,ll:proj.invert(best.mid)};
+    for(const [x,y] of best.g)placed.push([x,y]);
+    ctx.globalAlpha=al*fade;
+    for(const pass of [0,1])best.g.forEach(([x,y,an],m)=>{ctx.save();ctx.translate(x,y);ctx.rotate(an);
+      if(pass){ctx.fillStyle='#2f5a78';ctx.fillText(ch[m],0,0)}else{ctx.lineWidth=3;ctx.lineJoin='round';ctx.strokeStyle='rgba(226,211,186,.8)';ctx.strokeText(ch[m],0,0)}ctx.restore()});
+  });
+  ctx.restore();
+}
+if(document.fonts&&document.fonts.load)document.fonts.load('italic 500 14px Fraunces').then(()=>req()).catch(()=>{});
 
 const CAPN=17;/* photos in cities/caps.jpg */
 function hitMark(x,y){let b=null,bd=10;for(const m of marks){const d=Math.hypot(m.x-x,m.y-y);if(d<=bd){bd=d;b=m.p}}return b}
