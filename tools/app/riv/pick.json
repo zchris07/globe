@@ -218,10 +218,7 @@
 },
 "Kotto": {
 "t": "Kotto River",
-"c": [
-"Traversée de la Boungou, Hte-Kotto.jpg",
-"Canot à vapeur dans la Kotto.jpg"
-]
+"c": []
 },
 "Ouham": {
 "t": "Ouham River",
@@ -496,7 +493,6 @@
 "Gambia": {
 "t": "Gambia River",
 "c": [
-"SenegambiaBridge NorthApproach 23January2019.jpg",
 "River gambia galleryfull.jpg"
 ]
 },
@@ -544,9 +540,7 @@
 },
 "Ulúa": {
 "t": "Ulúa River",
-"c": [
-"Democracy Bridge Damaged by Earthquake.jpg"
-]
+"c": []
 },
 "Sió": {
 "t": "Sió",
