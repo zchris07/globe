@@ -11,6 +11,7 @@ for k,b in B.items():
     if f in used:im=used[f]
     elif os.path.exists(p):
       im=re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',k.replace('ı','i')).encode('ascii','ignore').decode().lower()).strip('-')
+      while im in used.values():im+='-2' # Río Grande and Rio Grande are different rivers
       m=ImageOps.exif_transpose(Image.open(p)).convert('RGB');W,H=500,300;s=max(W/m.width,H/m.height)
       m=m.resize((max(W,round(m.width*s)),max(H,round(m.height*s))),Image.LANCZOS);x=(m.width-W)//2;y=round((m.height-H)*r.get('y',.5))
       m.crop((x,y,x+W,y+H)).save(D+'rivers/'+im+'.jpg',quality=80,optimize=True,progressive=True);used[f]=im
