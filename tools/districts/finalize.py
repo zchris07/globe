@@ -1,4 +1,4 @@
-import json,os,sys,re,glob,hashlib,math,subprocess,unicodedata
+import json,os,sys,re,glob,hashlib,math,unicodedata
 from shapely.geometry import shape,Point,mapping
 ST='st';OUT='full'
 os.makedirs(OUT,exist_ok=True);os.makedirs('need',exist_ok=True)
@@ -51,6 +51,8 @@ def fixu(u):
   for k in ('seat','top'):
     if u.get(k):u[k][0]=fixn(u[k][0])
 RENAME={('MEX','Distrito Federal'):'Mexico City'}
+# areas in a country's boundary file that the app shows as a country of their own
+DROP={'CHN':{'Taiwan Province'}}
 ids=[]
 for c in C:
   f='%s/%s-m.json'%(ST,c)
@@ -64,14 +66,25 @@ for c in C:
     if (c,u['n']) in RENAME:u['n']=RENAME[(c,u['n'])]
     if u['q'] and not u.get('pop'):pass
   if c in TN:m['t1'],m['t2']=TN[c]
+  t1=json.load(open('%s/%s-1.json'%(ST,c)));gone=[i for i,u in enumerate(m['u1']) if u['n'] in DROP.get(c,())]
   u2=m.pop('u2',None)
+  t2=json.load(open('%s/%s-2.json'%(ST,c))) if u2 is not None else None
+  if gone:
+    def cut(topo,units,out):
+      new={i:n for n,i in enumerate(i for i in range(len(units)) if i not in out)}
+      for o in topo['objects'].values():
+        o['geometries']=[g for g in o['geometries'] if g['properties']['i'] in new]
+        for g in o['geometries']:g['properties']['i']=new[g['properties']['i']]
+      return new,[u for i,u in enumerate(units) if i in new]
+    if u2:_,u2=cut(t2,u2,{i for i,u in enumerate(u2) if u['par'] in gone})
+    new,m['u1']=cut(t1,m['u1'],set(gone))
+    for u in u2 or []:u['par']=new.get(u['par'],-1)
   if u2 is not None:
     for u in u2:
       fixu(u)
       if u['q']:u.update(info(I,u['q'],faces,photos,ph=False))
       for k in ('c','q'):u.pop(k,None)
-    topo=json.load(open('%s/%s-2.json'%(ST,c)))
-    json.dump({'topo':topo,'u2':u2},open('%s/%s-2.json'%(OUT,c),'w'),ensure_ascii=False,separators=(',',':'))
+    json.dump({'topo':t2,'u2':u2},open('%s/%s-2.json'%(OUT,c),'w'),ensure_ascii=False,separators=(',',':'))
   for u in m['u1']:u.pop('c',None)
   # cities
   cities={}
@@ -101,7 +114,7 @@ for c in C:
     m['cities']={g:1 for g in cities}
   m['sp']={'p':max(1,math.ceil(len(photos)/8)),'cp':max(1,math.ceil(len(cphotos)/8)),'f':max(1,math.ceil(len(faces)/10))}
   json.dump(m,open('%s/%s-m.json'%(OUT,c),'w'),ensure_ascii=False,separators=(',',':'))
-  subprocess.run(['cp','%s/%s-1.json'%(ST,c),'%s/%s-1.json'%(OUT,c)])
+  json.dump(t1,open('%s/%s-1.json'%(OUT,c),'w'),separators=(',',':'))
   json.dump({'p':photos,'cp':cphotos,'f':faces},open('need/%s.json'%c,'w'))
   ids.append(c)
 json.dump(sorted(ids),open('%s/index.json'%OUT,'w'))
