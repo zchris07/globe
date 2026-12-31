@@ -26,6 +26,7 @@ GitHub Pages can serve this repo as it is. In the repo's settings, open Pages, c
 | `countries.json`, `gov.json`, `officials.json` | Country facts, government and national officials |
 | `world.json`, `geo.json`, `rivers.json` | Country outlines, main cities and capitals, rivers |
 | `cities.json`, `wonders.json`, `x.js` | City and wonder summaries, wonder locations, history events |
+| `religion.json` | Religious make-up by country, mostly from the CIA World Factbook |
 | `riverinfo.json`, `rivers/` | River descriptions, article links and photos |
 | `cities/`, `wonders/`, `people.jpg`, `flags.png` | Photo sheets, portraits and flags |
 | `d/` | District data in bundles; `d/index.json` maps each country to its bundles |

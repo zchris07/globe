@@ -39,4 +39,5 @@ made, but have not been rerun since they were moved here.
 ## app/
 
 The scripts and collected text behind the other files: country facts, government, officials, cities, capitals and
-wonders. They are kept for reference and won't run as they are, because their downloaded sources aren't included.
+wonders. They are kept for reference and won't run as they are, because their downloaded sources aren't included. The
+exception is `rel/`, which has everything it needs: edit `overrides.txt` or `notes.txt` and run `python3 build.py`.

@@ -1,0 +1,23 @@
+AZE|Many people identify as Muslim by background rather than practice.
+CHN|Officially an atheist state. Many people follow folk customs without naming a religion.
+CUB|A best guess: Cuba publishes no official figures. Folk religion includes Santería.
+CYP|Covers only the area controlled by the government of Cyprus.
+DOM|Surveys disagree: another, from 2021, found about 59% Catholic.
+FRA|From a survey. The French census doesn't ask about religion.
+HTI|Many Haitians also follow some Vodou practices alongside their church.
+JPN|Shares of people who claim a religion. Many Japanese follow both Shinto and Buddhist customs.
+KOR|Many people also keep Confucian traditions.
+UNK|From a census that much of the Serb minority didn't take part in.
+KWT|Includes foreign residents, about 72% of the population.
+ARE|Includes foreign residents, about 88% of the population.
+LBN|Counts citizens only, not Syrian and Palestinian refugees. The shares come from separate estimates and add up to slightly over 100%.
+MMR|Many Rohingya, who are Muslim, have fled since 2017, so the Muslim share is now lower.
+NZL|People could choose more than one answer, so this adds up to over 100%.
+OMN|Includes foreign residents. Citizens are overwhelmingly Muslim, mostly Ibadi and Sunni.
+PRT|Children under 15 weren't asked, and are counted under not stated.
+ROU|Counts only people who declared a religion. About 14% didn't answer.
+SWE|Counts registered members of religious communities.
+SYR|The Christian share may be much lower since the civil war.
+TZA|Zanzibar is almost entirely Muslim.
+VNM|Many people who report no religion still keep Buddhist or folk customs.
+PNG|Counts citizens only.

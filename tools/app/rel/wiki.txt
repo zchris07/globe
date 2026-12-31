@@ -1,0 +1,203 @@
+AFG|Religion in Afghanistan
+AGO|Religion in Angola
+ALB|Religion in Albania
+AND|Religion in Andorra
+ARE|Religion in the United Arab Emirates
+ARG|Religion in Argentina
+ARM|Religion in Armenia
+ATA|Religion in Antarctica
+ATG|Religion in Antigua and Barbuda
+AUS|Religion in Australia
+AUT|Religion in Austria
+AZE|Religion in Azerbaijan
+BDI|Religion in Burundi
+BEL|Religion in Belgium
+BEN|Religion in Benin
+BFA|Religion in Burkina Faso
+BGD|Religion in Bangladesh
+BGR|Religion in Bulgaria
+BHR|Religion in Bahrain
+BHS|Religion in the Bahamas
+BIH|Religion in Bosnia and Herzegovina
+BLR|Religion in Belarus
+BLZ|Religion in Belize
+BOL|Religion in Bolivia
+BRA|Religion in Brazil
+BRB|Religion in Barbados
+BRN|Religion in Brunei
+BTN|Religion in Bhutan
+BWA|Religion in Botswana
+CAF|Religion in the Central African Republic
+CAN|Religion in Canada
+CHE|Religion in Switzerland
+CHL|Religion in Chile
+CHN|Religion in China
+CIV|Religion in Ivory Coast
+CMR|Religion in Cameroon
+COD|Religion in the Democratic Republic of the Congo
+COG|Religion in the Republic of the Congo
+COL|Religion in Colombia
+COM|Religion in the Comoros
+CPV|Religion in Cape Verde
+CRI|Religion in Costa Rica
+CUB|Religion in Cuba
+CYP|Religion in Cyprus
+CZE|Religion in the Czech Republic
+DEU|Religion in Germany
+DJI|Islam in Djibouti
+DMA|Religion in Dominica
+DNK|Religion in Denmark
+DOM|Religion in the Dominican Republic
+DZA|Religion in Algeria
+ECU|Religion in Ecuador
+EGY|Religion in Egypt
+ERI|Religion in Eritrea
+ESH|Islam in Western Sahara
+ESP|Religion in Spain
+EST|Religion in Estonia
+ETH|Religion in Ethiopia
+FIN|Religion in Finland
+FJI|Religion in Fiji
+FLK|Religion in the Falkland Islands
+FRA|Religion in France
+FSM|Religion in the Federated States of Micronesia
+GAB|Religion in Gabon
+GBR|Religion in the United Kingdom
+GEO|Religion in Georgia (country)
+GHA|Religion in Ghana
+GIN|Religion in Guinea
+GMB|Religion in the Gambia
+GNB|Religion in Guinea-Bissau
+GNQ|Religion in Equatorial Guinea
+GRC|Religion in Greece
+GRD|Demographics of Grenada
+GRL|Religion in Greenland
+GTM|Religion in Guatemala
+GUY|Religion in Guyana
+HND|Religion in Honduras
+HRV|Religion in Croatia
+HTI|Religion in Haiti
+HUN|Religion in Hungary
+IDN|Religion in Indonesia
+IND|Religion in India
+IRL|Religion in Ireland
+IRN|Religion in Iran
+IRQ|Religion in Iraq
+ISL|Religion in Iceland
+ISR|Religion in Israel
+ITA|Religion in Italy
+JAM|Religion in Jamaica
+JOR|Religion in Jordan
+JPN|Religion in Japan
+KAZ|Religion in Kazakhstan
+KEN|Religion in Kenya
+KGZ|Religion in Kyrgyzstan
+KHM|Religion in Cambodia
+KIR|Religion in Kiribati
+KNA|Demographics of Saint Kitts and Nevis
+KOR|Religion in South Korea
+KWT|Religion in Kuwait
+LAO|Religion in Laos
+LBN|Religion in Lebanon
+LBR|Religion in Liberia
+LBY|Religion in Libya
+LCA|Religion in Saint Lucia
+LIE|Religion in Liechtenstein
+LKA|Religion in Sri Lanka
+LSO|Religion in Lesotho
+LTU|Religion in Lithuania
+LUX|Religion in Luxembourg
+LVA|Religion in Latvia
+MAR|Religion in Morocco
+MCO|Religion in Monaco
+MDA|Religion in Moldova
+MDG|Religion in Madagascar
+MDV|Religion in the Maldives
+MEX|Religion in Mexico
+MHL|Religion in the Marshall Islands
+MKD|Religion in North Macedonia
+MLI|Religion in Mali
+MLT|Religion in Malta
+MMR|Religion in Myanmar
+MNE|Religion in Montenegro
+MNG|Religion in Mongolia
+MOZ|Religion in Mozambique
+MRT|Religion in Mauritania
+MUS|Religion in Mauritius
+MWI|Religion in Malawi
+MYS|Religion in Malaysia
+NAM|Religion in Namibia
+NCL|Religion in New Caledonia
+NER|Religion in Niger
+NGA|Religion in Nigeria
+NIC|Religion in Nicaragua
+NLD|Religion in the Netherlands
+NOR|Religion in Norway
+NPL|Religion in Nepal
+NRU|Religion in Nauru
+NZL|Religion in New Zealand
+OMN|Religion in Oman
+PAK|Religion in Pakistan
+PAN|Religion in Panama
+PER|Religion in Peru
+PHL|Religion in the Philippines
+PLW|Religion in Palau
+PNG|Religion in Papua New Guinea
+POL|Religion in Poland
+PRI|Demographics of Puerto Rico
+PRK|Religion in North Korea
+PRT|Religion in Portugal
+PRY|Religion in Paraguay
+PSE|Religion in Palestine
+QAT|Religion in Qatar
+ROU|Religion in Romania
+RUS|Religion in Russia
+RWA|Religion in Rwanda
+SAU|Religion in Saudi Arabia
+SDN|Religion in Sudan
+SEN|Religion in Senegal
+SGP|Religion in Singapore
+SLB|Religion in Solomon Islands
+SLE|Religion in Sierra Leone
+SLV|Religion in El Salvador
+SMR|Religion in San Marino
+SOM|Religion in Somalia
+SRB|Religion in Serbia
+SSD|Religion in South Sudan
+STP|Religion in São Tomé and Príncipe
+SUR|Religion in Suriname
+SVK|Religion in Slovakia
+SVN|Religion in Slovenia
+SWE|Religion in Sweden
+SWZ|Religion in Eswatini
+SYC|Religion in Seychelles
+SYR|Religion in Syria
+TCD|Religion in Chad
+TGO|Religion in Togo
+THA|Religion in Thailand
+TJK|Religion in Tajikistan
+TKM|Religion in Turkmenistan
+TLS|Religion in Timor-Leste
+TON|Religion in Tonga
+TTO|Religion in Trinidad and Tobago
+TUN|Religion in Tunisia
+TUR|Religion in Turkey
+TUV|Religion in Tuvalu
+TWN|Religion in Taiwan
+TZA|Religion in Tanzania
+UGA|Religion in Uganda
+UKR|Religion in Ukraine
+UNK|Religion in Kosovo
+URY|Religion in Uruguay
+USA|Religion in the United States
+UZB|Religion in Uzbekistan
+VAT|Vatican City
+VCT|Demographics of Saint Vincent and the Grenadines
+VEN|Religion in Venezuela
+VNM|Religion in Vietnam
+VUT|Religion in Vanuatu
+WSM|Religion in Samoa
+YEM|Religion in Yemen
+ZAF|Religion in South Africa
+ZMB|Religion in Zambia
+ZWE|Religion in Zimbabwe

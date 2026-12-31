@@ -103,6 +103,17 @@ dl>:nth-last-child(-n+2){border-bottom:0}
 .s-river i{width:14px;height:3px;border-radius:2px;background:var(--blue)}
 .none{color:var(--muted);font-size:14px;margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+.relbar{display:flex;gap:2px;height:12px;border-radius:6px;overflow:hidden;margin:0 0 8px}
+.relbar i{display:block;min-width:1px}
+.rel{list-style:none;margin:0;padding:0}
+.rel li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.rel li>i{flex:none;width:10px;height:10px;border-radius:3px}
+.rel span{flex:1;min-width:0}
+.rel small{display:block;font-size:12px;line-height:1.45;color:var(--muted);margin-top:2px}
+.rel b{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.relmore summary{cursor:pointer;padding:9px 0;font-size:13px;color:var(--muted)}
+.relnote{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.rel~.wlinks,.relmore~.wlinks,.relnote~.wlinks{margin-top:10px}
 .chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 11px;border-radius:9px;background:var(--surface-2);border:1px solid transparent;font-size:13px;font-weight:500}
 .chip:hover{border-color:var(--line-2);background:var(--hl)}
 .gtype{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 6px}
@@ -256,7 +267,7 @@ const X=window.X||{};
 
 const cv=$('#globe'),ctx=cv.getContext('2d');
 let W=0,H=0,DPR=1,k=1,rot=[-10,-20,0],dragging=false;
-let features=[],byId={},dots=[],hover=null,sel=null,topoMesh=null,GEO={},GOV={},RIV={},OFF={},WON={},CIT={},RINF={},marks=[],tags=[];
+let features=[],byId={},dots=[],hover=null,sel=null,topoMesh=null,GEO={},GOV={},RIV={},OFF={},WON={},CIT={},RINF={},REL={},marks=[],tags=[];
 let visited=new Set(store.get('ge-visited',[]));
 const proj=d3.geoOrthographic().clipAngle(90).precision(.3);
 const path=d3.geoPath(proj,ctx);
@@ -1384,6 +1395,21 @@ function renderTab(c){
 }
 $('#t-info').onclick=()=>{tab='info';sel&&renderTab(sel)};
 $('#t-hist').onclick=()=>{tab='hist';sel&&renderTab(sel)};
+/* religious make-up: one bar for the whole population, coloured by family, then a row per group; from religion.json */
+const RCOL={c:['#55789a','#7f9cb6','#a3b8ca','#c0cfdb'],m:['#5f8462','#8eab8c'],h:['#c98a45','#dcae7a'],b:['#cfae4e'],j:['#4d5f8c'],s:['#b0623d'],t:['#94749a','#b39ab6','#cbbacd'],n:['#a89882','#bdb09d','#cfc5b6'],o:['#7d6f61','#988b7d'],u:['#dccfbc']};
+function relHtml(c){
+  const e=REL[c.id];if(!e)return '';
+  const R=e.r||[],n={},tot=R.reduce((a,r)=>a+(r[1]||0),0);
+  const col=R.map(r=>{const p=RCOL[r[4]],i=n[r[4]]=(n[r[4]]??-1)+1;return p[Math.min(i,p.length-1)]});
+  const row=(r,i)=>'<li><i style="background:'+col[i]+'"></i><span>'+esc(r[0])+(r[3]?'<small>'+esc(r[3])+'</small>':'')+'</span><b>'+esc(r[2])+'</b></li>';
+  const cut=R.length>7?6:R.length;
+  const bar=tot?'<div class="relbar" role="img" aria-label="'+esc(R.map(r=>r[0]+' '+r[2]).join(', '))+'">'+R.map((r,i)=>r[1]?'<i style="flex:'+(r[1]/tot*100).toFixed(2)+' 0 0;background:'+col[i]+'"></i>':'').join('')+'</div>':'';
+  return '<section><h3>Religion</h3>'+bar+(R.length?'<ul class="rel">'+R.slice(0,cut).map(row).join('')+'</ul>':'')+
+    (R.length>cut?'<details class="relmore"><summary>'+(R.length-cut)+' more</summary><ul class="rel">'+R.slice(cut).map((r,i)=>row(r,i+cut)).join('')+'</ul></details>':'')+
+    (e.l?'<p class="relnote">Under 1% each: '+esc(e.l.join(', '))+'.</p>':'')+(e.n?'<p class="relnote">'+esc(e.n)+'</p>':'')+
+    (R.length||e.w?'<div class="wlinks">'+(e.w?'<a href="https://en.wikipedia.org/wiki/'+encodeURIComponent(e.w.replace(/ /g,'_')).replace('%23','#')+'" target="_blank" rel="noopener">'+esc(e.w.split('#')[0])+' on Wikipedia ↗</a>':'')+
+      (R.length?'<span class="wcred">'+esc((e.s||'CIA World Factbook')+(e.y?', '+e.y:''))+'</span>':'')+'</div>':'')+'</section>';
+}
 function infoHtml(c){
   const d=density(c),g=GEO[c.id]||{},x=X[c.id]||{};
   const kpis=[[c.pop?compact(c.pop):'—','Population'],[c.area?compact(Math.round(c.area))+' km²':'—','Area'],[d==null?'—':d<1?'<1':fmt(Math.round(d)),'People per km²']];
@@ -1405,7 +1431,7 @@ function infoHtml(c){
   const wonders=(x.w||[]).map((w,i)=>{const [t,ds,im,fl]=wd[i]||[];return drop('w'+i,'s-wonder',w[0],'',t,ds,im?'wonders/'+c.id+'.jpg':'',i*50,fl,wiki(w[0]))}).join('');
   const rivers=(g.rv||[]).map((r,i)=>{const [t,ds,im,fl]=RINF[r[1]+':'+c.id]||RINF[r[1]]||[];return drop('r'+i,'s-river',r[1],'',t,ds,im?'rivers/'+im+'.jpg':'',0,fl,wiki(r[1]+' river'),'background-size:cover;background-position:center')}).join('');
   return '<section><div class="kpis">'+kpis.map(([v,l])=>'<div>'+esc(v)+'<small>'+esc(l)+'</small></div>').join('')+'</div></section>'+
-    '<section><h3>At a glance</h3><dl>'+rows.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl></section>'+
+    '<section><h3>At a glance</h3><dl>'+rows.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl></section>'+relHtml(c)+
     '<section><h3>On the map</h3>'+
       '<h4 style="margin-top:0">'+(ks.length?(ks.length>1?'Capitals':'Capital')+' and largest cities':'Largest cities')+'</h4>'+(cities?'<ul class="mk">'+cities+'</ul>':'<p class="none">No cities.</p>')+
       '<h4>Natural wonders</h4>'+(wonders?'<ul class="mk">'+wonders+'</ul>':'<p class="none">None listed.</p>')+
@@ -1455,8 +1481,8 @@ addEventListener('hashchange',fromHash);
 addEventListener('resize',resize);
 
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
-Promise.all([J('world.json'),J('countries.json'),J('geo.json'),J('gov.json'),J('officials.json').catch(()=>({})),J('wonders.json').catch(()=>({})),J('cities.json').catch(()=>({})),J('riverinfo.json').catch(()=>({}))]).then(([topo,list,geo,gov,off,won,cit,rinf])=>{
-  GEO=geo;GOV=gov;OFF=off;WON=won;CIT=cit;RINF=rinf;
+Promise.all([J('world.json'),J('countries.json'),J('geo.json'),J('gov.json'),J('officials.json').catch(()=>({})),J('wonders.json').catch(()=>({})),J('cities.json').catch(()=>({})),J('riverinfo.json').catch(()=>({})),J('religion.json').catch(()=>({}))]).then(([topo,list,geo,gov,off,won,cit,rinf,rel])=>{
+  GEO=geo;GOV=gov;OFF=off;WON=won;CIT=cit;RINF=rinf;REL=rel;
   LIST=list.sort((a,b)=>a.n.localeCompare(b.n));
   for(const c of LIST)byCode[c.id]=c;
   const grouped={};
